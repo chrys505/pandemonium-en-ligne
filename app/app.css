@@ -2601,3 +2601,11 @@ body.sorcellerie #ecran-aujourdhui { filter: hue-rotate(-25deg) saturate(1.4) br
 .sortie-poche li { padding: 10px 0; line-height: 1.5; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
 .sortie-poche b { color: var(--jaune); }
 .fenetre-sortie .bouton + .bouton { margin-top: 10px; }
+
+/* L'heure du vœu (heures miroirs, 2026-11-28) */
+.oeuf-voeu { font-size: 15px; line-height: 1.5; margin: 14px 0 0; }
+.oeuf-dire { font-size: 14px; line-height: 1.5; margin: 14px 0 16px; opacity: .85; }
+.oeuf-dire i { display: inline-block; margin-top: 6px; font-family: var(--serif, serif); font-size: 17px; color: #bfe0ff; }
+.oeuf-engage { width: 100%; margin-bottom: 4px; }
+.oeuf-engage[hidden], .oeuf-apres[hidden] { display: none; }
+.oeuf-miroir .oeuf-apres { opacity: .9; font-style: italic; }

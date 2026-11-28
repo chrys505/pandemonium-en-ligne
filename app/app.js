@@ -5248,6 +5248,19 @@ allerA("aujourdhui");
 
 // ---------- Les œufs cachés : des surprises selon l'heure ou la date (2026-11-25) ----------
 var oeufsVus = {};
+// L'heure du vœu : [le joli mot, le petit geste, la phrase à dire]
+var voeuxMiroir = [
+  ["Allégresse", "Envoie un message à quelqu’un pour lui dire ce que tu aimes chez lui. Sans raison, juste comme ça.", "Avec allégresse, je fais plaisir à quelqu’un aujourd’hui."],
+  ["Mansuétude", "Pardonne une petite chose à quelqu’un : un retard, un mot de travers. Laisse-la partir.", "Avec mansuétude, je laisse filer ce qui m’a froissé."],
+  ["Opiniâtreté", "Reprends dix minutes une chose que tu avais laissée tomber.", "Avec opiniâtreté, je reprends ce que j’avais abandonné."],
+  ["Plénitude", "Pose ton téléphone cinq minutes et regarde vraiment autour de toi.", "Dans la plénitude du moment, je savoure ce qui est là."],
+  ["Sollicitude", "Demande à un proche comment il va vraiment, et écoute la réponse jusqu’au bout.", "Avec sollicitude, je prends soin de quelqu’un aujourd’hui."],
+  ["Ferveur", "Fais une chose que tu aimes, à fond, sans la faire à moitié.", "Avec ferveur, je me donne entièrement à ce que j’aime."],
+  ["Hardi", "Ose une petite chose qui te fait un peu peur : une question, un appel, un premier pas.", "Hardi, j’ose ce que je repoussais."],
+  ["Probité", "Tiens une petite promesse que tu t’étais faite à toi-même.", "Avec probité, je tiens parole, même envers moi."],
+  ["Candeur", "Émerveille-toi d’une chose banale : un nuage, une odeur, un rire.", "Avec candeur, je regarde le monde comme la première fois."],
+  ["Sagacité", "La prochaine fois que quelque chose t’agace, attends une minute avant de réagir.", "Avec sagacité, je réfléchis avant de répondre."]
+];
 function motOeuf(liste) {
   const ok = liste.filter(function (m) { return fiches[m]; });
   return ok[Math.floor(Math.random() * ok.length)] || liste[0];
@@ -5258,6 +5271,9 @@ function quelOeuf(d) {
   if (h === 3 && mn === 33) return "sorcieres";
   if (h === 0 && mn === 0) return "minuit";
   if (h === mn && h > 0) return "miroir";
+  // Les heures miroirs inversées aussi : 12 h 21, 15 h 51, 23 h 32… (2026-11-28)
+  const hh = String(h).padStart(2, "0");
+  if (Number(hh[1] + hh[0]) === mn && mn < 60) return "miroir";
   if (jour === 1 && mois === 4) return "avril";
   if (jour === 31 && mois === 10) return "halloween";
   return null;
@@ -5278,10 +5294,16 @@ function montrerOeuf(type, d) {
       lienOeuf(noms[Math.floor(Math.random() * noms.length)]) +
       '<p class="oeuf-petit">À minuit et une, il aura disparu. Garde-le bien.</p>';
   } else if (type === "miroir") {
-    html = '<p class="oeuf-icone">🪞</p><p class="oeuf-titre">' + heure + '</p><p class="oeuf-sous">Heure miroir</p>' +
-      '<p class="oeuf-texte">L’univers te fait un clin d’œil. Fais un vœu, mais fais-le avec un mot rare :</p>' +
-      lienOeuf(motOeuf(typeof vibesAstro !== "undefined" ? vibesAstro : ["Sibyllin"])) +
-      '<p class="oeuf-petit">Dis-le à voix haute. Les vœux précis se réalisent mieux.</p>';
+    // L'heure du vœu (2026-11-28) : un vœu ne se regarde pas passer, il se fait. Un petit geste, dit avec un joli mot.
+    const dispo = voeuxMiroir.filter(function (v) { return fiches[v[0]]; });
+    const v = dispo[Math.floor(Math.random() * dispo.length)] || voeuxMiroir[0];
+    html = '<p class="oeuf-icone">🪞</p><p class="oeuf-titre">' + heure + '</p><p class="oeuf-sous">L’heure du vœu</p>' +
+      '<p class="oeuf-texte">Un vœu, ça ne se regarde pas passer : ça se fait. Voici ton petit geste, et le joli mot pour le dire.</p>' +
+      lienOeuf(v[0]) +
+      '<p class="oeuf-voeu">' + echapper(v[1]) + "</p>" +
+      '<p class="oeuf-dire">Dis-le, à voix haute ou dans ta tête :<br><i>« ' + echapper(v[2]) + " »</i></p>" +
+      '<button class="bouton principal oeuf-engage" type="button">✨ Je m’y engage</button>' +
+      '<p class="oeuf-petit oeuf-apres" hidden>C’est dit. Un petit geste ne change pas le monde : il change celui qui le fait. Chaque action, même minuscule, nourrit ton bonheur et la personne que tu deviens.</p>';
   } else if (type === "avril") {
     html = '<p class="oeuf-icone">📜</p><p class="oeuf-titre">Éberluture</p><p class="oeuf-sous">Mot du jour exceptionnel</p>' +
       '<p class="oeuf-texte">Nom féminin. L’état de stupeur délicieuse qui suit la découverte d’un mot trop beau. « Elle resta dans une éberluture profonde devant le dictionnaire. »</p>' +
@@ -5308,6 +5330,14 @@ function fermerOeuf() { $("oeuf").hidden = true; document.body.classList.remove(
 $("oeuf").addEventListener("click", function (e) {
   const m = e.target.closest("[data-oeuf-mot]");
   if (m) { fermerOeuf(); chercherDansLeDico(m.dataset.oeufMot); return; }
+  const eng = e.target.closest(".oeuf-engage");
+  if (eng) {
+    eng.hidden = true;
+    $("oeuf").querySelector(".oeuf-apres").hidden = false;
+    const r = eng.getBoundingClientRect();
+    if (typeof etincellesAuToucher === "function") etincellesAuToucher(r.left + r.width / 2, r.top + r.height / 2, 18);
+    return;
+  }
   if (e.target.closest(".oeuf-fermer") || e.target === $("oeuf")) fermerOeuf();
 });
 function guetterOeuf() {
