@@ -5324,3 +5324,172 @@ function guetterOeuf() {
 setTimeout(guetterOeuf, 1500);
 setInterval(guetterOeuf, 15000);
 document.addEventListener("visibilitychange", function () { if (!document.hidden) setTimeout(guetterOeuf, 800); });
+
+// ---------- 5 minutes avant de sortir : on révise, on se cultive un peu, et on part l'esprit plus rempli (2026-11-28) ----------
+var sortie = { type: "", cartes: [], i: 0, mots: [], fin: 0, minuteur: null, poche: null };
+
+function sortieScene(html) { $("sortie-scene").innerHTML = html; $("fenetre-sortie").querySelector(".fenetre").scrollTop = 0; }
+
+function sortieExemple(m) {
+  const e = exempleDe(m);
+  if (e) return e;
+  const f = typeof fiches !== "undefined" && fiches[m.mot];
+  return f && f.scene ? f.scene : "";
+}
+
+function sortieChoix() {
+  arreterChronoSortie();
+  $("sortie-chrono").hidden = true;
+  const boutons = Object.keys(sorties).map(function (k) {
+    const s = sorties[k];
+    return '<button class="ligne-programme" type="button" data-sortie="' + k + '"><span class="icone-programme">' + s.icone + '</span><span class="texte-programme"><b>' + echapper(s.nom) + '</b></span><span class="fleche">›</span></button>';
+  }).join("");
+  sortieScene(
+    '<p class="etiquette">⏱️ 5 minutes avant de sortir</p>' +
+    '<h2 class="sortie-titre">Où vas-tu ?</h2>' +
+    '<p class="texte-doux">Trois mots à placer, une histoire à raconter, une question à poser, une citation à glisser. Cinq minutes, et tu pars l’esprit plus rempli.</p>' +
+    '<div class="liste-jeux">' + boutons + "</div>");
+}
+
+function commencerSortie(type) {
+  const s = sorties[type];
+  sortie.type = type;
+  // Deux mots utiles (faciles à placer) et un mot rare (pour le panache)
+  const utiles = melanger(motsUtiles().slice()).slice(0, 2);
+  const rares = motsRaresDispo();
+  const rare = auHasard(rares.length ? rares : tousLesMots());
+  sortie.mots = utiles.concat([rare]).filter(Boolean);
+  const a = auHasard(quintAnecdotes);
+  const signees = toutesLesCitations().filter(function (c) { return c.auteur && c.auteur.indexOf("confirmer") === -1; });
+  const c = auHasard(signees);
+  const q = auHasard(s.questions);
+  sortie.poche = { anecdote: a[0], question: q, citation: c };
+  sortie.cartes = [
+    { etiquette: "💎 Tes trois mots à placer", mots: true },
+    { etiquette: "🧪 L'histoire à raconter", titre: a[0], texte: a[1], chute: a[2] },
+    { etiquette: "❓ La question à poser", citation: q, conseil: "Puis écoute la réponse : c'est elle, le vrai cadeau." },
+    { etiquette: "🪶 La citation à glisser", citation: c.texte, auteur: c.auteur },
+    { etiquette: "💡 Le conseil", texte: auHasard(s.conseils) },
+    { etiquette: "🔁 Révision éclair", revision: true }
+  ];
+  sortie.i = 0;
+  sortie.fin = Date.now() + 5 * 60 * 1000;
+  $("sortie-chrono").hidden = false;
+  arreterChronoSortie();
+  sortie.minuteur = setInterval(majChronoSortie, 1000);
+  majChronoSortie();
+  rendreCarteSortie();
+}
+
+function majChronoSortie() {
+  const reste = Math.max(0, Math.round((sortie.fin - Date.now()) / 1000));
+  $("sortie-temps").textContent = reste ? Math.floor(reste / 60) + ":" + String(reste % 60).padStart(2, "0") : "C'est l'heure, file ! 🏃";
+  $("sortie-barre").style.width = (reste / 300 * 100) + "%";
+  if (!reste) arreterChronoSortie();
+}
+
+function arreterChronoSortie() { if (sortie.minuteur) { clearInterval(sortie.minuteur); sortie.minuteur = null; } }
+
+function rendreCarteSortie() {
+  const g = sortie.cartes[sortie.i];
+  const points = sortie.cartes.map(function (_, k) { return '<i class="' + (k < sortie.i ? "faite" : k === sortie.i ? "en-cours" : "") + '"></i>'; }).join("");
+  let corps = "";
+  if (g.mots) {
+    corps = sortie.mots.map(function (m, k) {
+      const ex = sortieExemple(m);
+      return '<div class="sortie-mot"><p class="sortie-mot-nom">' + (k === 2 ? "✨ " : "") + echapper(m.mot) + "</p>" +
+        '<p class="q-goutte-texte">' + echapper(m.definition) + "</p>" +
+        (ex ? '<p class="q-goutte-exemple">' + echapper(ex) + "</p>" : "") + "</div>";
+    }).join("") + '<p class="q-goutte-conseil">Les deux premiers se placent partout. Le troisième, c’est pour le panache : une seule fois, au bon moment.</p>';
+  } else if (g.revision) {
+    corps = '<p class="texte-doux">Sans tricher : quel mot correspond ?</p>' + sortie.mots.map(function (m) {
+      const autres = melanger(tousLesMots().filter(function (x) { return x.mot !== m.mot; })).slice(0, 2).map(function (x) { return x.mot; });
+      const choix = melanger(autres.concat([m.mot]));
+      return '<div class="sortie-question" data-bon="' + echapper(m.mot) + '"><p class="q-goutte-texte">' + echapper(m.definition) + "</p>" +
+        '<div class="sortie-choix">' + choix.map(function (x) { return '<button class="bouton petit-bouton" type="button" data-rep="' + echapper(x) + '">' + echapper(x) + "</button>"; }).join("") + "</div></div>";
+    }).join("");
+  } else {
+    if (g.titre) corps += '<p class="q-goutte-titre">' + echapper(g.titre) + "</p>";
+    if (g.texte) corps += '<p class="q-goutte-texte">' + echapper(g.texte) + "</p>";
+    if (g.citation) corps += '<blockquote class="q-goutte-citation">« ' + echapper(g.citation) + " »</blockquote>";
+    if (g.auteur) corps += '<p class="q-goutte-auteur">— ' + echapper(g.auteur) + "</p>";
+    if (g.chute) corps += '<button class="bouton petit-bouton" id="sortie-chute" type="button">✨ La chute</button>';
+    if (g.conseil) corps += '<p class="q-goutte-conseil">' + echapper(g.conseil) + "</p>";
+  }
+  const derniere = sortie.i === sortie.cartes.length - 1;
+  sortieScene(
+    '<div class="q-gouttes">' + points + "</div>" +
+    '<article class="q-goutte"><p class="q-goutte-numero">' + (sortie.i + 1) + " / " + sortie.cartes.length + " · " + echapper(g.etiquette) + "</p>" + corps + "</article>" +
+    '<div class="rangee q-rangee">' +
+      (sortie.i > 0 ? '<button class="bouton" id="sortie-precedente" type="button">◀</button>' : "") +
+      '<button class="bouton principal" id="sortie-suivante" type="button">' + (derniere ? "🎒 Ce que j’emporte" : "Suivant") + "</button>" +
+    "</div>");
+}
+
+function finaleSortie() {
+  arreterChronoSortie();
+  const s = sorties[sortie.type];
+  let gain = "";
+  if (etat.bonusSortie !== aujourdhui) {
+    etat.bonusSortie = aujourdhui;
+    etat.xp += 5;
+    sauver();
+    majCompteurs();
+    gain = '<p class="gain">+5 ✦</p>';
+  }
+  const p = sortie.poche;
+  sortieScene(
+    '<p class="etiquette">🎒 Dans ta poche</p>' +
+    '<h2 class="sortie-titre">' + echapper(s.icone + " " + s.court) + ", l’esprit plus rempli</h2>" +
+    '<ul class="sortie-poche">' +
+      "<li><b>Tes mots :</b> " + sortie.mots.map(function (m) { return echapper(m.mot); }).join(", ") + "</li>" +
+      "<li><b>Ton histoire :</b> " + echapper(p.anecdote) + "</li>" +
+      "<li><b>Ta question :</b> " + echapper(p.question) + "</li>" +
+      "<li><b>Ta citation :</b> « " + echapper(p.citation.texte) + " » (" + echapper(p.citation.auteur) + ")</li>" +
+    "</ul>" +
+    '<h3 class="q-va">' + echapper(s.fin) + "</h3>" + gain +
+    '<button class="bouton principal large" id="sortie-garder" type="button">📤 Garder sous la main</button>' +
+    '<button class="bouton large" id="sortie-encore" type="button">🔄 Un autre tirage</button>' +
+    '<p class="petit" id="sortie-statut"></p>');
+}
+
+function texteSortie() {
+  const s = sorties[sortie.type], p = sortie.poche;
+  return [s.icone + " " + s.court + " · 5 minutes avant de sortir · Pandémonium des mots", "",
+    "Mes mots : " + sortie.mots.map(function (m) { return m.mot + " (" + m.definition + ")"; }).join(" · "),
+    "Mon histoire : " + p.anecdote,
+    "Ma question : " + p.question,
+    "Ma citation : « " + p.citation.texte + " » (" + p.citation.auteur + ")"].join("\n");
+}
+
+function fermerSortie() { arreterChronoSortie(); $("fenetre-sortie").hidden = true; }
+
+$("ouvrir-sortie").addEventListener("click", function () { $("fenetre-sortie").hidden = false; sortieChoix(); });
+$("fermer-sortie").addEventListener("click", fermerSortie);
+$("fenetre-sortie").addEventListener("click", function (e) {
+  if (e.target === $("fenetre-sortie")) { fermerSortie(); return; }
+  const choix = e.target.closest("[data-sortie]");
+  if (choix) { commencerSortie(choix.dataset.sortie); return; }
+  const rep = e.target.closest("[data-rep]");
+  if (rep) {
+    const bloc = rep.closest(".sortie-question");
+    if (bloc.classList.contains("repondu")) return;
+    bloc.classList.add("repondu");
+    bloc.querySelectorAll("[data-rep]").forEach(function (b) {
+      if (b.dataset.rep === bloc.dataset.bon) b.classList.add("bon");
+      else if (b === rep) b.classList.add("faux");
+    });
+    return;
+  }
+  const id = e.target.id;
+  if (id === "sortie-suivante") { if (sortie.i < sortie.cartes.length - 1) { sortie.i++; rendreCarteSortie(); } else finaleSortie(); }
+  else if (id === "sortie-precedente") { sortie.i--; rendreCarteSortie(); }
+  else if (id === "sortie-chute") { e.target.outerHTML = '<p class="q-goutte-exemple">' + echapper(sortie.cartes[sortie.i].chute) + "</p>"; }
+  else if (id === "sortie-encore") commencerSortie(sortie.type);
+  else if (id === "sortie-garder") {
+    const texte = texteSortie();
+    if (navigator.share) navigator.share({ title: "5 minutes avant de sortir", text: texte }).catch(function () {});
+    else if (navigator.clipboard) navigator.clipboard.writeText(texte).then(function () { $("sortie-statut").textContent = "Copié : colle-le dans tes notes."; });
+  }
+});
+document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !$("fenetre-sortie").hidden) fermerSortie(); });

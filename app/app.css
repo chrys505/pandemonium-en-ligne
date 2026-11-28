@@ -2570,3 +2570,34 @@ body.sorcellerie #ecran-aujourdhui { filter: hue-rotate(-25deg) saturate(1.4) br
 .porte-cabinet .porte-cadre::after { background: #e6c3ff; box-shadow: 0 0 10px 3px rgba(200, 150, 255, .7), 0 0 30px 8px rgba(160, 90, 230, .35); }
 .porte.ouverte .porte-cadre::after { animation: porte-filet 2.4s ease forwards; }
 @keyframes porte-filet { 0% { opacity: .5; } 6% { opacity: .9; } 9% { opacity: .6; } 12% { opacity: 1; } 30% { opacity: 0; } 100% { opacity: 0; } }
+
+/* ----- 5 minutes avant de sortir (2026-11-28) ----- */
+.bouton-sortie {
+  display: flex; align-items: center; gap: 14px; width: 100%; margin: 18px 0 4px; padding: 16px 18px;
+  font: inherit; text-align: left; color: var(--creme); cursor: pointer;
+  background: linear-gradient(135deg, rgba(245, 197, 66, 0.16), rgba(255, 106, 0, 0.08));
+  border: 1px solid rgba(245, 197, 66, 0.55); border-radius: 18px;
+  box-shadow: 0 0 28px rgba(245, 197, 66, 0.12);
+}
+.bouton-sortie:active { transform: scale(0.98); }
+.bouton-sortie i { font-size: 1.7rem; font-style: normal; }
+.texte-sortie { flex: 1; min-width: 0; }
+.texte-sortie b { display: block; font-family: var(--affiche); font-size: 1.08rem; font-weight: 600; color: #fff0c9; }
+.texte-sortie span { display: block; margin-top: 3px; font-size: 0.8rem; line-height: 1.4; color: var(--doux); }
+.bouton-sortie .fleche { color: var(--jaune); font-size: 1.4rem; }
+.fenetre-sortie { max-height: 92vh; overflow-y: auto; }
+.sortie-titre { margin: 4px 0 8px; font-family: var(--affiche); font-size: 1.6rem; font-weight: 600; color: #fff0c9; }
+.sortie-chrono { display: flex; align-items: center; gap: 10px; margin: 0 36px 16px 0; font-size: 0.85rem; font-weight: 700; color: var(--jaune); font-variant-numeric: tabular-nums; }
+.sortie-chrono[hidden] { display: none; }
+.sortie-chrono i { flex: 1; height: 4px; background: rgba(255, 255, 255, 0.1); border-radius: 4px; overflow: hidden; }
+.sortie-chrono b { display: block; height: 100%; background: var(--jaune); transition: width 1s linear; }
+.sortie-mot + .sortie-mot { margin-top: 18px; padding-top: 16px; border-top: 1px solid rgba(255, 255, 255, 0.08); }
+.sortie-mot-nom { margin: 0 0 6px; font-family: var(--affiche); font-size: 1.35rem; font-weight: 600; color: #fff0c9; }
+.sortie-question + .sortie-question { margin-top: 18px; }
+.sortie-choix { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.sortie-choix .bon { color: #10240f; background: #8fdc7e; border-color: #8fdc7e; }
+.sortie-choix .faux { color: #fff; background: #b3372c; border-color: #b3372c; }
+.sortie-poche { margin: 14px 0 18px; padding: 0; list-style: none; }
+.sortie-poche li { padding: 10px 0; line-height: 1.5; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+.sortie-poche b { color: var(--jaune); }
+.fenetre-sortie .bouton + .bouton { margin-top: 10px; }

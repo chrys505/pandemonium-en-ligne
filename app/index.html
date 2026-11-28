@@ -65,6 +65,12 @@
         <div class="seulement-maudit" id="grimoire"></div>
 
         <div class="seulement-clair">
+        <!-- Direction du 2026-11-28 : 5 minutes avant de sortir, et on part l'esprit plus rempli -->
+        <button class="bouton-sortie" id="ouvrir-sortie" type="button">
+          <i>⏱️</i>
+          <span class="texte-sortie"><b>5 minutes avant de sortir</b><span>Un date, un repas de famille, une soirée ? Révise un peu, et pars l'esprit plus rempli.</span></span>
+          <span class="fleche">›</span>
+        </button>
         <div class="semaine" id="semaine"></div>
 
         <button class="rappel-revision" id="rappel-revision" type="button" hidden></button>
@@ -467,6 +473,14 @@
   </div>
   <!-- ===== Les œufs cachés : surprises selon l'heure ou la date ===== -->
   <div class="oeuf" id="oeuf" hidden></div>
+  <!-- ===== 5 minutes avant de sortir ===== -->
+  <div class="voile" id="fenetre-sortie" hidden>
+    <div class="fenetre fenetre-sortie">
+      <button class="fermer" id="fermer-sortie" type="button" aria-label="Fermer">✕</button>
+      <div class="sortie-chrono" id="sortie-chrono" hidden><span id="sortie-temps">5:00</span><i><b id="sortie-barre"></b></i></div>
+      <div id="sortie-scene"></div>
+    </div>
+  </div>
   <!-- ===== Les bonus : jeux, conversation, écriture ===== -->
   <div class="voile" id="fenetre-jeux" hidden>
     <div class="fenetre">
@@ -631,6 +645,7 @@
   <script src="../oracle.js"></script>
   <script src="../astro.js"></script>
   <script src="../grincement.js"></script>
+  <script src="../sortie.js"></script>
   <script src="../tableaux.js"></script>
   <script src="../niveaux.js"></script>
   <script src="../illustrations.js"></script>
