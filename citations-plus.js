@@ -105,7 +105,10 @@ const citationsPlus = [
   ["Mais un père à ses vœux vous veut assujettir.", "Molière, Le Malade imaginaire (Cléante)"],
   ["Ne dites point qu'il faut tromper les hommes au nom de Dieu : ce serait le discours d'un diable, s'il y avait des diables.", "Voltaire"],
   // Note du 2026-11-27
-  ["Car j'ai de chaque chose extrait la quintessence, / Tu m'as donné ta boue et j'en ai fait de l'or.", "Charles Baudelaire, projet d'épilogue des Fleurs du mal"]
+  ["Car j'ai de chaque chose extrait la quintessence, / Tu m'as donné ta boue et j'en ai fait de l'or.", "Charles Baudelaire, projet d'épilogue des Fleurs du mal"],
+  // Note du 2026-11-29
+  ["L'Égypte l'eût pris pour le dieu de ce temple ; le moyen âge l'en croyait le démon ; il en était l'âme.", "Victor Hugo, Notre-Dame de Paris (à propos de Quasimodo)"],
+  ["L'amour qui meut le soleil et les autres étoiles.", "Dante, La Divine Comédie (dernier vers du Paradis)"]
 ];
 
 // Expressions : [expression, sens]
@@ -281,5 +284,7 @@ const philosophiesPlus = [
   ["On ne devient pas quelqu'un d'autre : on devient enfin quelqu'un qui peut remercier celui qu'il a été.", ""],
   // Note du 2026-11-23
   ["Je n'ai pas peur de mourir : j'ai peur de mourir sans avoir rien accompli.", ""],
-  ["Celui qui vous fait un retour sur votre travail compte souvent autant que le retour lui-même.", ""]
+  ["Celui qui vous fait un retour sur votre travail compte souvent autant que le retour lui-même.", ""],
+  // Note du 2026-11-29 (un dilemme, aussi tiré comme sujet de débat)
+  ["Mourir dans un an et rester célèbre pendant des siècles, ou vivre encore dix ans en étant monsieur Tout-le-monde : que choisirais-tu ? Achille, lui, a choisi la gloire.", ""]
 ];

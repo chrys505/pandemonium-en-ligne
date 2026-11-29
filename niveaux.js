@@ -39,7 +39,12 @@ const motsRares = new Set([
   "Platine", "Laminoir", "Salicine", "Houppe", "Infusible", "Phtisie", "Racornissement", "Épigastre", "Plexus",
   "Hypocondres", "Lymphatique", "Ombilic", "Oisel", "Toponymie", "Nonsense", "Anglomane", "Pétrarquisant",
   "Acanthe", "Vertugadin", "Cotte", "Senestre", "Tétin", "Rosaire", "Intussusception", "Morbifique", "Bâter",
-  "Mors", "Phlogistique", "Frugifère", "Redan", "Palissé", "Boulingrin", "Arpent", "Capucin", "Postillon"
+  "Mors", "Phlogistique", "Frugifère", "Redan", "Palissé", "Boulingrin", "Arpent", "Capucin", "Postillon",
+  // Note du 2026-11-29
+  "Héliographie", "Camera obscura", "Hermétiste", "Cagneux", "Vidame", "Phébus", "Aporie", "Accessit", "Paléographe",
+  "Calotype", "Abside", "Médiologie", "Cyberutopie", "Laudator temporis acti", "Bachot", "Godiller", "Badois",
+  "Publicain", "Préformer", "Suprapersonnel", "Algarade", "Épinette", "Providentia specialis", "Consistoire",
+  "Charron", "Supraterrestre", "Communio", "Graminée"
 ]);
 
 // L'argot et la langue de rue : pas du français soutenu, mais une vraie richesse (et la langue du rap).

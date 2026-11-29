@@ -5385,7 +5385,8 @@ function commencerSortie(type) {
   const s = sorties[type];
   sortie.type = type;
   // Deux mots utiles (faciles à placer) et un mot rare (pour le panache)
-  const utiles = melanger(motsUtiles().slice()).slice(0, 2);
+  const faciles = motsFaciles.map(motParNom).filter(Boolean);
+  const utiles = melanger((faciles.length > 1 ? faciles : motsUtiles()).slice()).slice(0, 2);
   const rares = motsRaresDispo();
   const rare = auHasard(rares.length ? rares : tousLesMots());
   sortie.mots = utiles.concat([rare]).filter(Boolean);

@@ -7883,4 +7883,449 @@ const fiches = {
     scene: "Cette recette requiert de la patience : trois heures de cuisson et pas question d'ouvrir le four.",
     origine: "Du latin « requirere », rechercher, réclamer. Le procureur, lui, « requiert » une peine.",
   },
+  // Série 21 : note du 2026-11-29 (Notre-Dame de Paris et la photographie, souvenirs de Jung)
+  "Pantouflage": {
+    scene: "Hier il contrôlait les banques pour l'État ; demain il en dirige une : c'est du pantouflage.",
+    origine: "À l'École polytechnique, la « pantoufle » désignait la somme à rembourser quand on renonçait à servir l'État. On imagine aussi, bien sûr, le confort des chaussons.",
+  },
+  "Balbutier": {
+    scene: "Il avait préparé sa déclaration toute la semaine. Elle arrive, il balbutie « euh… il fait beau », sous une pluie battante.",
+    origine: "Du latin « balbus », bègue. On dit aussi d'une science toute jeune qu'elle en est à ses balbutiements.",
+  },
+  "Bégayer": {
+    scene: "L'orateur grec Démosthène, raconte-t-on, s'entraînait avec des cailloux dans la bouche pour corriger sa parole, qui trébuchait.",
+    origine: "De « bègue ». On dit que l'histoire bégaie quand elle refait deux fois la même erreur.",
+  },
+  "Emblème": {
+    scene: "Il porte l'emblème de son club sur le maillot, sur l'écharpe et jusque sur son bol du matin.",
+    origine: "Du grec « emblêma », l'ornement qu'on insère, comme une pièce de mosaïque. C'est devenu l'image qui dit qui l'on est.",
+  },
+  "Clamer": {
+    scene: "La bouche pleine de chocolat, il clame son innocence.",
+    origine: "Du latin « clamare », crier, qui a aussi donné « réclamer », « acclamer » et « clameur ».",
+  },
+  "Versant": {
+    scene: "Sur un versant, le soleil et les vignes ; sur l'autre, l'ombre et la neige. C'est pourtant la même montagne.",
+    origine: "De « verser » : c'est la pente par où l'eau se déverse.",
+  },
+  "Cabalistique": {
+    scene: "L'ordonnance du médecin est couverte de signes cabalistiques. Par miracle, la pharmacienne sait les lire.",
+    origine: "De la Kabbale, la tradition mystique juive, de l'hébreu « qabbalah », la tradition reçue. Pour qui ne savait pas la lire, tout y semblait secret.",
+  },
+  "Héliographie": {
+    scene: "Vers 1827, Niépce pose sa plaque à la fenêtre, face aux toits. Après de longues heures de pose, il obtient la plus ancienne photo conservée.",
+    origine: "Du grec « hêlios », le soleil, et « graphein », écrire. Niépce a choisi ce nom avant que le mot « photographie » ne s'impose.",
+  },
+  "Camera obscura": {
+    scene: "Dans une pièce noire, un petit trou dans le volet : sur le mur d'en face, la rue apparaît, la tête en bas.",
+    origine: "Latin : « chambre noire ». C'est de cette « camera » que vient le nom anglais de l'appareil photo.",
+  },
+  "Essieu": {
+    scene: "La charrette est trop chargée : l'essieu casse, et les melons dévalent la rue.",
+    origine: "Du latin « axis », l'axe : « axe » et « essieu » ont la même origine. Pour les anciens, le ciel aussi tournait autour d'un axe.",
+  },
+  "Armoiries": {
+    scene: "Sous le casque, impossible de reconnaître le chevalier : on regarde les armoiries peintes sur son bouclier.",
+    origine: "De l'ancien français « armoier », orner d'armes. Les armes du chevalier, ce sont aussi les dessins de son blason.",
+  },
+  "Théocratie": {
+    scene: "Dans une théocratie, désobéir à la loi, c'est aussi désobéir à Dieu : difficile de faire appel.",
+    origine: "Du grec « theos », dieu, et « kratos », le pouvoir. Le mot vient de l'historien Flavius Josèphe, au Iᵉʳ siècle.",
+  },
+  "Gond": {
+    scene: "Quelqu'un a fini le gâteau sans prévenir : elle sort de ses gonds, et la porte claque.",
+    origine: "Du latin « gomphus », la cheville, venu du grec. Une porte sortie de ses gonds ne tient plus, une personne non plus.",
+  },
+  "Hermétiste": {
+    scene: "Dans Notre-Dame de Paris, l'archidiacre Frollo étudie la cathédrale en hermétiste : il cherche dans les sculptures le secret de l'or.",
+    origine: "D'Hermès Trismégiste, « trois fois très grand », le sage légendaire à qui l'on attribuait les livres secrets de l'alchimie.",
+  },
+  "Hermétique": {
+    scene: "La boîte est hermétique, la soupe n'a pas coulé. Le mode d'emploi l'est aussi : personne ne l'a compris.",
+    origine: "Encore Hermès Trismégiste : les alchimistes fermaient leurs vases d'un « sceau d'Hermès » pour que rien ne s'échappe.",
+  },
+  "Hiéroglyphique": {
+    scene: "Sa liste de courses est hiéroglyphique : au lieu du persil, il a rapporté des piles.",
+    origine: "Du grec « hieros », sacré, et « gluphein », graver : les Grecs voyaient dans l'écriture égyptienne une gravure sacrée. Champollion l'a déchiffrée en 1822.",
+  },
+  "Fagot": {
+    scene: "Il descend à la cave et remonte une bouteille poussiéreuse : « Celle-là, c'est une bouteille de derrière les fagots. »",
+    origine: "Origine discutée. On cachait les meilleures bouteilles à la cave, derrière le bois, d'où l'expression.",
+  },
+  "Cagneux": {
+    scene: "Le vieux cheval cagneux avance, les genoux rentrés, avec la dignité d'un roi en exil.",
+    origine: "De « cagne », la chienne, en ancien provençal. Plus tard, les élèves des classes littéraires ont joué avec le mot pour baptiser leur « khâgne ».",
+  },
+  "Truand": {
+    scene: "À la Cour des miracles, les truands élisent leur chef et se moquent bien de celui du Louvre.",
+    origine: "D'un mot gaulois qui voulait dire malheureux. Le truand a d'abord été un mendiant, avant de devenir un bandit.",
+  },
+  "Tutélaire": {
+    scene: "Sur le buffet, la photo de l'arrière-grand-mère surveille tout le monde : c'est la figure tutélaire de la famille.",
+    origine: "Du latin « tutela », la protection, qui a aussi donné « tutelle » et « tuteur ».",
+  },
+  "Vidame": {
+    scene: "L'évêque ne pouvait guère se battre lui-même : pour défendre ses terres, il avait son vidame.",
+    origine: "Du latin « vice dominus », à la place du seigneur. Le « vice » est celui de « vice-président », rien à voir avec les péchés.",
+  },
+  "Verroterie": {
+    scene: "Sur le marché, le vendeur jure que c'est de l'émeraude. À trois euros le collier, c'est plutôt de la verroterie.",
+    origine: "De « verre ». Les marchands européens emportaient ces perles colorées pour faire du troc au loin.",
+  },
+  "Rébus": {
+    scene: "Un chat, un pot : tu viens de lire « chapeau ». Voilà un rébus.",
+    origine: "Du latin « rebus », par les choses : on parle avec des objets plutôt qu'avec des lettres.",
+  },
+  "Phébus": {
+    scene: "Dans Notre-Dame de Paris, Esmeralda aime le capitaine Phœbus, beau comme le soleil et à peu près aussi fidèle qu'une girouette.",
+    origine: "Du grec « phoibos », le brillant, un surnom d'Apollon. Hugo a gardé l'ancienne orthographe, Phœbus, pour son capitaine.",
+  },
+  "Cornue": {
+    scene: "Dans le laboratoire de l'alchimiste, une cornue au long cou glougloute sur le feu. Pour l'or, il faudra repasser.",
+    origine: "De « cornu » : son long col recourbé ressemble à une corne.",
+  },
+  "Alambic": {
+    scene: "Des brassées de lavande entrent dans l'alambic ; il en sort, goutte à goutte, quelques flacons d'huile parfumée.",
+    origine: "De l'arabe « al-anbîq », venu du grec « ambix », le vase. Une phrase « alambiquée » a fait trop de détours dans les tuyaux.",
+  },
+  "Aporie": {
+    scene: "« Cette phrase est fausse. » Si elle est vraie, elle est fausse ; si elle est fausse, elle est vraie. Bienvenue dans une aporie.",
+    origine: "Du grec « aporia », de « a- », sans, et « poros », le passage. Beaucoup de dialogues de Platon finissent ainsi, sans réponse.",
+  },
+  "D'humeur massacrante": {
+    scene: "Réveil en retard, plus de café, chaussette mouillée : à huit heures, il est déjà d'humeur massacrante.",
+    origine: "De « massacrer ». Par exagération, l'humeur est si mauvaise qu'elle semble prête à tout casser.",
+  },
+  "Logarithme": {
+    scene: "Avec la base 10, le logarithme de 1 000 est 3 : il suffit de compter les zéros.",
+    origine: "Mot forgé par l'Écossais John Napier en 1614, du grec « logos », le rapport, et « arithmos », le nombre. Ses tables ont fait gagner un temps fou aux astronomes.",
+  },
+  "Accessit": {
+    scene: "Ni premier ni deuxième prix, mais un cinquième accessit : la famille a quand même encadré le diplôme.",
+    origine: "Latin : « il s'est approché ». C'est le prix de celui qui est passé tout près.",
+  },
+  "Paléographe": {
+    scene: "Trois heures sur une tache brune : la paléographe sourit, elle vient de lire un nom vieux de sept cents ans.",
+    origine: "Du grec « palaios », ancien, et « graphein », écrire. À Paris, l'École des chartes forme des « archivistes paléographes ».",
+  },
+  "Calotype": {
+    scene: "Sur un calotype, les pierres semblent dessinées au fusain : le grain du papier adoucit toute l'image.",
+    origine: "Du grec « kalos », beau, et « tupos », l'empreinte. L'Anglais Talbot l'a breveté en 1841 : un seul négatif permettait plusieurs tirages.",
+  },
+  "En vain": {
+    scene: "Il appelle le chat, secoue les croquettes, supplie : en vain. Le chat regarde ailleurs.",
+    origine: "De « vain », du latin « vanus », vide, comme « vanité » et « s'évanouir ».",
+  },
+  "Énumérer": {
+    scene: "Le serveur énumère les vingt-deux parfums de glace. Au dernier, tu as oublié les vingt et un premiers.",
+    origine: "Du latin « enumerare », compter en entier, de « numerus », le nombre.",
+  },
+  "Réminiscence": {
+    scene: "Quelques notes par une fenêtre ouverte, et voilà la réminiscence d'un été dont il ne sait plus l'année.",
+    origine: "Du latin « reminisci », se souvenir. Pour Platon, apprendre, c'est se rappeler ce que l'âme savait déjà : c'est sa théorie de la réminiscence.",
+  },
+  "Arc-boutant": {
+    scene: "Fais le tour d'une cathédrale gothique : dehors, de grands bras de pierre retiennent les murs. Ce sont les arcs-boutants.",
+    origine: "De « arc » et de « bouter », pousser. Jeanne d'Arc voulait « bouter » les Anglais hors de France : c'est le même verbe.",
+  },
+  "Rebut": {
+    scene: "Il récupère des chaises mises au rebut sur le trottoir et en fait les plus belles de la rue.",
+    origine: "De « rebuter », repousser. Le rebut, c'est ce qu'on écarte, et parfois à tort.",
+  },
+  "Abside": {
+    scene: "Le matin, le soleil entre par les vitraux de l'abside : dans beaucoup d'églises, elle regarde vers l'est.",
+    origine: "Du grec « hapsis », la voûte, l'arc. C'est le même mot que les « apsides », les points extrêmes d'une orbite.",
+  },
+  "Médiologie": {
+    scene: "La même déclaration par lettre, par SMS ou en vocal n'aura pas le même effet : voilà une question de médiologie.",
+    origine: "Mot lancé par Régis Debray en 1979. « Ceci tuera cela », écrivait déjà Hugo : le livre imprimé allait remplacer la cathédrale, le grand livre de pierre.",
+  },
+  "Cinématographe": {
+    scene: "Le 28 décembre 1895, au Grand Café, à Paris, trente-trois spectateurs paient pour voir les films des frères Lumière.",
+    origine: "Du grec « kinêma », le mouvement, et « graphein », écrire. Le mot a rétréci en route : cinématographe, cinéma, ciné.",
+  },
+  "Cyberutopie": {
+    scene: "« Grâce à Internet, tout le monde va enfin se comprendre ! » C'était la cyberutopie, avant les commentaires.",
+    origine: "De « cyber », tiré de « cybernétique », du grec « kubernan », tenir le gouvernail, et d'« utopie », le lieu qui n'existe nulle part.",
+  },
+  "Magma": {
+    scene: "Son sac est un magma de tickets, de miettes et de câbles. Les clés sont au fond, évidemment.",
+    origine: "Du grec « magma », la pâte pétrie. Quand il sort du volcan et perd ses gaz, le magma prend le nom de lave.",
+  },
+  "Hugolien": {
+    scene: "Une tempête, un bossu, une cathédrale et trois pages sur les toits de Paris : c'est hugolien.",
+    origine: "De Victor Hugo. Pour faire l'adjectif, on a glissé un « l » entre le nom et « -ien », plus facile à prononcer.",
+  },
+  "Laudator temporis acti": {
+    scene: "« Avant, les tomates avaient du goût, les étés étaient chauds et les jeunes polis » : voilà un laudator temporis acti.",
+    origine: "Latin d'Horace, dans son Art poétique : celui qui fait l'éloge du temps passé. Il se moquait déjà du « c'était mieux avant », il y a deux mille ans.",
+  },
+  "Creuset": {
+    scene: "Marseille, creuset de la Méditerranée : dans la même rue, dix accents et autant de cuisines.",
+    origine: "De l'ancien français « croisuel », une sorte de lampe, déformé parce qu'on a cru y entendre « creux ». Les alchimistes y cherchaient leur pépite.",
+  },
+  "Calligraphie": {
+    scene: "Un seul trait de pinceau, une seule respiration : en calligraphie, pas de touche « effacer ».",
+    origine: "Du grec « kallos », la beauté, et « graphein », écrire : la belle écriture.",
+  },
+  "Badigeonner": {
+    scene: "Trois ans, la varicelle, et de la lotion partout : on a badigeonné l'enfant, le pyjama et un peu le chien.",
+    origine: "De « badigeon », la couche de chaux des murs. Hugo détestait ceux qui badigeonnaient les vieilles églises.",
+  },
+  "Mutilation": {
+    scene: "Des rois de pierre sans tête, des vitraux remplacés par du verre blanc : Hugo a dressé la liste des mutilations de Notre-Dame.",
+    origine: "Du latin « mutilare », couper, retrancher une partie.",
+  },
+  "Inaptitude": {
+    scene: "Trois plantes grasses mortes de soif : son inaptitude au jardinage est désormais prouvée.",
+    origine: "Du latin « aptus », qui convient, comme « apte » et « adapter », avec le « in- » qui dit non.",
+  },
+  "Moulage": {
+    scene: "Au musée, un dieu grec en plâtre, parfait jusqu'au bout du nez : c'est un moulage, l'original est à Athènes.",
+    origine: "De « moule », du latin « modulus », la mesure, qui a aussi donné « module ». La moule de la marinière, elle, vient d'un autre mot.",
+  },
+  "Perfide": {
+    scene: "« J'adore ta robe, elle cache tout ! » Le sourire est doux, le compliment est perfide.",
+    origine: "Du latin « perfidus », qui trahit sa foi, sa parole (« fides »). D'où la « perfide Albion », surnom moqueur de l'Angleterre.",
+  },
+  "Aubaine": {
+    scene: "Une place gratuite juste devant le cinéma, un samedi soir : quelle aubaine !",
+    origine: "De « aubain », l'étranger. Autrefois, à sa mort, le seigneur ou le roi prenait ses biens : c'était le « droit d'aubaine ». Triste pour l'un, aubaine pour l'autre.",
+  },
+  "Insatiable": {
+    scene: "« Et pourquoi la lune nous suit ? Et pourquoi elle tombe pas ? » À cinq ans, la curiosité est insatiable.",
+    origine: "Du latin « satis », assez, comme « satisfaire » et « rassasier ». L'insatiable ne dit jamais « assez ».",
+  },
+  "Bûcher": {
+    scene: "L'examen est demain : café, fiches et chaussettes dépareillées, il bûche depuis l'aube.",
+    origine: "De « bûche », le morceau de bois. Le verbe voulait d'abord dire tailler le bois : celui qui bûche s'attaque à son cours comme à un tronc.",
+  },
+  "Dupe": {
+    scene: "« C'est pas moi, c'est le chat », dit-il, des miettes plein le pull. Personne n'est dupe, surtout pas le chat.",
+    origine: "Sans doute de la huppe, un oiseau jugé stupide : « de huppe » serait devenu « dupe ». Le mot vient de l'argot des voleurs.",
+  },
+  "Bachot": {
+    scene: "Au bord du lac, un vieux bachot à fond plat : dès que tu te lèves, il tangue et tout le monde crie.",
+    origine: "La barque vient de « bac », le bateau qui traverse la rivière. L'autre bachot, celui des lycéens, vient de « baccalauréat » : deux mots jumeaux, mais pas parents.",
+  },
+  "Godiller": {
+    scene: "Debout à l'arrière, un seul aviron en main, il godille : la barque avance en remuant la queue comme un poisson.",
+    origine: "De « godille », l'aviron placé à l'arrière. Les skieurs ont repris le mot pour leurs petits virages serrés.",
+  },
+  "Badois": {
+    scene: "À Strasbourg, tu traverses le Rhin, et te voilà sur la rive badoise : on te dit bonjour en allemand.",
+    origine: "De Bade, « Baden » en allemand, un nom lié aux bains. La ville de Baden-Baden doit le sien à ses sources chaudes.",
+  },
+  "Sermon": {
+    scene: "Rentré à minuit cinq au lieu de minuit, il a droit à un sermon de trois quarts d'heure. Pour cinq minutes.",
+    origine: "Du latin « sermo », la conversation. À l'origine, on avait donc le droit de répondre.",
+  },
+  "Semonce": {
+    scene: "Après l'histoire du ballon et de la vitre, la semonce a été longue, et méritée.",
+    origine: "De l'ancien français « semondre », inviter, convoquer. En mer, le coup de semonce ordonne à un navire de se faire connaître ou de s'arrêter.",
+  },
+  "Ours mal léché": {
+    scene: "Il grogne « bonjour », prend son café et disparaît. Un ours mal léché, mais il a réparé la voiture de tout l'immeuble.",
+    origine: "On croyait que l'ourson naissait sans forme, et que sa mère le façonnait en le léchant. Mal léché, il restait mal fini.",
+  },
+  "Concave": {
+    scene: "Regarde-toi dans le creux d'une cuillère, côté concave : te voilà la tête en bas.",
+    origine: "Du latin « concavus », creux. Pour ne pas le confondre avec « convexe » : dans concave, il y a « cave », et une cave, c'est creux.",
+  },
+  "Perplexité": {
+    scene: "Il reste quatre vis et l'armoire est montée. Il contemple les vis avec perplexité.",
+    origine: "Du latin « perplexus », emmêlé, de la même famille que « complexe ». La pensée fait des nœuds.",
+  },
+  "En outre": {
+    scene: "« Je ne peux pas venir : je travaille. En outre, je n'ai pas été invité. »",
+    origine: "De « outre », du latin « ultra », au-delà, comme dans « outre-mer » : on va plus loin que ce qu'on vient de dire.",
+  },
+  "Péril": {
+    scene: "« Traverser cette cuisine pieds nus, à tes risques et périls » : un verre vient de s'y casser.",
+    origine: "Du latin « periculum », l'essai, le risque, de la même famille qu'« expérience ». Essayer, c'était déjà risquer.",
+  },
+  "Damnation": {
+    scene: "« Damnation ! » s'écrie le méchant du film, pendant que le héros saute par la fenêtre.",
+    origine: "Du latin « damnare », condamner, de « damnum », le dommage. Berlioz en a fait une œuvre : La Damnation de Faust.",
+  },
+  "Félicité": {
+    scene: "Premier jour de vacances, pas de réveil, le bruit de la mer : la félicité.",
+    origine: "Du latin « felix », heureux, comme le prénom Félix et le verbe « féliciter ». C'est aussi le prénom de la servante, dans Un cœur simple, de Flaubert.",
+  },
+  "Réprouvé": {
+    scene: "Dans Les Misérables, aucune auberge ne veut de Jean Valjean, l'ancien bagnard : c'est un réprouvé.",
+    origine: "Du latin « reprobare », rejeter après examen, de la même famille que « prouver ». En religion, c'est celui que Dieu écarte.",
+  },
+  "Publicain": {
+    scene: "Dans la parabole, le pharisien remercie Dieu d'être meilleur que les autres ; le publicain demande seulement pardon. C'est lui qui rentre chez lui pardonné.",
+    origine: "Du latin « publicanus », de « publicum », le trésor public. Comme on l'accusait de se servir au passage, il avait très mauvaise réputation.",
+  },
+  "Préformer": {
+    scene: "Au XVIIᵉ siècle, certains savants croyaient l'être humain déjà préformé, minuscule et complet, dans la cellule dont il naît.",
+    origine: "Du latin « prae », avant, et « formare », former. Cette vieille théorie s'appelle la préformation.",
+  },
+  "Par ouï-dire": {
+    scene: "Je connais ce restaurant par ouï-dire : le cousin d'un collègue y aurait très bien mangé, en 2009.",
+    origine: "De « ouïr », entendre, et « dire » : on a entendu dire. « Ouïr » a presque disparu, mais on a gardé l'ouïe.",
+  },
+  "Intemporel": {
+    scene: "Une chemise blanche et un jean : sur la photo de 1960 ou celle d'hier, c'est intemporel.",
+    origine: "Du latin « tempus », le temps, avec un « in- » qui dit non : le temps n'a pas de prise.",
+  },
+  "Enceinte": {
+    scene: "« Dans l'enceinte de l'établissement ! » Quand la phrase du proviseur commence comme ça, c'est mauvais signe.",
+    origine: "De l'ancien verbe « enceindre », entourer comme avec une ceinture. L'enceinte du lieu est la muraille qui l'entoure.",
+  },
+  "Consigner": {
+    scene: "La capitaine consigne tout dans son carnet de bord : le vent, les dauphins et qui a fini les biscuits.",
+    origine: "Du latin « consignare », marquer d'un sceau, de « signum », le signe. Au collège, être consigné, c'est rester quand les autres sortent.",
+  },
+  "Pugilat": {
+    scene: "Il restait une seule part de tarte pour deux cousins : on a frôlé le pugilat.",
+    origine: "Du latin « pugilatus », le combat à coups de poing, de la même famille que « pugnus », le poing. C'était une épreuve des Jeux olympiques antiques.",
+  },
+  "Instigateur": {
+    scene: "Trois enfants trempés, un tuyau d'arrosage, et le quatrième, tout sec, qui regarde ses chaussures : voilà l'instigateur.",
+    origine: "Du latin « instigare », piquer, exciter. À ne pas confondre avec l'investigateur : l'un lance l'affaire, l'autre enquête dessus.",
+  },
+  "Blâme": {
+    scene: "Une blague de trop par mail, envoyée à toute l'entreprise : il récolte un blâme, et quelques fous rires.",
+    origine: "Du même mot que « blasphème » : le latin « blasphemare », venu du grec. L'un a visé les gens, l'autre est resté contre Dieu.",
+  },
+  "Carence": {
+    scene: "Sur les longs voyages en mer, les marins perdaient leurs dents : c'était le scorbut, une carence en vitamine C.",
+    origine: "Du latin « carere », manquer de. Le « délai de carence », ce sont les jours où l'indemnité manque.",
+  },
+  "Suprapersonnel": {
+    scene: "Dans le stade, soixante mille voix chantent ensemble : pendant une minute, il se passe quelque chose de suprapersonnel.",
+    origine: "Du latin « supra », au-dessus. Jung s'intéressait à ce qui, en nous, dépasse notre petite personne.",
+  },
+  "Jargon": {
+    scene: "« On fait un call pour prioriser les quick wins » : traduction du jargon, on s'appelle et on commence par le plus facile.",
+    origine: "D'abord le gazouillis des oiseaux, puis l'argot des voleurs : le poète Villon a écrit des ballades en jargon.",
+  },
+  "Omniscience": {
+    scene: "Elle sait que tu as mangé avant le dîner, et même quoi : l'omniscience des grands-mères.",
+    origine: "Du latin « omnis », tout, et « scientia », la science. Si Dieu sait tout d'avance, sommes-nous libres ? Les philosophes se le demandent depuis des siècles.",
+  },
+  "Prédication": {
+    scene: "La légende raconte que saint François d'Assise a fait une prédication aux oiseaux, et qu'ils l'ont écouté jusqu'au bout.",
+    origine: "Du latin « praedicare », proclamer devant tous, qui a aussi donné « prêcher ». Rien à voir avec une prédiction, qui annonce l'avenir.",
+  },
+  "Emphatique": {
+    scene: "« Ô pain sublime, ô croûte divine ! » Un peu emphatique, pour commander une baguette.",
+    origine: "Du grec « emphasis », l'apparence, puis l'expression forte. À trop appuyer, on finit par sonner faux.",
+  },
+  "Désuet": {
+    scene: "Un téléphone à cadran, des napperons, une horloge qui sonne : le charme désuet de la maison de vacances.",
+    origine: "Du latin « desuetus », dont on a perdu l'habitude, comme « désuétude ».",
+  },
+  "Ignominieusement": {
+    scene: "Il promettait de gagner les doigts dans le nez : il a perdu ignominieusement, contre un enfant de six ans.",
+    origine: "Du latin « ignominia », le déshonneur. On y a vu la perte du « nomen », le nom : sans honneur, plus de nom.",
+  },
+  "Gazouillement": {
+    scene: "Cinq heures du matin, fenêtre ouverte : un premier gazouillement, puis tout le jardin s'y met.",
+    origine: "De « gazouiller », un mot qui imite le bruit, comme « jaser ».",
+  },
+  "Algarade": {
+    scene: "Deux voitures, une seule place : l'algarade a duré dix minutes. Un scooter s'est garé entre-temps.",
+    origine: "De l'espagnol « algarada », venu de l'arabe « al-ghâra », l'attaque surprise. Les cavaliers sont partis, la dispute est restée.",
+  },
+  "Rustre": {
+    scene: "Il se sert le premier, parle la bouche pleine et ne dit pas merci : un rustre, mais avec une très belle montre.",
+    origine: "Du latin « rusticus », de la campagne, comme « rustique ». Les gens de la ville ont fait du paysan une insulte.",
+  },
+  "Épinette": {
+    scene: "Dans le salon, la jeune fille joue de l'épinette : un petit son pincé, vif et léger.",
+    origine: "De l'italien « spinetta », sans doute de « spina », l'épine : de petites pointes y pincent les cordes. L'arbre du Québec, lui, a des aiguilles.",
+  },
+  "Happer": {
+    scene: "Il tend sa crêpe pour la montrer : un goéland la happe et s'envole avec.",
+    origine: "Peut-être d'un mot qui imite le claquement des mâchoires. Un bon roman aussi nous happe, et il est déjà deux heures du matin.",
+  },
+  "Harnaché": {
+    scene: "Casque, genouillères, coudières, gilet fluo : harnaché comme un chevalier, il part en trottinette acheter du pain.",
+    origine: "De « harnais », d'abord l'armure et l'équipement de l'homme d'armes, sans doute d'un mot scandinave pour les provisions d'armée.",
+  },
+  "Réprimande": {
+    scene: "Le chiot a mangé une pantoufle. Il écoute la réprimande, l'oreille basse, en regardant déjà l'autre.",
+    origine: "Du latin « reprimenda », qui veut dire « qui doit être réprimée », sous-entendu la faute. C'est la famille de « réprimer ».",
+  },
+  "Se tenir coi": {
+    scene: "« Qui a cassé la lampe ? » Les deux frères se tiennent cois. Même le chien ne respire plus.",
+    origine: "Du latin « quietus », tranquille, comme « quiet » en anglais et « quiétude » en français. Au féminin, on dit « coite ».",
+  },
+  "Dualité": {
+    scene: "Le jour, comptable discret ; la nuit, roi du karaoké : une belle dualité.",
+    origine: "Du latin « dualis », de « duo », deux. Enfant, Jung sentait en lui deux personnalités, qu'il appelait le numéro 1 et le numéro 2.",
+  },
+  "Enjoliver": {
+    scene: "La sardine de l'an dernier est devenue un thon, puis un requin : l'oncle enjolive un peu.",
+    origine: "De « joli ». L'enjoliveur de la voiture fait pareil : il cache la roue et la rend plus belle.",
+  },
+  "Assaillir": {
+    scene: "À peine rentrée de voyage, elle est assaillie de questions, surtout celle-ci : « Tu nous as rapporté quoi ? »",
+    origine: "Du latin « assilire », sauter sur, de « salire », sauter. « Assaut » est de la même famille.",
+  },
+  "Providentia specialis": {
+    scene: "Il rate son bus, et rencontre à l'arrêt l'amour de sa vie. Le hasard ? Lui parle de providentia specialis.",
+    origine: "Latin des théologiens : la providence générale veille sur le monde entier, la « specialis » s'occupe de toi en particulier.",
+  },
+  "Anodin": {
+    scene: "« Au fait, tu fais quoi samedi ? » Une question anodine en apparence : il a un déménagement.",
+    origine: "Du grec « anôdunos », sans douleur. Les médecins appelaient « anodins » les remèdes qui calmaient la douleur.",
+  },
+  "Sot": {
+    scene: "Au XVᵉ siècle, dans les « soties », des acteurs déguisés en sots disaient au public des vérités bien senties.",
+    origine: "Origine inconnue. Sot, sceau, seau, saut : on raconte qu'un sot portait dans un seau le sceau du roi, qu'il fit un saut, et que tout tomba. Comment écrire « les quatre » ?",
+  },
+  "Coutumier": {
+    scene: "Encore en retard, encore « à cause du métro » : il est coutumier du fait, et il vient à pied.",
+    origine: "De « coutume ». Le droit coutumier naît des habitudes, pas d'une loi écrite au départ.",
+  },
+  "Consistoire": {
+    scene: "Les cardinaux sont réunis autour du pape : le consistoire est ouvert.",
+    origine: "Du latin « consistorium », le lieu où l'on se tient ensemble. Les protestants et les juifs emploient aussi le mot pour leurs assemblées.",
+  },
+  "Charron": {
+    scene: "Le charron pose le cercle de fer brûlant sur la roue, puis verse de l'eau : le fer rétrécit et serre le bois pour des années.",
+    origine: "De « char ». Le métier a presque disparu, mais il reste un nom de famille : Charron.",
+  },
+  "Cruche": {
+    scene: "« Tant va la cruche à l'eau qu'à la fin elle se casse » : il sautait la barrière tous les jours, jusqu'à aujourd'hui.",
+    origine: "D'un mot germanique pour le pot. La cruche est creuse : il n'en fallait pas plus pour en faire une insulte.",
+  },
+  "Étain": {
+    scene: "Sur la cheminée, des pichets d'étain que personne n'utilise et que tout le monde doit épousseter.",
+    origine: "Du latin « stannum », d'où son symbole chimique, Sn. Mélangé au cuivre, il donne le bronze, qui a donné son nom à tout un âge.",
+  },
+  "Jubilé": {
+    scene: "En 2022, Élisabeth II fête son jubilé de platine : soixante-dix ans de règne.",
+    origine: "De l'hébreu « yobel », la corne de bélier qui annonçait, tous les cinquante ans, une année de libération. Le latin l'a rapproché de « jubilare », pousser des cris de joie.",
+  },
+  "Laïque": {
+    scene: "À l'école laïque, on apprend la même chose quelle que soit la religion de ses parents, ou s'ils n'en ont pas.",
+    origine: "Du grec « laikos », qui est du peuple, de « laos », le peuple. Le laïque, c'était d'abord celui qui n'était pas prêtre.",
+  },
+  "Aigrelet": {
+    scene: "Un petit vin blanc, léger et aigrelet : on grimace à la première gorgée, on en redemande à la deuxième.",
+    origine: "Diminutif d'« aigre », du latin « acer », piquant. Le vinaigre est, mot à mot, un vin aigre.",
+  },
+  "Émerger": {
+    scene: "Midi. Une main sort de la couette, puis une touffe de cheveux : il émerge.",
+    origine: "Du latin « emergere », sortir de l'eau, le contraire d'« immerger ». Les idées aussi remontent à la surface.",
+  },
+  "Supraterrestre": {
+    scene: "Un rayon perce les nuages et n'éclaire que le clocher : une lumière supraterrestre, pendant dix secondes.",
+    origine: "Du latin « supra », au-dessus, et de « terrestre ». C'est ce qui dépasse notre monde, pas forcément une soucoupe volante.",
+  },
+  "Communio": {
+    scene: "Enfant, Jung attendait beaucoup de sa première communion. Il raconte dans ses souvenirs qu'il n'y a ressenti que du vide.",
+    origine: "Latin : mise en commun, partage, de la famille de « communis », commun. C'est le mot derrière « communion ».",
+  },
+  "Graminée": {
+    scene: "Au printemps, les graminées envoient leur pollen : un mouchoir dans chaque poche, et on éternue en chœur.",
+    origine: "Du latin « gramen », l'herbe, qui a aussi donné « gramineus ». Le blé, le riz, le maïs et même le bambou sont des graminées.",
+  },
 };

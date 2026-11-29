@@ -94,3 +94,27 @@ const sorties = {
     fin: "Va, et reviens avec une chose de plus dans les yeux."
   }
 };
+
+// Les mots faciles à placer : soutenus, mais naturels dans une conversation (choisis à la main le 2026-11-29)
+const motsFaciles = [
+  "Tergiverser", "Pantois", "Narquois", "Désuétude", "Galvauder", "Immuable", "Ingénu", "Prosaïque", "Trivial",
+  "Minauder", "Ambivalent", "Éberlué", "Enclin", "Hétéroclite", "Irrévérencieux", "Onirique", "Rétropédaler",
+  "Tiraillé", "Versatile", "Allégresse", "Aplomb", "Appétence", "Archaïque", "Embruns", "Effluves", "Envenimer",
+  "Illusoire", "Inopinément", "Malléable", "Risible", "Ronchon", "Tatillon", "Ahuri", "Austère", "Boutade",
+  "Burlesque", "Désarroi", "Digression", "Éclectique", "Farfelu", "Rocambolesque", "Fortuit", "Frivole",
+  "Galvaniser", "Goguenard", "Hagard", "Humer", "Impérissable", "Implacable", "Inéluctable", "Insipide",
+  "Nébuleux", "Oisiveté", "Pédant", "Perplexe", "Pittoresque", "Pompeux", "Prodiguer", "Renfrogné", "Sciemment",
+  "Guilleret", "Hirsute", "Toiser", "S'enticher", "Affable", "Peccadille", "Émoi", "Indicible", "Éluder",
+  "Péricliter", "Volubile", "Leitmotiv", "Tacite", "Élucider", "Furibond", "Flegme", "Indolent", "Laconique",
+  "Enjôleur", "Fureter", "Épris", "Prouesse", "Morne", "Bévue", "Circonspect", "Empoté", "Probant",
+  "Endimanché", "Dichotomie", "Lubie", "Tintamarre", "Bombance", "Fourbu", "Flegmatique", "Péremptoire",
+  "Dilettante", "Choyer", "Abasourdi", "Imminent", "Fastueux", "Bougonner", "Équivoque", "Incongru", "Ferveur",
+  "Candeur", "Autodérision", "Badinage", "Chipoter", "Concis", "Déconcertant", "Décousu", "Dépit", "Désillusion",
+  "Emblématique", "Esquiver", "Exorbitant", "Fastidieux", "Foisonnement", "Futile", "Girouette", "Idyllique",
+  "Insaisissable", "Jubiler", "Loquace", "Narguer", "Obnubilé", "Obsolète", "Papoter", "Péripétie", "Plénitude",
+  "Pointilleux", "Ressasser", "Rétorquer", "Savourer", "Succinct", "Trinquer", "Volage", "Atypique", "Verve",
+  "Idylle", "Calembour", "Téméraire", "Désopilant", "Réticence", "Énergumène", "Nigaud", "Facétie", "Caquet",
+  "Indélébile", "Naguère", "En un tournemain", "Espièglerie", "Irrépressible", "À bon escient", "À la dérobée",
+  "Quintessence", "De guingois", "En catimini", "Griserie", "Sempiternel", "Batifoler", "Délectation",
+  "D'arrache-pied", "Placide", "Rengaine", "Se bidonner", "Arborer"
+];
