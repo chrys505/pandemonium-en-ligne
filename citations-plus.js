@@ -108,7 +108,12 @@ const citationsPlus = [
   ["Car j'ai de chaque chose extrait la quintessence, / Tu m'as donné ta boue et j'en ai fait de l'or.", "Charles Baudelaire, projet d'épilogue des Fleurs du mal"],
   // Note du 2026-11-29
   ["L'Égypte l'eût pris pour le dieu de ce temple ; le moyen âge l'en croyait le démon ; il en était l'âme.", "Victor Hugo, Notre-Dame de Paris (à propos de Quasimodo)"],
-  ["L'amour qui meut le soleil et les autres étoiles.", "Dante, La Divine Comédie (dernier vers du Paradis)"]
+  ["L'amour qui meut le soleil et les autres étoiles.", "Dante, La Divine Comédie (dernier vers du Paradis)"],
+  // Note du 2026-11-30 (textes vérifiés dans le roman, sur Wikisource)
+  ["Le grain est dans le sillon, la moisson certainement sera belle.", "Victor Hugo, Notre-Dame de Paris (note de 1832)"],
+  ["Maître Andry leva les yeux, parut mesurer un instant la hauteur du pilier, la pesanteur du drôle, multiplia mentalement cette pesanteur par le carré de la vitesse, et se tut.", "Victor Hugo, Notre-Dame de Paris (Jehan, perché sur son pilier, menace de lui tomber sur la tête)"],
+  ["Un rire tellement inextinguible qu'Homère eût pris tous ces manants pour des dieux.", "Victor Hugo, Notre-Dame de Paris (le concours de grimaces)"],
+  ["Il n'y avait pas une oreille plus attentive, pas un cœur plus palpitant, pas un œil plus hagard, pas un cou plus tendu, que l'œil, l'oreille, le cou et le cœur de l'auteur.", "Victor Hugo, Notre-Dame de Paris (Gringoire écoute sa propre pièce)"]
 ];
 
 // Expressions : [expression, sens]

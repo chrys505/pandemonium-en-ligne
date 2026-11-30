@@ -116,5 +116,5 @@ const motsFaciles = [
   "Idylle", "Calembour", "Téméraire", "Désopilant", "Réticence", "Énergumène", "Nigaud", "Facétie", "Caquet",
   "Indélébile", "Naguère", "En un tournemain", "Espièglerie", "Irrépressible", "À bon escient", "À la dérobée",
   "Quintessence", "De guingois", "En catimini", "Griserie", "Sempiternel", "Batifoler", "Délectation",
-  "D'arrache-pied", "Placide", "Rengaine", "Se bidonner", "Arborer"
+  "D'arrache-pied", "Placide", "Rengaine", "Se bidonner", "Arborer", "Saugrenu", "Patraque", "Escamoter", "Affubler", "Incartade"
 ];

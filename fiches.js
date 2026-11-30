@@ -8328,4 +8328,853 @@ const fiches = {
     scene: "Au printemps, les graminées envoient leur pollen : un mouchoir dans chaque poche, et on éternue en chœur.",
     origine: "Du latin « gramen », l'herbe, qui a aussi donné « gramineus ». Le blé, le riz, le maïs et même le bambou sont des graminées.",
   },
+  // Série 22 : note du 2026-11-30 (Notre-Dame de Paris, la note de 1832 et le livre premier)
+  "Microcosme": {
+    scene: "La machine à café du bureau : des alliances, des rumeurs, un chef, des rebelles. Tout un microcosme en trois mètres carrés.",
+    origine: "Du grec « mikros », petit, et « kosmos », le monde. Les anciens voyaient dans l'être humain un univers en miniature.",
+  },
+  "Sourdre": {
+    scene: "Entre deux pierres, l'eau sourd goutte à goutte. C'est là que commence la rivière.",
+    origine: "Du latin « surgere », se lever, comme « surgir ». Le nom « source » vient de ce verbe. Rien à voir avec l'oreille.",
+  },
+  "Sillon": {
+    scene: "Le laboureur se retourne : son sillon est bien droit. Sur un vinyle, la pointe suit un autre sillon, et c'est la musique qui pousse.",
+    origine: "De l'ancien français « seillon », parent de « sillage ». « Creuser son sillon », c'est poursuivre son œuvre avec patience.",
+  },
+  "Moisson": {
+    scene: "Elle rentre de la brocante, les bras chargés de livres : belle moisson !",
+    origine: "Du latin « messio », la récolte. Dans le calendrier de la Révolution, le mois des moissons s'appelait messidor.",
+  },
+  "Au rebours de": {
+    scene: "Au rebours de tout le monde, il part en vacances en novembre. La plage est à lui. La pluie aussi.",
+    origine: "D'un mot latin qui évoquait des cheveux rejetés en arrière, mêlé à « reversus », retourné. À rebours, c'est un peu à rebrousse-poil. Huysmans en a fait un titre de roman.",
+  },
+  "Amphore": {
+    scene: "À trente mètres de fond, le plongeur balaie le sable : une amphore romaine, couchée là depuis deux mille ans.",
+    origine: "Du grec « amphoreus », le vase qu'on porte des deux côtés, par ses deux anses. Hugo s'amuse du potier d'Horace : il méditait des amphores et produisait des marmites.",
+  },
+  "Archevêché": {
+    scene: "Au XVᵉ siècle, l'évêché d'Avignon devient un archevêché. Quatre lettres de plus, et beaucoup plus d'autorité.",
+    origine: "Du grec « arkhi- », qui commande, et « episkopos », le surveillant. On retrouve « archi- » dans « architecte », le chef des bâtisseurs.",
+  },
+  "Évêché": {
+    scene: "« Rendez-vous à l'évêché » : à Marseille, la phrase peut aussi mener au commissariat, installé dans l'ancien palais de l'évêque.",
+    origine: "D'« évêque », du grec « episkopos », celui qui veille sur les autres. L'anglais en a fait « bishop ».",
+  },
+  "Équinoxe": {
+    scene: "Deux fois par an, le jour et la nuit font match nul : c'est l'équinoxe.",
+    origine: "Du latin « aequus », égal, et « nox », la nuit. Il y en a un vers le 20 mars, l'autre vers le 22 septembre.",
+  },
+  "Abbaye": {
+    scene: "Les moines se lèvent en pleine nuit pour chanter. Dans l'abbaye, le silence reprend aussitôt après.",
+    origine: "D'« abbé », venu de l'araméen « abba », père. L'abbé est donc, à la lettre, le père de ses moines.",
+  },
+  "Balafre": {
+    scene: "« Un duel ? » demande-t-elle devant sa balafre. « Un placard de cuisine », avoue-t-il.",
+    origine: "Du croisement de « balèvre » et d'un vieux mot qui voulait dire « lippu » : la plaie ouverte ressemble à des lèvres. Le duc Henri de Guise était surnommé le Balafré.",
+  },
+  "Mettre en branle": {
+    scene: "Une sonnerie, et toute la caserne se met en branle : bottes, casques, camion, sirène.",
+    origine: "Le « branle » était un balancement, surtout celui des cloches. C'est ainsi que s'ouvre Notre-Dame de Paris : toutes les cloches sonnent à la volée et réveillent la ville.",
+  },
+  "Châsse": {
+    scene: "Sous l'or et les émaux de la châsse, il y a parfois un seul petit os, et des siècles de pèlerins.",
+    origine: "Du latin « capsa », la boîte, comme « caisse ». La « chasse » au sanglier, sans accent circonflexe, n'a rien à voir.",
+  },
+  "Procession": {
+    scene: "À la boulangerie, le dimanche à onze heures, ce n'est plus une queue, c'est une procession.",
+    origine: "Du latin « procedere », avancer. « Procéder », c'est aussi avancer, mais par étapes.",
+  },
+  "Larron": {
+    scene: "Deux enfants se disputent la dernière crêpe. Le chien, troisième larron, règle la question.",
+    origine: "Du latin « latro », mercenaire, puis voleur. « L'occasion fait le larron » : sans la porte ouverte, pas de vol. Larronnesse est son féminin.",
+  },
+  "Chamarré": {
+    scene: "Son uniforme est si chamarré de médailles qu'on l'entend arriver avant de le voir.",
+    origine: "De « chamarre », une ample robe ornée de galons. Le mot parent « simarre » désigne encore une robe de magistrat.",
+  },
+  "Empanaché": {
+    scene: "Le général est si empanaché que, sous les plumes, on cherche encore la tête.",
+    origine: "De « panache », le bouquet de plumes d'un casque. Cyrano de Bergerac meurt en gardant le sien, au sens figuré : l'élégance du courage.",
+  },
+  "Cohue": {
+    scene: "Premier jour des soldes, huit heures. Les portes s'ouvrent : c'est la cohue, et une chaussure vole.",
+    origine: "Du breton « koc'hu », la halle. Le mot a désigné le marché, puis le bruit et la bousculade qu'on y trouvait.",
+  },
+  "Moralité": {
+    scene: "Il a menti pour éviter la vaisselle, et il a fini par laver celle de tout l'immeuble. Moralité : mieux vaut une éponge qu'un mensonge.",
+    origine: "Du latin « mores », les mœurs. Dans la pièce de Gringoire, les personnages s'appellent Noblesse, Clergé, Marchandise et Labour.",
+  },
+  "Sotie": {
+    scene: "Sur la scène, des « sots » en costume de fou disent au public ce que les sages n'osent pas dire.",
+    origine: "De « sot ». En ancien français, une sotie était d'abord une sottise. André Gide a repris le mot pour présenter Les Caves du Vatican.",
+  },
+  "Farce": {
+    scene: "Le 1ᵉʳ avril, il remplace le sucre par du sel. La farce a fait rire tout le monde, sauf le gâteau.",
+    origine: "Du latin « farcire », remplir. On glissait, dit-on, des scènes drôles dans les grandes pièces religieuses, comme la farce dans la dinde.",
+  },
+  "Mystère": {
+    scene: "Chaque lavage avale une seule chaussette de la paire. Où va-t-elle ? Mystère.",
+    origine: "Du grec « mustês », l'initié, rattaché à un verbe qui veut dire « fermer ». Au Moyen Âge, le mystère devient une grande pièce religieuse, qui peut durer plusieurs jours.",
+  },
+  "Prévôt": {
+    scene: "Au Châtelet, le prévôt de Paris juge, fait arrêter et condamne. Mieux vaut ne pas le croiser les mains pleines.",
+    origine: "Du latin « praepositus », placé devant. C'est le frère ancien de notre « préposé ».",
+  },
+  "Hoqueton": {
+    scene: "Dans la foule, on repère de loin les sergents à leur hoqueton violet. Les voleurs aussi les repèrent, et ils filent.",
+    origine: "Peut-être de l'arabe « al-qutun », le coton, dont on rembourrait la veste. Le hoquet n'y est pour rien.",
+  },
+  "Camelot": {
+    scene: "« Il coupe, il râpe, il chante presque ! » Le camelot vend son épluche-légumes comme un diamant.",
+    origine: "L'étoffe vient de l'arabe « khamlat », des peluches de laine ; on y a ensuite entendu « chameau ». Le vendeur, lui, vient plutôt de « camelote ».",
+  },
+  "Affluer": {
+    scene: "Elle écrit « quelqu'un a un tournevis ? » dans le groupe de l'immeuble. Les réponses affluent : onze tournevis, et une perceuse.",
+    origine: "Du latin « affluere », couler vers. Les gens qui affluent font comme l'affluent d'un fleuve.",
+  },
+  "Surveille": {
+    scene: "La veille, il révise. La surveille, il pense à réviser. C'est déjà un début.",
+    origine: "De « sur- » et « veille » : la veille de la veille. Le verbe « surveiller » lui ressemble, mais c'est une autre histoire.",
+  },
+  "S'épandre": {
+    scene: "Le verre bascule, et le vin s'épand sur la nappe blanche. Tout le monde regarde la tache avancer, personne ne bouge.",
+    origine: "Du latin « expandere », étendre, comme « expansion ». Avec un « r » devant, on obtient « répandre ».",
+  },
+  "Léguer": {
+    scene: "Sa grand-mère ne lui a pas légué de château. Juste la recette du couscous, et c'est mieux.",
+    origine: "Du latin « legare », laisser par testament. Le « legs » vient pourtant de « laisser » ; on l'a écrit avec un « g » pour le rapprocher de « léguer ».",
+  },
+  "Connétable": {
+    scene: "Sur le champ de bataille, après le roi, c'est le connétable qui commande. Du Guesclin en fut un des plus célèbres.",
+    origine: "Du latin « comes stabuli », le comte de l'étable. Le grand chef des armées s'occupait d'abord des écuries.",
+  },
+  "Maréchaussée": {
+    scene: "« Lève le pied, voilà la maréchaussée ! » Au bord de la route, deux képis et un radar.",
+    origine: "De « maréchal », à l'origine le domestique chargé des chevaux. Hugo s'amuse de la suite : prévôté, connétablie, maréchaussée, puis gendarmerie.",
+  },
+  "Coudoyer": {
+    scene: "Dans le métro de huit heures, le patron coudoie le stagiaire, et chacun regarde ses chaussures.",
+    origine: "De « coude », tout simplement. En anglais, on se frotte plutôt les épaules : « to rub shoulders ».",
+  },
+  "Surcot": {
+    scene: "Au château, il fait un froid de pierre. Par-dessus sa cotte, la dame enfile un surcot, et sa suivante lui envie la fourrure.",
+    origine: "De « sur » et « cotte » : le vêtement du dessus. On est en pleine mode des couches.",
+  },
+  "Cotte-hardie": {
+    scene: "Vers 1350, les robes se mettent à épouser le corps. La cotte-hardie fait jaser les moralistes.",
+    origine: "De « cotte », la tunique, et « hardie », audacieuse. On ne sait pas au juste ce qui était hardi dans ce vêtement.",
+  },
+  "Chambranle": {
+    scene: "Sur le chambranle de la cuisine, des traits au crayon : la taille des enfants, année après année. On repeint tout, sauf ça.",
+    origine: "De l'ancien « chambrande », venu du latin « camerare », construire en forme de voûte. « Branler » s'y est sans doute mêlé.",
+  },
+  "Ternir": {
+    scene: "L'argenterie a terni au fond du tiroir. La réputation du majordome aussi, depuis qu'il manque trois cuillères.",
+    origine: "Peut-être d'un mot germanique qui voulait dire « cacher, assombrir ».",
+  },
+  "Tiretaine": {
+    scene: "Au roi la soie, au poète la tiretaine, qui gratte mais tient chaud.",
+    origine: "Sans doute de « tiret », une étoffe précieuse, dont le nom viendrait de Tyr, la ville des soieries. Le mot a fini sur un drap grossier, et peut-être dans le « tartan » écossais.",
+  },
+  "Antipape": {
+    scene: "À la fin du XIVᵉ siècle, il y a un pape à Rome et un autre à Avignon. Chacun excommunie l'autre. L'Église compte aujourd'hui ceux d'Avignon de cette époque parmi les antipapes.",
+    origine: "Du grec « anti », contre, et de « pape ». Tout dépend du camp : chacun appelle antipape le pape de l'autre.",
+  },
+  "Mitre": {
+    scene: "Sur l'échiquier anglais, notre fou devient un évêque, et sa petite fente rappelle la mitre.",
+    origine: "Du grec « mitra », le bandeau qu'on nouait autour de la tête. Sur un toit, la mitre coiffe aussi la cheminée.",
+  },
+  "Chape": {
+    scene: "Après la dispute, une chape de plomb tombe sur le repas. On n'entend plus que les fourchettes.",
+    origine: "Du latin « cappa », la cape à capuchon. Dans l'Enfer de Dante, les hypocrites marchent sous des chapes dorées dehors, et de plomb dedans.",
+  },
+  "Faire amende honorable": {
+    scene: "« C'est moi qui ai fini le fromage. » Il fait amende honorable, devant toute la famille et un plateau vide.",
+    origine: "L'amende honorable était une peine humiliante : le condamné demandait pardon en public, souvent en chemise, un cierge à la main. Rien à voir avec l'amande.",
+  },
+  "Estrade": {
+    scene: "Sur l'estrade, le professeur domine la classe de vingt centimètres. Cela lui a longtemps suffi.",
+    origine: "De l'espagnol « estrado », la salle de réception, puis sa partie surélevée. Un « batteur d'estrade » vient d'un autre mot : l'italien « strada », la route.",
+  },
+  "Brocart": {
+    scene: "Son rideau de brocart pèse dix kilos. Quand elle le tire, on dirait un début d'opéra.",
+    origine: "De l'italien « broccato », l'étoffe brochée. Dans Notre-Dame de Paris, les ambassadeurs ont une estrade de brocart d'or.",
+  },
+  "Basoche": {
+    scene: "Entre deux procès à recopier, les clercs de la basoche montent des farces dans la grand-salle du Palais.",
+    origine: "Du latin « basilica », qui désignait un bâtiment public où l'on rendait la justice. « Basoche » et « basilique » sont donc cousines.",
+  },
+  "Roide": {
+    scene: "Roide dans son costume de mariage, il n'ose plus s'asseoir : le pantalon est loué.",
+    origine: "Du latin « rigidus », qui a aussi donné « rigide ». On a longtemps écrit « roide » ce que nous écrivons « raide ».",
+  },
+  "Le point du jour": {
+    scene: "Il rentre de soirée au point du jour. Le boulanger, lui, travaille déjà depuis longtemps.",
+    origine: "Du verbe « poindre », commencer à paraître, venu du latin « pungere », piquer : le jour pointe. À Paris, un quartier porte ce nom.",
+  },
+  "Cynisme": {
+    scene: "« Bien sûr que je triche, sinon je perdrais », dit-il en souriant. Voilà du cynisme.",
+    origine: "Du grec « kuôn », le chien. Diogène et les philosophes cyniques vivaient sans pudeur ni confort, à la manière des chiens, pour bousculer les conventions.",
+  },
+  "Bailli": {
+    scene: "Deux paysans se disputent une vache. Le bailli écoute et tranche : la vache reste à celui qui la nourrit.",
+    origine: "Du vieux verbe « baillir », administrer. Hugo décrit celui du Palais comme un « magistrat amphibie ».",
+  },
+  "Laquais": {
+    scene: "Le laquais ouvre la portière, porte les paquets, et sait tout sur tout le monde. Surtout, il ne dit rien.",
+    origine: "Origine obscure. Le mot existe aussi en espagnol, « lacayo », et en italien, « lacchè ».",
+  },
+  "Disséminer": {
+    scene: "Un souffle sur le pissenlit, et les graines sont disséminées. Le voisin qui soigne sa pelouse n'a rien vu.",
+    origine: "Du latin « semen », la semence : disséminer, c'est semer de tous côtés. Un « séminaire » était d'abord une pépinière.",
+  },
+  "Purgatoire": {
+    scene: "Trois heures au guichet, puis : « il manque un papier ». Ce n'est pas l'enfer, c'est le purgatoire.",
+    origine: "Du latin « purgare », nettoyer. Chez Dante, c'est une montagne : plus on grimpe, plus on se sent léger.",
+  },
+  "Entonner": {
+    scene: "La mariée coupe le gâteau, et l'oncle entonne sa chanson. La même que l'an dernier, hélas.",
+    origine: "De « ton » : donner le ton. Un autre « entonner », de « tonne », veut dire mettre en tonneau. L'oncle pratique parfois les deux.",
+  },
+  "Pelletier": {
+    scene: "Dans Notre-Dame de Paris, maître Lecornu fournit les fourrures du roi. Les étudiants n'ont retenu que son nom.",
+    origine: "De l'ancien français « pel », la peau. Pelletier est aussi devenu un nom de famille très courant.",
+  },
+  "Apoplectique": {
+    scene: "L'arbitre siffle. Dans les gradins, un papa apoplectique explique les règles à tout le stade.",
+    origine: "De l'apoplexie, du grec « apoplêssein », frapper : c'est l'attaque qui abat d'un coup. Dans le roman, c'est la colère qui empourpre le pelletier.",
+  },
+  "Chiffonner": {
+    scene: "Un détail du film la chiffonne : comment le héros a-t-il traversé un fleuve sans mouiller ses cheveux ?",
+    origine: "De « chiffon ». Un souci qui chiffonne fait un petit pli dans l'esprit, et l'on n'arrive pas à le repasser.",
+  },
+  "Grommeler": {
+    scene: "« Oui, oui, j'y vais… », grommelle l'ado. Le canapé, lui, ne l'a pas senti bouger.",
+    origine: "De l'ancien français « grommer », venu du néerlandais « grommen », gronder. Le mot grogne tout seul.",
+  },
+  "Archidiacre": {
+    scene: "Dans Notre-Dame de Paris, Claude Frollo est archidiacre : le savant austère qu'Esmeralda va faire vaciller.",
+    origine: "Du grec « arkhi- », qui commande, et « diakonos », le serviteur. C'est le chef de ceux qui servent.",
+  },
+  "Clerc": {
+    scene: "« Pas besoin d'être grand clerc pour comprendre » : il y a du chocolat sur le museau du chien, et plus une part de gâteau.",
+    origine: "Du grec « klêros », la part d'héritage, qui a donné « clergé ». Au Moyen Âge, l'instruction était surtout affaire d'Église : le clerc, c'était celui qui savait.",
+  },
+  "Recteur": {
+    scene: "En 1482, le recteur de l'Université de Paris défile en procession. Du haut d'une fenêtre, les étudiants lui offrent un concert d'insultes.",
+    origine: "Du latin « regere », diriger, d'où viennent aussi « régir » et « direction ».",
+  },
+  "Scribe": {
+    scene: "Au Louvre, le Scribe accroupi attend depuis plus de quatre mille ans qu'on lui dicte la suite.",
+    origine: "Du latin « scribere », écrire, qui se cache aussi dans « inscrire » et « manuscrit ». En Égypte, savoir écrire ouvrait bien des portes.",
+  },
+  "Bedeau": {
+    scene: "Un rire fuse pendant la messe. Le bedeau se retourne, son bâton à la main, et le rire devient une toux.",
+    origine: "D'un mot francique, « bidil », le messager de justice. Les universités avaient aussi leurs bedeaux : dans le roman, les étudiants les huent.",
+  },
+  "Massier": {
+    scene: "En tête du cortège, le massier avance à pas lents avec sa masse d'argent. Personne ne songe à le doubler.",
+    origine: "De « masse ». L'arme qui servait à assommer est devenue un bâton de cérémonie.",
+  },
+  "Huche": {
+    scene: "Au fond de la huche, il reste un quignon si dur que même la souris a renoncé.",
+    origine: "Le mot existe depuis l'ancien français ; plus haut, son origine est incertaine. Ce coffre servait à pétrir et à garder le pain. Dans le roman, les étudiants veulent brûler les huches des électeurs.",
+  },
+  "Escabeau": {
+    scene: "Perché sur l'escabeau, il change l'ampoule. Toute la famille le conseille, personne ne tient l'escabeau.",
+    origine: "Du latin « scabellum », le petit banc. Avant de servir à grimper, l'escabeau servait à s'asseoir.",
+  },
+  "Faux-bourdon": {
+    scene: "Un élève lance « à bas le recteur ! », et toute la bande répète en chœur grave : dans le roman, les insultes se chantent en faux-bourdon.",
+    origine: "De « faux » et « bourdon », la voix ou le son grave. Le « faux bourdon », sans trait d'union, est le mâle de l'abeille : il n'a pas de dard.",
+  },
+  "Décrétiste": {
+    scene: "« À bas les décrétistes ! » crie l'étudiant du roman. Il vise les juristes de l'Église, ses professeurs.",
+    origine: "De « décret ». Les décrétistes commentaient le Décret de Gratien, un grand recueil de droit de l'Église, composé au XIIᵉ siècle.",
+  },
+  "Essuyer une bordée": {
+    scene: "Le ministre descend de voiture et essuie une bordée de sifflets. Son sourire tient bon, son chapeau un peu moins.",
+    origine: "La bordée, c'était le tir simultané de tous les canons d'un même bord du navire. « Tirer une bordée », pour un marin, c'était aussi faire la tournée des bars.",
+  },
+  "Quolibet": {
+    scene: "Il arrive en chaussettes jaunes. Les quolibets fusent : « Tu as marché dans une omelette ? »",
+    origine: "Du latin « quod libet », ce qui plaît. C'était d'abord un débat d'université sur un sujet libre ; la discussion est devenue une moquerie.",
+  },
+  "Quodlibétaire": {
+    scene: "Ce jour-là, n'importe qui peut poser n'importe quelle question au maître. C'est la dispute quodlibétaire, une foire aux questions du Moyen Âge.",
+    origine: "De « quod libet », ce qui plaît, comme « quolibet ». Thomas d'Aquin a lui-même répondu à ce genre de questions.",
+  },
+  "Fief": {
+    scene: "La cuisine est le fief de sa belle-mère. Il y entre comme en pays étranger, avec prudence.",
+    origine: "Sans doute d'un mot germanique qui désignait le bétail. La richesse se comptait d'abord en bêtes, puis en terres.",
+  },
+  "Aumusse": {
+    scene: "L'hiver, dans l'église glacée, les chanoines ont leur aumusse de fourrure. Dans le roman, on se moque des grises de la Sainte-Chapelle.",
+    origine: "Du latin médiéval « almutia ». L'allemand « Mütze », le bonnet, est peut-être de la même famille.",
+  },
+  "Ribaud": {
+    scene: "Les ribauds boivent, jouent et chantent à l'auberge. L'aubergiste, elle, compte les verres et les dettes.",
+    origine: "De « riber », se livrer au plaisir. À la cour, le « roi des ribauds » n'avait pas de couronne : c'était un officier chargé de la police autour du roi.",
+  },
+  "En croupe": {
+    scene: "Elle monte en croupe derrière lui et s'accroche. Après dix mètres de galop, elle regrette l'âne.",
+    origine: "D'un mot francique, « kruppa ». La croupe, c'est l'arrière du cheval. Le « croupier » montait d'abord en croupe derrière un cavalier, avant de seconder un joueur.",
+  },
+  "Frêle": {
+    scene: "Une frêle vieille dame, quarante kilos à peine, ouvre le bocal que trois costauds avaient abandonné.",
+    origine: "Du latin « fragilis », comme « fragile ». Les deux mots sont des jumeaux : l'usage a raboté le premier, et les savants ont repris l'autre au latin.",
+  },
+  "Balustrade": {
+    scene: "Ils s'accoudent à la balustrade pour admirer la mer. Son téléphone l'admire encore mieux : il est tombé dedans.",
+    origine: "De l'italien « balaustro », le petit pilier, dont le nom vient de la fleur du grenadier : les deux ont la même forme renflée.",
+  },
+  "Ployer": {
+    scene: "Les branches ploient sous les cerises, et les enfants sous les paniers.",
+    origine: "Du latin « plicare », plier. « Plier » et « ployer » sont le même mot sous deux formes, et « employer » est de la famille.",
+  },
+  "Génuflexion": {
+    scene: "Au pied de l'autel, il fait sa génuflexion. Son genou craque si fort que le curé se retourne.",
+    origine: "Du latin « genu », le genou, et « flectere », fléchir. Le mot annonce exactement le mouvement.",
+  },
+  "Éminence": {
+    scene: "Dans l'ombre de Richelieu, le père Joseph conseille et négocie. On le surnomme l'éminence grise, pour sa robe de moine.",
+    origine: "Du latin « eminere », s'élever au-dessus. C'est une colline, ou un cardinal. Pour en faire encore plus, on dit « éminentissime ».",
+  },
+  "Illustrissime": {
+    scene: "« Et voici l'illustrissime champion de pétanque du camping ! » Il salue, la main sur le cœur et la boule sous le bras.",
+    origine: "De l'italien « illustrissimo » : « -issime » pousse l'adjectif au maximum, comme dans « richissime ».",
+  },
+  "Brigandine": {
+    scene: "Vu de loin, on croirait un élégant gilet de velours à clous dorés. Chaque clou tient une plaque de métal : c'est une brigandine.",
+    origine: "De « brigand », qui a d'abord désigné un soldat à pied. Dans la pièce de Gringoire, c'est Jupiter qui la porte.",
+  },
+  "Bicoquet": {
+    scene: "Le Jupiter du roman entre en scène coiffé d'un bicoquet à boutons d'argent doré. Le roi des dieux a connu plus impressionnant.",
+    origine: "Attesté au XVᵉ siècle sous la forme « bicquoquet » ; au-delà, son origine est incertaine. Le bicoquet est passé du casque au chapeau.",
+  },
+  "Cramignole": {
+    scene: "Comment reconnaître les deux personnages masculins de la pièce de Gringoire ? À leur robe plus courte et à leur cramignole.",
+    origine: "Origine incertaine. Plus loin dans le roman, des Flamands portent des cramignoles de velours à grosses houppes d'or.",
+  },
+  "Enrubanné": {
+    scene: "Le paquet est si enrubanné qu'il faut cinq minutes et une paire de ciseaux pour trouver le cadeau.",
+    origine: "De « ruban », un mot sans doute venu du néerlandais. On peut aussi enrubanner un discours, en le couvrant de jolies phrases.",
+  },
+  "Huées": {
+    scene: "Le chanteur annonce : « Et maintenant, mon nouvel album en entier. » Aux premières huées, il revient aux anciens tubes.",
+    origine: "De « huer », formé sur un simple cri, « hue ». La foule n'a pas eu à chercher bien loin.",
+  },
+  "Fifre": {
+    scene: "Le petit fifre de Manet, en pantalon rouge, joue depuis 1866. Aucun voisin ne s'est plaint.",
+    origine: "De l'allemand, où « Pfeifer » désigne le joueur de flûte. Des mercenaires l'ont peut-être apporté. Un « sous-fifre », lui, ne dirige pas grand-chose.",
+  },
+  "Se jucher": {
+    scene: "Pour voir le défilé, le petit se juche sur les épaules de son père. Le monsieur derrière ne verra rien.",
+    origine: "De « juc », l'ancien nom du perchoir des poules. Un mendiant du roman se juche ainsi pour être vu de tous.",
+  },
+  "Effaré": {
+    scene: "« C'était aujourd'hui, l'examen ? » Il ouvre de grands yeux effarés, en pyjama, son bol à la main.",
+    origine: "Sans doute d'une racine latine qui évoque une bête sauvage. Rimbaud a écrit Les Effarés : des enfants affamés regardent cuire le pain.",
+  },
+  "Blême": {
+    scene: "« Papa, tu tenais beaucoup à ta voiture ? » Il devient blême avant la fin de la phrase.",
+    origine: "De « blêmir », d'un mot francique lié à la pâleur. On peut être blême de peur, mais aussi de rage.",
+  },
+  "Plaudite": {
+    scene: "La pièce se termine, l'acteur romain s'avance et réclame : « Plaudite, cives ! » Pas besoin de panneau lumineux.",
+    origine: "C'est par cette formule que finissaient des comédies latines. « Plaudite » est de la famille d'« applaudir ». Dans le roman, les étudiants la crient avant même que la pièce commence.",
+  },
+  "Cornutus et hirsutus": {
+    scene: "Maître Lecornu traverse la foule. « Cornutus et hirsutus ! » lui lance un étudiant : même pour se moquer, ils parlent latin.",
+    origine: "« Cornutus » joue sur le nom de Lecornu, « hirsutus » sur les poils de ses fourrures. On y reconnaît notre « hirsute ».",
+  },
+  "Empressement": {
+    scene: "Pour ranger sa chambre, il prend son temps. Pour goûter la mousse au chocolat, quel empressement !",
+    origine: "De « s'empresser », de la même famille que « presser ». C'est une hâte aimable : on court pour faire plaisir, ou pour le dessert.",
+  },
+  "Écluse": {
+    scene: "La péniche entre, les portes se ferment, l'eau monte. Dix minutes plus tard, l'écluse a soulevé deux cents tonnes sans effort.",
+    origine: "Du latin « aqua exclusa », l'eau mise à part : « écluse » et « exclure » sont de la même famille.",
+  },
+  "Légat": {
+    scene: "Une belle entrée en ville se prépare ! Mais, dans le roman, on ne fête pas une princesse comme on reçoit un légat : question d'étiquette.",
+    origine: "Du latin « legatus », l'envoyé. « Déléguer », c'est aussi envoyer quelqu'un à sa place.",
+  },
+  "Motet": {
+    scene: "Chaque voix part de son côté, parfois avec ses propres paroles. Et pourtant, le motet tient debout.",
+    origine: "De « mot » : c'est un « petit mot », un court texte fait pour être chanté.",
+  },
+  "Bergerette": {
+    scene: "« Chantera-t-on des bergerettes ? » demande Gisquette dans le roman. Fi ! Il ne faut pas confondre les genres.",
+    origine: "De « bergère », avec le petit suffixe « -ette ». La chanson a pris le nom de son héroïne.",
+  },
+  "Se rengorger": {
+    scene: "« C'est toi qui as fait ce gâteau ? » Il se rengorge. L'étiquette du pâtissier dépasse encore de la boîte.",
+    origine: "De « gorge » : on la gonfle, comme un pigeon qui parade.",
+  },
+  "Se gausser": {
+    scene: "Ils se gaussaient de son immense parapluie. Il a plu, et ils sont venus un par un demander de la place.",
+    origine: "Origine incertaine, peut-être l'espagnol « gozarse », se réjouir. Se gausser, c'est rire aux dépens de quelqu'un.",
+  },
+  "Prologue": {
+    scene: "Le pauvre Gringoire voit son prologue coupé par un mendiant, puis par un cardinal. Il aurait dû commencer par la fin.",
+    origine: "Du grec « pro », avant, et « logos », le discours. À l'autre bout de la pièce, il y a l'épilogue.",
+  },
+  "Adjuger": {
+    scene: "Aux enchères, il lève la main pour se gratter la tête. « Adjugé ! » Le voilà propriétaire d'un crocodile empaillé.",
+    origine: "Du latin « judicare », juger. Au tribunal, le juge adjuge aussi ce qu'il accorde. Aux enchères, le marteau a le dernier mot.",
+  },
+  "Métaphore": {
+    scene: "« Ton bureau est un champ de bataille » : c'est une métaphore. « Ton bureau est comme un champ de bataille » : c'est une comparaison. Dans les deux cas, il faut ranger.",
+    origine: "Du grec « metaphora », le transport : on transporte un mot d'une chose à une autre. En grec moderne, le même mot désigne les transports et les déménagements.",
+  },
+  "Haillons": {
+    scene: "Son jean troué a coûté cent vingt euros. « Des haillons neufs », résume sa grand-mère en sortant sa boîte à couture.",
+    origine: "Peut-être de l'ancien français « hailles », les guenilles, ou d'un vieux mot allemand. Le « h » est aspiré : on dit « des haillons » sans faire la liaison.",
+  },
+  "Malingreux": {
+    scene: "Le jour, il boite et gémit. Le soir, à la Cour des miracles, le malingreux retire sa fausse plaie et danse.",
+    origine: "Sans doute de la famille de « malingre », chétif. Jehan Frollo se moque ainsi du mendiant : tu avais mal à la jambe, et te voilà blessé au bras ?",
+  },
+  "Tumulte": {
+    scene: "Un « silence ! » ne calme pas le tumulte de la cantine. « Il y a des frites », si.",
+    origine: "Du latin « tumultus », le trouble, le vacarme. À Rome, le mot servait aussi pour une attaque soudaine qui mettait tout le monde en alerte.",
+  },
+  "Dolent": {
+    scene: "Il a trente-sept deux de fièvre. D'une voix dolente, il réclame une couverture, un bouillon et la télécommande.",
+    origine: "Du latin « dolere », souffrir, comme « douleur » et « indolent ». L'indolent, à l'origine, est celui qui ne souffre pas.",
+  },
+  "Petit-blanc": {
+    scene: "Adroit comme un singe, Jehan lance un petit-blanc dans le chapeau du mendiant. Sa moquerie est payante, au moins pour l'autre.",
+    origine: "Le « blanc » était une monnaie qui tirait son nom de sa couleur claire. Un « petit blanc », sans trait d'union, se commande aujourd'hui au comptoir.",
+  },
+  "S'évertuer": {
+    scene: "Elle s'évertue à lui apprendre à lancer la machine. Il s'évertue à ne pas comprendre.",
+    origine: "De « vertu », au vieux sens de force et de courage. S'évertuer, c'est rassembler toute sa vertu, même pour un bocal.",
+  },
+  "Dédain": {
+    scene: "Tu lui achètes un arbre à chat sur trois étages. Il le regarde avec dédain et s'installe dans le carton.",
+    origine: "De « dédaigner », le contraire de « daigner », juger digne. Ces mots sont de la famille de « dignité ».",
+  },
+  "Courtoisie": {
+    scene: "« Après vous. — Je n'en ferai rien. » À force de courtoisie, l'ascenseur est reparti sans eux.",
+    origine: "De l'ancien français « cort », la cour. Au Moyen Âge, il fallait savoir se tenir, parler et aimer : c'est l'amour courtois.",
+  },
+  "Reclus": {
+    scene: "Depuis que la série est sortie, il vit reclus. Le livreur est son seul lien avec le monde.",
+    origine: "Du latin « recludere », enfermer, parent de « clore ». Plus loin dans le roman, une recluse passe ses jours enfermée dans une cellule.",
+  },
+  "Susdit": {
+    scene: "« Le susdit yaourt portait mon nom. » Au bureau, le frigo commun a désormais son règlement.",
+    origine: "De « sus », plus haut, et « dit ». Dans un contrat, il évite de répéter un nom ; entre amis, il prête à sourire.",
+  },
+  "Épithalame": {
+    scene: "Au mariage, au lieu du diaporama, la cousine lit un épithalame en alexandrins. Pour une fois, personne ne regarde son téléphone.",
+    origine: "Du grec « epi », près de, et « thalamos », la chambre nuptiale : on le chantait près de la porte des mariés.",
+  },
+  "Pindarique": {
+    scene: "Pour annoncer que le barbecue est prêt, il se lance dans une tirade pindarique à la gloire des merguez.",
+    origine: "De Pindare, le poète grec du Vᵉ siècle avant notre ère. Il chantait, entre autres, les vainqueurs des Jeux olympiques.",
+  },
+  "Arquebuse": {
+    scene: "Le temps de recharger son arquebuse, l'ennemi a pu approcher, changer d'avis et repartir.",
+    origine: "De l'allemand « Hakenbüchse », l'arme à crochet. En français, l'« arc » s'est glissé dans le mot, alors que l'arme n'en est pas un.",
+  },
+  "Parrhésie": {
+    scene: "Toute la table trouve la nouvelle coupe « originale ». La petite de cinq ans dit : « On dirait un balai. » Voilà de la parrhésie.",
+    origine: "Du grec « parrêsia », la liberté de parler. Hugo cite un auteur du XVIᵉ siècle, qui joue sur le mot : « parisien de nation et parrhisian de parler ».",
+  },
+  "Souquenille": {
+    scene: "Dans L'Avare de Molière, les valets demandent s'ils doivent quitter leurs souquenilles pour servir. Dessous, leurs habits sont tachés ou troués.",
+    origine: "De l'ancien français « souquenie », passé par l'allemand et venu du slave, où le mot désigne une robe. Dans le roman, celle de Gringoire est très râpée.",
+  },
+  "Dauphin": {
+    scene: "Le patron part à la retraite. Tout le monde connaît déjà son dauphin, sauf le dauphin.",
+    origine: "Du grec « delphis ». C'était un surnom, puis le titre des seigneurs du Dauphiné ; il est ensuite passé au fils aîné du roi de France.",
+  },
+  "Pharmacopole": {
+    scene: "Sur la place, un pharmacopole vante son sirop contre la toux, la calvitie et les chagrins d'amour. Mieux vaut garder ses sous.",
+    origine: "Du grec « pharmakon », le remède (ou le poison), et « pôlein », vendre. Hugo reprend à Rabelais le verbe « pharmacopoliser ».",
+  },
+  "Lest": {
+    scene: "La montgolfière descend trop vite. On jette du lest : d'abord les sacs de sable, puis, à regret, le pique-nique.",
+    origine: "Du néerlandais « last », le poids. « Lâcher du lest », c'est faire des concessions. Pour Hugo, l'intérêt leste les poètes : sans lui, ils ne toucheraient pas terre.",
+  },
+  "Rapsodie": {
+    scene: "Il a collé bout à bout trois articles trouvés en ligne. « Belle rapsodie », note le professeur. Ce n'est pas un compliment.",
+    origine: "Du grec « rhaptein », coudre, et « ôidê », le chant : l'œuvre est faite de chants cousus ensemble. Hugo raconte que La Fontaine demanda qui était le malotru, auteur d'une telle rapsodie : c'était sa propre pièce.",
+  },
+  "Écueil": {
+    scene: "L'entretien se passe à merveille. Puis vient l'écueil : « Et votre niveau d'anglais ? — Yes. »",
+    origine: "Du latin « scopulus », le rocher. Le danger d'un écueil, c'est qu'on le voit souvent trop tard.",
+  },
+  "Grivois": {
+    scene: "Le grand-père commence une chanson grivoise. Au troisième couplet, la grand-mère monte le son de la radio.",
+    origine: "Sans doute de « grive », un vieux mot qui voulait dire « guerre » : le grivois était d'abord un soldat. Ses chansons ont fait le reste.",
+  },
+  "Faire ripaille": {
+    scene: "Ils devaient « grignoter un truc ». À deux heures du matin, ils faisaient encore ripaille, et il restait du dessert.",
+    origine: "Sans doute de « riper », gratter. Une légende préfère le château de Ripaille, au bord du Léman, où un duc de Savoie aurait mené grande vie.",
+  },
+  "Vêpres": {
+    scene: "La cloche sonne les vêpres. Sur la place, les joueurs de boules lèvent à peine les yeux du cochonnet.",
+    origine: "Du latin « vespera », le soir. La chauve-souris, « vespertilio », en latin, sort elle aussi le soir.",
+  },
+  "Parterre": {
+    scene: "Les loges murmurent derrière leurs éventails. Le parterre, debout, siffle : la pièce est perdue.",
+    origine: "De « par » et « terre » : au ras du sol. Au théâtre, on y est longtemps resté debout.",
+  },
+  "Cacophonie": {
+    scene: "Premier cours de flûte, trente élèves, une seule consigne : souffler. Quelle cacophonie !",
+    origine: "Du grec « kakos », mauvais, et « phônê », le son. À l'inverse, l'euphonie est un son agréable.",
+  },
+  "Turpitude": {
+    scene: "Dans la série, chaque famille riche cache ses turpitudes sous les tapis. Ils ont de très grands tapis.",
+    origine: "Du latin « turpis », laid, honteux. On emploie souvent le mot au pluriel, comme si une seule honte ne suffisait pas.",
+  },
+  "Maugréer": {
+    scene: "Lundi, six heures, il pleut et le bus est en retard. Tout l'arrêt maugrée dans ses écharpes.",
+    origine: "De l'ancien français « maugré », la mauvaise volonté, proche parent de « malgré ».",
+  },
+  "En bonne intelligence": {
+    scene: "Le chien et le chat vivent en bonne intelligence, à une condition : le canapé est au chat.",
+    origine: "L'intelligence désigne ici l'entente. Le roman parle d'une « bonne intelligence plâtrée » : une entente de façade.",
+  },
+  "Cortège": {
+    scene: "Les voitures du mariage klaxonnent en cortège. La dernière, perdue depuis deux ronds-points, klaxonne toute seule.",
+    origine: "De l'italien « corteggio », la suite d'un prince, de la famille de « corte », la cour.",
+  },
+  "Saugrenu": {
+    scene: "« Et si on adoptait une autruche ? » L'idée est saugrenue. Le pire, c'est qu'il a déjà comparé les prix.",
+    origine: "De « sel grenu », le sel à gros grains. Une idée saugrenue était d'abord salée et piquante ; elle est ensuite devenue bizarre.",
+  },
+  "Bourgmestre": {
+    scene: "À Bruxelles, on n'écrit pas au maire pour un trou dans la rue, mais au bourgmestre. Le trou, lui, reste le même.",
+    origine: "Du néerlandais ou de l'allemand : le maître du bourg. En allemand, le mot se dit « Bürgermeister ».",
+  },
+  "Parchons": {
+    scene: "Dans le roman, l'huissier annonce maître Gheldolf van der Hage, échevin des parchons de Gand. Allez prononcer ça devant tout Paris.",
+    origine: "Sans doute de la même famille que « part » : il s'agissait de partager les héritages.",
+  },
+  "Gourmé": {
+    scene: "Le serveur est si gourmé qu'on lui demande le sel à voix basse, en s'excusant presque.",
+    origine: "De « gourmer », mettre sa gourmette à un cheval, la petite chaîne qui passe sous la mâchoire. Le cou se redresse, et l'air devient sévère.",
+  },
+  "Empesé": {
+    scene: "Son discours est aussi empesé que son col : on n'ose ni rire ni tousser.",
+    origine: "D'« empois », une colle d'amidon dont le nom vient de « poix ». On en raidissait les cols et les manchettes.",
+  },
+  "Vaillance": {
+    scene: "Il faut une certaine vaillance pour sortir du lit un matin de janvier, quand le chauffage est en panne.",
+    origine: "De « vaillant », ancienne forme de « valant », du verbe « valoir ». « N'avoir pas un sou vaillant », c'est ne rien posséder.",
+  },
+  "Prud'homie": {
+    scene: "Tout le village se dispute une haie. On va chercher le vieux menuisier : sa prud'homie met tout le monde d'accord.",
+    origine: "De « prud'homme », lui-même formé de « preux » et « homme ». Les conseils de prud'hommes jugent encore les litiges du travail. Hugo, citant un texte ancien, écrit « preudomies ».",
+  },
+  "Caverneux": {
+    scene: "« Qui a touché à mes outils ? » demande une voix caverneuse au garage. Personne ne respire.",
+    origine: "De « caverne », du latin « cavus », creux, comme « cave » et « concave ». C'est une voix qui semble sortir d'un trou.",
+  },
+  "Saper": {
+    scene: "Chaque « tu es sûr ? » sape un peu plus son assurance. Au dixième, il n'est même plus sûr de son prénom.",
+    origine: "De « sape », une sorte de pioche, puis la tranchée creusée sous un rempart. Hugo surnomme Louis XI « le premier sapeur de l'Europe » : il aime les intrigues souterraines.",
+  },
+  "Besogne": {
+    scene: "Trois heures de vaisselle après la fête : une rude besogne. Les invités, eux, avaient tous un bus à prendre.",
+    origine: "C'est une variante de « besoin » : ce qu'il faut faire. « Aller vite en besogne », c'est brûler les étapes.",
+  },
+  "Chétif": {
+    scene: "Son chêne acheté en ligne arrive enfin : une tige chétive et deux feuilles. Pour l'ombre, il faudra attendre cent ans.",
+    origine: "Du latin « captivus », prisonnier, sans doute croisé avec un mot gaulois. En italien, « cattivo » veut dire méchant. « Captif » est son jumeau.",
+  },
+  "Dogue": {
+    scene: "Un énorme dogue garde la grille. Dès qu'on lui gratte le ventre, il ne garde plus rien.",
+    origine: "De l'anglais « dog », qui désigne tous les chiens. En passant la Manche, le mot s'est spécialisé. « Être d'une humeur de dogue », c'est grogner.",
+  },
+  "Palefrenier": {
+    scene: "À cinq heures, le palefrenier brosse déjà le cheval du champion. Le champion dort encore.",
+    origine: "De la famille de « palefroi », le cheval de parade, opposé au destrier de combat. Plus loin encore, un mot latin désignait le cheval de poste.",
+  },
+  "Huissier": {
+    scene: "« Vos qualités ? » demande l'huissier au Flamand du roman. « Chaussetier. » L'huissier recule : annoncer un marchand de chausses, c'est dur.",
+    origine: "De « huis », l'ancien mot pour la porte. On le retrouve dans « à huis clos » : toutes portes fermées.",
+  },
+  "Incartade": {
+    scene: "« Ce n'est qu'une petite incartade », jure-t-il. Dans la piscine de l'hôtel, il flotte pourtant un piano.",
+    origine: "De l'italien « inquartata », un coup d'escrime où l'on esquive par un écart. L'incartade reste un pas de côté.",
+  },
+  "Escamoter": {
+    scene: "Le magicien escamote la pièce, puis le foulard, puis la montre du monsieur du premier rang. La montre revient à la fin, en principe.",
+    origine: "Peut-être de l'occitan « escamotar », de la famille du latin « squama », l'écaille. On hésite aussi avec l'espagnol : l'origine elle-même s'est escamotée.",
+  },
+  "Caudataire": {
+    scene: "Quand le cardinal avance, le caudataire avance. Quand il s'arrête, le caudataire aussi, si possible sans marcher sur la soie.",
+    origine: "Du latin « cauda », la queue : il porte celle de la robe. En musique, la « coda », qui termine le morceau, vient du même mot.",
+  },
+  "Raillerie": {
+    scene: "Sa première pizza maison est carrée. Il subit les railleries sans répondre, et garde la meilleure part pour lui.",
+    origine: "De « railler », venu de l'occitan « ralhar », bavarder, plaisanter. Derrière, il y aurait un mot latin qui voulait dire « bramer ».",
+  },
+  "Boire le calice jusqu'à la lie": {
+    scene: "Battu dix à zéro, il doit encore féliciter le vainqueur, poser pour la photo et rentrer dans sa voiture. Il aura bu le calice jusqu'à la lie.",
+    origine: "La lie est le dépôt amer au fond du vin. Dans la Bible, la coupe est souvent celle de l'épreuve ; au jardin des Oliviers, Jésus demande qu'elle s'éloigne de lui.",
+  },
+  "Se cramponner": {
+    scene: "« Je te tiens, pédale ! » Il se cramponne au guidon. Son père l'a lâché depuis vingt mètres.",
+    origine: "De « crampon », venu d'un mot francique qui désignait un crochet, comme « crampe ».",
+  },
+  "Encaquer": {
+    scene: "À dix-huit heures, les voyageurs sont encaqués dans la rame. Quand l'un respire, le suivant doit expirer.",
+    origine: "De « caque », le baril où l'on presse les harengs. Hugo s'en amuse : ses ambassadeurs flamands s'encaquent « en vrais harengs ». Comme dit le proverbe, la caque sent toujours le hareng.",
+  },
+  "Architrave": {
+    scene: "Au-dessus des colonnes du temple, l'architrave porte tout le reste. Le mendiant du roman, lui, y pose les jambes, devant les ambassadeurs.",
+    origine: "De l'italien « architrave », la maîtresse poutre : « archi- », comme dans « architecte », et « trave », la poutre, comme dans « entraver ».",
+  },
+  "Casaque": {
+    scene: "Elle a parié sur la casaque jaune. Arrivé dernier, le jockey sourit ; elle, pas du tout.",
+    origine: "Origine discutée : peut-être un mot turc proche de « cosaque », peut-être le persan. « Tourner casaque », c'est fuir, ou changer de camp.",
+  },
+  "Groin": {
+    scene: "Le cochon enfonce son groin sous le chêne, renifle, et trouve une truffe. Il faut faire vite, car il les adore.",
+    origine: "Du latin « grunium », de la famille de « grogner ». Le museau porte le nom du bruit qu'il fait.",
+  },
+  "Hermine": {
+    scene: "L'été, l'hermine est brune. L'hiver, elle devient blanche, sauf le bout de sa queue, qui reste noir.",
+    origine: "Du latin « Armenius mus », le rat d'Arménie. Les taches noires des manteaux de rois sont souvent des bouts de queue. L'hermine est aussi l'emblème de la Bretagne.",
+  },
+  "Tréteau": {
+    scene: "Deux tréteaux, une planche, et voilà la table du banquet. Sous le poids du couscous, elle fait quand même un peu peur.",
+    origine: "Sans doute du latin « transtillum », la petite traverse. « Monter sur les tréteaux », c'est devenir comédien.",
+  },
+  "Enjoindre": {
+    scene: "Le juge enjoint au témoin de dire la vérité. Le témoin demande si on parle de toute la vérité.",
+    origine: "Du latin « injungere », imposer, de la famille de « joindre ». Attention, on enjoint à quelqu'un de faire quelque chose. Le nom, c'est « injonction ».",
+  },
+  "Attifer": {
+    scene: "« Tu ne vas pas sortir attifé comme ça ! » Il porte un short, une cravate et des bottes de pluie. Il trouve que ça va ensemble.",
+    origine: "De l'ancien français « atifer », parer. Dès le XVIIᵉ siècle, le mot s'employait surtout pour se moquer.",
+  },
+  "Affubler": {
+    scene: "Ils ont affublé leur chihuahua d'un pull rayé et d'un nom : Terminator.",
+    origine: "De l'ancien français « afubler », venu du latin « fibula », l'agrafe d'un manteau. Les archéologues disent toujours « fibule ».",
+  },
+  "Bénitier": {
+    scene: "Le petit trempe ses doigts dans le bénitier, puis son doudou. Au moins, le doudou est béni.",
+    origine: "De « bénit ». Certains bénitiers sont de vrais coquillages géants, et l'animal en a gardé le nom. Une « grenouille de bénitier » passe sa vie à l'église.",
+  },
+  "Amphibie": {
+    scene: "Le car amphibie promène les touristes en ville, puis fonce dans le fleuve. Quelques cris, puis il flotte : le chauffeur adore ce moment.",
+    origine: "Du grec « amphi », des deux côtés, et « bios », la vie. Pour Hugo, le bailli du Palais est un magistrat amphibie, entre le juge et le soldat.",
+  },
+  "Manant": {
+    scene: "« Pousse-toi, manant ! » lance-t-elle, couronne en carton sur la tête. Elle a eu la fève, et elle en abuse.",
+    origine: "De l'ancien verbe « manoir », demeurer : le manant est celui qui habite là. Le « manoir » du seigneur vient du même verbe.",
+  },
+  "Tellement quellement": {
+    scene: "L'armoire est montée, tellement quellement : elle penche, et il reste six vis.",
+    origine: "De « tel » et « quel » : d'une manière ou d'une autre. Diderot emploie l'expression. Chez Hugo, c'est le silence qui revient tellement quellement.",
+  },
+  "À la cantonade": {
+    scene: "« Quelqu'un pourrait sortir les poubelles… », dit-elle à la cantonade. D'un coup, tout le salon devient sourd.",
+    origine: "De l'occitan « cantonada », le coin de rue. Au théâtre, la cantonade désigne les coulisses : on parle à quelqu'un que le public ne voit pas.",
+  },
+  "Hobereau": {
+    scene: "Son château n'a plus de toit, mais le hobereau continue de vérifier que chacun le salue.",
+    origine: "De l'ancien français « hobier », un petit faucon. On a comparé le petit noble de campagne à ce petit rapace.",
+  },
+  "Morisque": {
+    scene: "Des grelots aux jambes, les danseurs de morisque bondissent en cadence : on les entend avant de les voir.",
+    origine: "De l'espagnol « morisco », maure. Le roman l'oppose à la pièce de Gringoire : Coppenole préférerait une danse morisque.",
+  },
+  "Momerie": {
+    scene: "Il pleure devant toute la famille, puis vérifie d'un œil qui le regarde. Assez de momeries !",
+    origine: "De l'ancien français « momer », se déguiser. La mascarade joyeuse est devenue une comédie hypocrite. Le mot n'a pas de rapport avec les momies.",
+  },
+  "Canaille": {
+    scene: "« Petite canaille ! » dit la grand-mère. Il a volé trois biscuits, et elle lui en tend un quatrième.",
+    origine: "De la famille du latin « canis », le chien : une canaille, c'était une bande de chiens. Dit avec tendresse, le mot ne mord plus.",
+  },
+  "Inextinguible": {
+    scene: "En pleine réunion, un collègue dit « bonne nuit » au lieu de « bonjour ». Le fou rire est inextinguible.",
+    origine: "Du latin « exstinguere », éteindre, comme « extincteur ». Chez Homère, le rire des dieux est inextinguible : aucun extincteur n'y peut rien.",
+  },
+  "Trépigner": {
+    scene: "Devant la pâtisserie, il trépigne, il supplie, il gémit. Sa fille de quatre ans lui demande de se calmer.",
+    origine: "De l'ancien français « treper », frapper du pied, venu du francique. L'anglais « trap », le piège, est de la même famille.",
+  },
+  "Hure": {
+    scene: "Au mur du restaurant, une hure de sanglier fixe les clients. Difficile de commander le civet sous ce regard.",
+    origine: "Origine obscure. Chez le charcutier, la hure est une sorte de pâté de tête. Dans le concours de grimaces du roman, les visages vont « depuis la hure jusqu'au museau ».",
+  },
+  "Bacchanale": {
+    scene: "La soirée « jeux de société » a tourné à la bacchanale. Au matin, il manque un pion, deux chaises et un voisin.",
+    origine: "De Bacchus, le dieu romain du vin. En 186 avant notre ère, le Sénat a sévèrement limité ces fêtes, jugées dangereuses.",
+  },
+  "Jovialité": {
+    scene: "Sa jovialité réchauffe toute la file d'attente. Même le guichetier finit par sourire.",
+    origine: "De « Jovis », une forme latine du nom de Jupiter. Pour les astrologues, naître sous cette planète promettait la bonne humeur.",
+  },
+  "Brandon": {
+    scene: "« Et l'héritage, on en parle ? » En une phrase, l'oncle vient de jeter un brandon dans le repas.",
+    origine: "De la famille de « brande », une vieille façon de dire « flamme ». « Un brandon de discorde » est une cause de dispute.",
+  },
+  "Mousse": {
+    scene: "Premier jour en mer. Le mousse lave le pont, une vague le resalit. Le deuxième jour est identique.",
+    origine: "Le marin vient sans doute de l'espagnol ou de l'italien, où le mot désignait un jeune garçon. La mousse des bois est un autre mot.",
+  },
+  "Hunier": {
+    scene: "En pleine tempête, des marins grimpent rouler le hunier, les pieds sur une corde. Personne ne regarde en bas.",
+    origine: "De « hune », la plate-forme du mât, venue du vieux norrois : les Vikings nous ont laissé des mots de marins. Chez Hugo, Jehan ressemble, au sommet de son pilier, à « un mousse dans le hunier ».",
+  },
+  "Reprendre contenance": {
+    scene: "Il trébuche à l'entrée du restaurant, manque d'arracher la nappe, puis reprend contenance : « Une table pour deux, s'il vous plaît. »",
+    origine: "La contenance est ici la manière de se tenir. Quand on est gêné, on « se donne une contenance », souvent en regardant son téléphone.",
+  },
+  "Scel": {
+    scene: "Renault Château, garde du scel, est le dernier spectateur de Gringoire, qui vient le remercier. Il dormait.",
+    origine: "Du latin « sigillum », la petite figure d'un cachet. On a ajouté un « c » que rien n'expliquait ; « sceau » le garde encore. En France, le ministre de la Justice est le garde des Sceaux.",
+  },
+  "Tétraèdre": {
+    scene: "Un berlingot de lait à l'ancienne : quatre faces, toutes triangulaires. C'est un tétraèdre qu'on boit à la paille.",
+    origine: "Du grec « tetra », quatre, et « hedra », la face. Chez Hugo, Quasimodo a même un « nez tétraèdre ».",
+  },
+  "Obstruer": {
+    scene: "L'évier est obstrué. Dans le siphon, on retrouve des cheveux, une cuillère et la bague qu'on accusait le chat d'avoir volée.",
+    origine: "Du latin « obstruere », construire devant. « Construire » et « détruire » sont de la même famille.",
+  },
+  "Ébrécher": {
+    scene: "Son bol préféré est ébréché. Il boit de l'autre côté : pas question d'en changer.",
+    origine: "De « brèche », l'ouverture faite dans un mur. On peut aussi ébrécher ses économies.",
+  },
+  "Pourpre": {
+    scene: "Elle lit tout haut le message qu'il croyait privé. Il passe du rose au rouge, puis au pourpre.",
+    origine: "Du grec « porphura », le coquillage dont on tirait cette teinture. Il en fallait des milliers pour un vêtement : c'était une couleur de puissants.",
+  },
+  "Édit": {
+    scene: "En 1598, Henri IV signe l'édit de Nantes : les protestants obtiennent des droits. En 1685, Louis XIV le révoque.",
+    origine: "Du latin « edicere », proclamer, de la famille de « dire ». Le roi l'a dit, c'est devenu une loi.",
+  },
+  "Dérision": {
+    scene: "Il tombe de vélo, se relève et salue la foule. Cette autodérision vaut mieux qu'un pansement.",
+    origine: "Du latin « deridere », se moquer, de la famille de « rire ». « Dérisoire » vient de là : une somme si petite qu'elle fait rire.",
+  },
+  "Vitrail": {
+    scene: "Le soleil traverse le vitrail. Sur les dalles grises, il dépose des taches bleues et rouges, et les visiteurs marchent dessus sans les abîmer.",
+    origine: "De « vitre ». Au pluriel, on dit « des vitraux », comme « travail » donne « travaux ».",
+  },
+  "Bijection": {
+    scene: "Au bal, chacun a un partenaire et un seul, et personne ne reste assis. Sans compter les danseurs, tu sais qu'ils sont aussi nombreux que les danseuses : c'est une bijection.",
+    origine: "De « bi- », deux, et du latin « jacere », lancer, qu'on retrouve dans « injection » et « projection ». C'est l'outil de Cantor pour comparer les infinis.",
+  },
+  "Plébisciter": {
+    scene: "Pour la sortie de fin d'année, le musée recueille deux voix, la professeure comprise. Le parc aquatique est plébiscité.",
+    origine: "Du latin « plebs », le peuple, et « scitum », la décision. À Rome, le plébiscite était voté par la plèbe.",
+  },
+  "Allégeance": {
+    scene: "Nouveau venu dans la colocation, il dépose une pâtée devant le chat. Il vient de prêter allégeance au vrai patron.",
+    origine: "De l'anglais « allegiance », lui-même tiré de l'ancien français « lige », qui disait la fidélité du vassal. Le mot a fait l'aller-retour.",
+  },
+  "De facto": {
+    scene: "Sur le papier, ils sont trois à décider. De facto, c'est la grand-mère.",
+    origine: "Latin : « de fait ». Son contraire est « de jure », selon le droit : il y a ce que dit la règle, et ce qui se passe.",
+  },
+  "Connivence": {
+    scene: "Un clin d'œil au-dessus de la table suffit : leur connivence vient de sauver la dernière part de tarte.",
+    origine: "Du bas latin « coniventia », tiré d'un verbe qui voulait dire fermer les yeux, ou laisser faire. Dans un « capitalisme de connivence », la réussite tient surtout aux bonnes relations avec le pouvoir.",
+  },
+  "Enquiller": {
+    scene: "« Juste un épisode. » Il en enquille huit, et le soleil se lève sur le générique de fin.",
+    origine: "De « quille », avec le préfixe « en- ».",
+  },
+  "Crari": {
+    scene: "Il descend au café avec un gros livre, crari il lit. Le livre est à l'envers.",
+    origine: "Origine incertaine. Le Wiktionnaire propose une expression romani qui veut dire « tu fais semblant », mais il signale qu'il manque une source.",
+  },
+  "Disruptif": {
+    scene: "« Notre gruyère est disruptif », annonce la start-up. La fermière, elle, fait des trous depuis quarante ans.",
+    origine: "Du latin « disrumpere », faire éclater. Le mot existe depuis le XVIᵉ siècle, bien avant les start-up. Le vrai gruyère suisse, lui, n'a presque pas de trous.",
+  },
+  "Patraque": {
+    scene: "Madame est patraque : elle ne veut ni lumière, ni bruit, ni visite. Un peu de chocolat, à la rigueur.",
+    origine: "Peut-être de l'occitan ou de l'italien, où un mot proche désignait une vieille monnaie dépréciée. On a aussi appelé patraque une machine usée.",
+  },
+  "Germination": {
+    scene: "Un haricot, du coton mouillé, un pot de yaourt. Au bout de quelques jours, la germination commence, et toute la classe retient son souffle.",
+    origine: "Du latin « germen », le germe. La Révolution avait aussi un mois de germinal, et Zola en a fait un titre : sous la terre, la révolte pousse.",
+  },
+  "Doctrinal": {
+    scene: "Faut-il mettre de la crème dans la carbonara ? Au dîner, la querelle devient doctrinale, et deux camps se forment.",
+    origine: "Du latin « doctrina », l'enseignement, de « docere », enseigner. « Docteur » et « document » sont de la même famille.",
+  },
+  "Pénitentiaire": {
+    scene: "La cour est vide, et la porte claque : chaque bruit de l'établissement pénitentiaire résonne deux fois.",
+    origine: "De « pénitence », venu du latin « paenitere », se repentir. L'idée : faire de la peine de prison un temps de regret.",
+  },
+  "Abus de faiblesse": {
+    scene: "Un vendeur fait signer six contrats à un vieux monsieur qui ne comprend plus ce qu'il lit. Sa fille appelle un avocat : c'est peut-être un abus de faiblesse.",
+    origine: "Terme de droit, employé dans le Code pénal et dans le Code de la consommation. « Abuser » vient du latin « abuti », user à l'excès.",
+  },
+  "Zénith": {
+    scene: "Sous les tropiques, certains jours, le soleil passe au zénith : à midi, ton ombre se cache presque sous tes pieds.",
+    origine: "De l'arabe « samt », le chemin. Le mot aurait été déformé par des copistes du Moyen Âge. Son opposé, le nadir, vient aussi de l'arabe.",
+  },
+  "Sommer": {
+    scene: "Sa fille le somme de s'expliquer : pourquoi les bonbons d'Halloween ont-ils disparu pendant la nuit ?",
+    origine: "De « somme », au sens de conclusion : on demande d'en finir. Faire une addition, c'est aussi « sommer », mais avec un autre sens du mot.",
+  },
+  "Morbide": {
+    scene: "Un cinquième documentaire sur les tueurs en série, juste avant de dormir. C'est un peu morbide, et il dort avec la lumière.",
+    origine: "Du latin « morbus », la maladie. En italien, « morbido » veut dire doux ou moelleux : ne t'inquiète pas devant une étiquette de pull.",
+  },
+  "Subvenir": {
+    scene: "Avec ses trois chats, il travaille surtout pour subvenir aux besoins en croquettes.",
+    origine: "Du latin « subvenire », venir au secours, d'où vient aussi « subvention ». Attention, on dit « il a subvenu », et non « il est subvenu ».",
+  },
+  "Déni": {
+    scene: "« Je ne suis pas perdu », dit-il en passant devant la même église pour la quatrième fois. C'est du déni.",
+    origine: "De « dénier », venu du latin « denegare », nier. Un « déni de justice », c'est quand un juge refuse de juger.",
+  },
+  "Auréolé": {
+    scene: "Il rentre du tournoi de pétanque auréolé de gloire. Le trophée est un jambon.",
+    origine: "D'« auréole », du latin « aureola », dorée : c'est le cercle d'or autour de la tête des saints. Une tache qui laisse un rond porte le même nom, en moins glorieux.",
+  },
+  "Truffé": {
+    scene: "Son CV est truffé de fautes. À la ligne « qualités », il a écrit : « rigoureu ».",
+    origine: "De « truffe ». Un plat truffé en contient des morceaux ; un texte truffé de fautes aussi, mais ils sont moins chers.",
+  },
+  "Contrée": {
+    scene: "Parti chercher du pain, il revient deux heures plus tard, comme d'une contrée lointaine. Il a oublié le pain.",
+    origine: "Du latin populaire « contrata », le pays qui s'étend en face de soi. L'anglais « country » vient de « contrée ».",
+  },
+  "Oblique": {
+    scene: "Le soir, les rayons obliques du soleil entrent par la fenêtre et montrent toute la poussière qu'on croyait avoir enlevée.",
+    origine: "Du latin « obliquus », qui va de côté. « Bifurquer », c'est changer de route ; « obliquer », c'est prendre de biais.",
+  },
+  "Rameau": {
+    scene: "La colombe revient vers l'arche avec un rameau d'olivier. Noé comprend : quelque part, la terre est sèche.",
+    origine: "Du latin « ramus », la branche. La « ramure » du cerf est de la même famille : il porte des branches sur la tête.",
+  },
+  "S'affairer": {
+    scene: "Les invités arrivent dans dix minutes. Tout le monde s'affaire, sauf le chat, déjà installé sur le plat.",
+    origine: "D'« affaire », lui-même fait de « à faire ». Celui qui s'affaire a toujours quelque chose à faire, ou en a l'air.",
+  },
+  "Ulcère": {
+    scene: "« Toi, tu vas finir par me donner un ulcère ! » crie le patron. Le stagiaire note le mot pour le chercher plus tard.",
+    origine: "Du latin « ulcus », la plaie. Être « ulcéré », c'est être profondément blessé, mais sans plaie visible.",
+  },
+  "Suffocant": {
+    scene: "Quarante degrés, et la climatisation en panne : l'air du bus est suffocant. Quelqu'un ouvre un camembert.",
+    origine: "Du latin « suffocare », étouffer, formé sur « fauces », la gorge.",
+  },
+  "Manquement": {
+    scene: "Il a mangé une pizza avec des couverts à Naples. Le serveur n'a rien dit, mais ce manquement ne sera pas oublié.",
+    origine: "De « manquer », venu de l'italien. C'est manquer à un devoir, à une règle ou à sa parole.",
+  },
+  "Typographie": {
+    scene: "L'avis de décès est imprimé dans une écriture de bande dessinée. Il y a des jours où la typographie compte.",
+    origine: "Du grec « tupos », l'empreinte, et « graphein », écrire. Avant l'ordinateur, on composait le texte lettre par lettre, en caractères de plomb.",
+  },
 };

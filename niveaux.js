@@ -44,7 +44,16 @@ const motsRares = new Set([
   "Héliographie", "Camera obscura", "Hermétiste", "Cagneux", "Vidame", "Phébus", "Aporie", "Accessit", "Paléographe",
   "Calotype", "Abside", "Médiologie", "Cyberutopie", "Laudator temporis acti", "Bachot", "Godiller", "Badois",
   "Publicain", "Préformer", "Suprapersonnel", "Algarade", "Épinette", "Providentia specialis", "Consistoire",
-  "Charron", "Supraterrestre", "Communio", "Graminée"
+  "Charron", "Supraterrestre", "Communio", "Graminée",
+  // Notes du 2026-11-30
+  "Archevêché", "Évêché", "Châsse", "Sotie", "Prévôt", "Hoqueton", "Camelot", "Surveille", "S'épandre", "Connétable",
+  "Coudoyer", "Surcot", "Cotte-hardie", "Tiretaine", "Antipape", "Mitre", "Chape", "Brocart", "Basoche", "Roide",
+  "Bailli", "Pelletier", "Apoplectique", "Archidiacre", "Bedeau", "Massier", "Faux-bourdon", "Décrétiste",
+  "Quodlibétaire", "Aumusse", "Ribaud", "Brigandine", "Bicoquet", "Cramignole", "Fifre", "Plaudite",
+  "Cornutus et hirsutus", "Légat", "Motet", "Bergerette", "Malingreux", "Petit-blanc", "Épithalame", "Pindarique",
+  "Arquebuse", "Parrhésie", "Souquenille", "Pharmacopole", "Rapsodie", "Vêpres", "Parchons", "Gourmé",
+  "Prud'homie", "Caudataire", "Encaquer", "Architrave", "Tellement quellement", "Hobereau", "Morisque", "Momerie",
+  "Hure", "Hunier", "Scel", "Tétraèdre", "Sourdre", "Bijection", "Bourgmestre", "Illustrissime"
 ]);
 
 // L'argot et la langue de rue : pas du français soutenu, mais une vraie richesse (et la langue du rap).
@@ -52,7 +61,7 @@ const motsRares = new Set([
 const motsArgot = new Set([
   "Nachave", "Binette", "Gamberger", "Tanner", "Torgnole", "Bourlinguer", "Peuchère",
   "Daron", "Poucave", "Chouraver", "Marave", "Gadjo", "Narvalo", "Michto", "Pénave", "Seum",
-  "Zbeul", "Flouze", "Thune", "Blase", "Bled", "Tchatche", "Chelou", "Vénère", "Ouf", "Bader", "Castagne", "Niaque", "Panard", "Pétoche", "Pognon", "Tarpin", "Roupillon", "Belek", "Zinzin", "Tchi", "Tocard", "Boloss", "Mytho", "Bouffon", "Charo"
+  "Zbeul", "Flouze", "Thune", "Blase", "Bled", "Tchatche", "Chelou", "Vénère", "Ouf", "Bader", "Castagne", "Niaque", "Panard", "Pétoche", "Pognon", "Tarpin", "Roupillon", "Belek", "Zinzin", "Tchi", "Tocard", "Boloss", "Mytho", "Bouffon", "Charo", "Enquiller", "Crari"
 ]);
 
 // Les jurons et insultes d'antan : des interjections et des injures savoureuses d'autrefois.
