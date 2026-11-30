@@ -2498,5 +2498,26 @@ const motsPlus = [
   ["Ulcère", "Plaie qui ne guérit pas bien, sur la peau ou dans l'estomac.", "ulcer", "úlcera"],
   ["Suffocant", "Qui empêche de respirer ; étouffant.", "suffocating", "sofocante"],
   ["Manquement", "Fait de ne pas respecter un devoir ou une règle.", "breach, lapse", "incumplimiento"],
-  ["Typographie", "Art de composer un texte avec des caractères d'imprimerie ; aspect de ces caractères.", "typography", "tipografía"]
+  ["Typographie", "Art de composer un texte avec des caractères d'imprimerie ; aspect de ces caractères.", "typography", "tipografía"],
+  // Deuxième version d'une note, reçue le 2026-11-30 (Calvino et Le Malade imaginaire)
+  ["Imprégner", "Pénétrer dans toute une matière ; au figuré, marquer profondément.", "to soak, to permeate", "impregnar"],
+  ["Réévocation", "Fait d'évoquer de nouveau un souvenir ou une époque.", "renewed evocation", "nueva evocación"],
+  ["Surajouter", "Ajouter à ce qui est déjà complet ou déjà chargé.", "to add on top", "sobreañadir"],
+  ["Radoter", "Répéter toujours les mêmes choses.", "to ramble, to repeat oneself", "chochear, repetirse"],
+  ["Cosmique", "Qui concerne l'univers ; au figuré, immense.", "cosmic", "cósmico"],
+  ["Hors-sol", "Cultivé sans terre ; au figuré, coupé de la réalité.", "soilless; out of touch", "sin suelo; desconectado de la realidad"],
+  ["Broyer du noir", "Avoir des idées sombres, être triste.", "to brood, to feel low", "verlo todo negro"],
+  ["Golem", "Dans la légende juive, être d'argile auquel on donne vie.", "golem", "gólem"],
+  ["Figer", "Épaissir en refroidissant ; au figuré, immobiliser.", "to congeal; to freeze", "cuajar; paralizar"],
+  ["Nivellement", "Action de mettre au même niveau.", "levelling", "nivelación"],
+  ["Trait d'esprit", "Remarque vive et spirituelle.", "witticism", "agudeza"],
+  ["Hôte", "Personne qui reçoit, ou personne qui est reçue.", "host; guest", "anfitrión; huésped"],
+  ["Sensualité", "Goût des plaisirs des sens.", "sensuality", "sensualidad"],
+  ["Thermoélectrique", "Qui transforme la chaleur en électricité, ou l'inverse.", "thermoelectric", "termoeléctrico"],
+  ["Monarque", "Roi, reine ou autre souverain d'un État.", "monarch", "monarca"],
+  ["Ardeur", "Énergie, passion que l'on met dans ce que l'on fait.", "ardour, zeal", "ardor, entusiasmo"],
+  ["Insinuatif", "Qui s'introduit doucement (vieilli).", "insinuating", "insinuante"],
+  ["Hépatique", "Qui concerne le foie.", "hepatic", "hepático"],
+  ["Être bien aise", "Être content (« je suis bien aise de vous voir »).", "to be very glad", "alegrarse mucho"],
+  ["Tout son soûl", "Autant qu'on en a envie (« dormir tout son soûl »).", "to one's heart's content", "hasta hartarse"]
 ];

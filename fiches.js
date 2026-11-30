@@ -9177,4 +9177,85 @@ const fiches = {
     scene: "L'avis de décès est imprimé dans une écriture de bande dessinée. Il y a des jours où la typographie compte.",
     origine: "Du grec « tupos », l'empreinte, et « graphein », écrire. Avant l'ordinateur, on composait le texte lettre par lettre, en caractères de plomb.",
   },
+  // Série 23 : deuxième version d'une note, reçue le 2026-11-30 (Calvino et Le Malade imaginaire)
+  "Imprégner": {
+    scene: "Soirée raclette dans un studio. Trois semaines plus tard, les rideaux sont encore imprégnés de fromage.",
+    origine: "Du latin « impraegnare », féconder. L'anglais « pregnant », enceinte, est de la même famille : ce qui imprègne remplit de l'intérieur.",
+  },
+  "Réévocation": {
+    scene: "Chaque Noël, on a droit à la réévocation de la dinde brûlée de 1998. Chaque année, elle est un peu plus noire.",
+    origine: "De « re- » et « évocation », du latin « vocare », appeler. On appelle le souvenir, et il revient.",
+  },
+  "Surajouter": {
+    scene: "La pizza a déjà quatre fromages. Il surajoute du chèvre, « pour l'équilibre ».",
+    origine: "De « sur- » et « ajouter ». Le préfixe prévient : c'était déjà bien assez.",
+  },
+  "Radoter": {
+    scene: "« Je vous ai raconté la fois où j'ai croisé Johnny ? » Toute la table répond la fin de l'histoire avant lui.",
+    origine: "De l'ancien français « redoter ». Vers 1180, « radoté » se disait de quelqu'un de fou ou retombé en enfance. Le sens de « rabâcher » est plus récent.",
+  },
+  "Cosmique": {
+    scene: "Allongés dans l'herbe, ils regardent les étoiles et se sentent tout petits. Puis un moustique les ramène à une échelle moins cosmique.",
+    origine: "Du grec « kosmos », l'ordre, la parure, puis le monde. « Cosmétique » est de la même famille : d'un côté la voûte céleste, de l'autre le rouge à lèvres.",
+  },
+  "Hors-sol": {
+    scene: "Ces tomates ont poussé hors-sol, les racines dans l'eau. Le chef qui prévoit une réunion un dimanche à six heures, lui, pense hors-sol.",
+    origine: "De « hors » et « sol ». C'est d'abord une façon de cultiver, devenue une image : on n'a plus les pieds sur terre.",
+  },
+  "Broyer du noir": {
+    scene: "Dimanche, dix-huit heures, il pleut et le frigo est vide. Il broie du noir. Un ami sonne avec des crêpes, et le noir pâlit.",
+    origine: "On rapproche souvent l'expression des peintres, qui broyaient leurs couleurs, dont le noir. C'est une belle image, mais son origine exacte reste incertaine.",
+  },
+  "Golem": {
+    scene: "À Prague, raconte-t-on, un rabbin façonne un géant d'argile et lui donne vie pour protéger les siens. Mais la créature finit par lui échapper.",
+    origine: "De l'hébreu « golem », la masse informe. Dans certaines versions, le mot « emet », vérité, l'anime ; si l'on efface la première lettre, il reste « met », mort.",
+  },
+  "Figer": {
+    scene: "« Qui a cassé le vase ? » La sauce fige dans les assiettes, et les trois enfants sur leurs chaises.",
+    origine: "Origine discutée, mais toujours du côté du foie : pour certains, figer, c'était prendre l'aspect du foie.",
+  },
+  "Nivellement": {
+    scene: "L'étagère penche à gauche. Il scie un pied à droite, puis un à gauche. À la fin du nivellement, elle touche le sol.",
+    origine: "De « niveau », qui s'écrivait autrefois « nivel ». On parle de « nivellement par le bas » quand on rend égal en abaissant les meilleurs, au lieu d'élever les autres.",
+  },
+  "Trait d'esprit": {
+    scene: "La réplique parfaite lui vient enfin, dans l'escalier, dix minutes après la dispute. C'était un très beau trait d'esprit, mais il n'y a plus personne.",
+    origine: "Un « trait », c'était aussi une flèche : une bonne repartie part vite et vise juste. Celle qui arrive trop tard s'appelle l'« esprit de l'escalier ».",
+  },
+  "Hôte": {
+    scene: "« L'hôte a cassé un verre. » Celui qui reçoit, ou celui qui est reçu ? Le verre, lui, est bien cassé.",
+    origine: "Du latin « hospes », qui avait déjà les deux sens. « Hôpital », « hôtel » et « hospitalité » sont de la même famille. Au féminin, « hôtesse » reçoit, « hôte » est reçue.",
+  },
+  "Sensualité": {
+    scene: "Elle mord dans une pêche mûre, les yeux fermés, et le jus coule jusqu'au coude. La sensualité peut commencer par un fruit.",
+    origine: "Du latin « sensus », le sens, comme « sensation » et « sensible ».",
+  },
+  "Thermoélectrique": {
+    scene: "Très loin du Soleil, les sondes Voyager tirent leur courant d'un générateur thermoélectrique, grâce à la chaleur du plutonium.",
+    origine: "Du grec « thermos », chaud, et « êlektron », l'ambre : frotté, l'ambre attire de petits objets. C'est de là que vient le mot « électricité ».",
+  },
+  "Monarque": {
+    scene: "Le chat traverse le salon comme un monarque dans son palais. Ses sujets s'écartent et lui ouvrent la porte. Il n'a plus envie de sortir.",
+    origine: "Du grec « monos », seul, et d'un mot qui voulait dire « chef ». C'est aussi un papillon orange et noir d'Amérique, célèbre pour ses longues migrations.",
+  },
+  "Ardeur": {
+    scene: "Le 2 janvier, il s'entraîne avec ardeur. Le 15, son tapis de course sert à faire sécher le linge.",
+    origine: "Du latin « ardere », brûler. On a longtemps parlé de « l'ardeur du soleil » : l'ardeur est un feu avant d'être un élan.",
+  },
+  "Insinuatif": {
+    scene: "Dans Le Malade imaginaire, Argan relit sa note : il a payé un « petit clystère insinuatif ». Un lavement, oui, mais avec des manières.",
+    origine: "Du latin « insinuare », faire entrer doucement, formé sur « sinus », le pli. Une insinuation se glisse de la même façon dans une phrase.",
+  },
+  "Hépatique": {
+    scene: "Argan a pris un julep hépatique, qu'on lui a vendu pour dormir. Ce qui l'empêche de dormir, c'est plutôt la facture.",
+    origine: "Du grec « hêpar », le foie, d'où vient aussi « hépatite ». Une petite plante porte ce nom : ses feuilles rappellent la forme du foie.",
+  },
+  "Être bien aise": {
+    scene: "« Je suis bien aise de vous voir ! » dit-il à sa voisine. Il a perdu ses clés, et elle garde le double.",
+    origine: "De la même famille que « à l'aise » et « malaise ». Dans La Cigale et la Fourmi, la Fourmi l'emploie juste avant d'envoyer la Cigale danser.",
+  },
+  "Tout son soûl": {
+    scene: "Premier jour des vacances : pas de réveil. Elle dort tout son soûl, jusqu'à ce que le voisin sorte sa tondeuse.",
+    origine: "Du latin « satullus », rassasié. Être soûl, c'était d'abord avoir assez mangé ; le sens d'« ivre » est venu ensuite.",
+  },
 };
