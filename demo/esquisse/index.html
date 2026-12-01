@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta name="robots" content="noindex">
+  <title>Le mot du jour · esquisse</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="esquisse.css">
+</head>
+<body>
+  <div class="fond" id="fond" aria-hidden="true"></div>
+
+  <div class="appli">
+    <header class="haut">
+      <p class="marque">Pandémonium <span>des mots</span> <small>esquisse</small></p>
+    </header>
+    <main id="accueil"></main>
+    <nav class="jours" id="jours" aria-label="Les mots de l'échantillon"></nav>
+  </div>
+
+  <!-- Une goutte à la fois, en plein écran -->
+  <dialog class="seance" id="seance" aria-label="Ce qui découle du mot">
+    <div class="seance-haut">
+      <button class="rond" type="button" data-action="quitter" aria-label="Fermer">✕</button>
+      <p class="rappel-mot" id="rappel-mot"></p>
+      <p class="position" id="position"></p>
+    </div>
+    <div class="seance-scene" id="scene" tabindex="-1"></div>
+    <div class="seance-bas" id="seance-bas"></div>
+  </dialog>
+
+  <script src="mots.js"></script>
+  <script src="esquisse.js"></script>
+</body>
+</html>

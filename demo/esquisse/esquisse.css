@@ -1,0 +1,60 @@
+/* L'esquisse : le mot en haut, et tout ce qui en découle le long d'un filet d'or */
+.appli { padding-bottom: calc(34px + env(safe-area-inset-bottom)); }
+.haut { margin-bottom: 30px; }
+main > .sur { margin-bottom: 4px; }
+main > .mot { font-size: clamp(2.35rem, 12.2vw, 3.6rem); letter-spacing: -0.01em; }
+main > .definition { font-size: 1.24rem; }
+
+.decoule { margin: 24px 0 10px; font-family: var(--serif); font-size: 1.14rem; font-weight: 600; color: var(--or-clair); }
+.filet { position: relative; display: grid; margin: 0; padding: 0; list-style: none; }
+/* Le filet d'or descend du mot et relie les gouttes */
+.filet::before, .filet::after { content: ""; position: absolute; top: 0; left: 15px; width: 2px; height: calc(100% - 38px); border-radius: 2px; background: rgba(255, 240, 205, 0.2); transform-origin: top; }
+.filet::after { background: linear-gradient(var(--or-clair), var(--or)); transform: scaleY(var(--part)); transition: transform 0.6s ease-out; }
+.filet button { display: flex; align-items: center; gap: 18px; width: 100%; min-height: 76px; padding: 8px 0; border: 0; background: none; text-align: left; }
+.filet button:active b { color: var(--or-clair); }
+.goutte { position: relative; z-index: 1; flex: none; width: 32px; height: 40px; }
+.goutte path { fill: #17110a; stroke: rgba(255, 228, 160, 0.7); stroke-width: 1.6; transition: fill 0.4s; }
+.faite .goutte path { fill: var(--or); stroke: var(--or-clair); }
+.suivante .goutte path { stroke: var(--or-clair); stroke-width: 2.2; }
+.suivante .goutte { filter: drop-shadow(0 0 9px rgba(255, 200, 70, 0.75)); }
+.filet b { display: block; font-family: var(--serif); font-size: 1.16rem; }
+.filet small { display: block; font-size: 0.9rem; color: var(--doux); }
+main > .bouton { margin-top: 20px; }
+main > .note { margin-top: 10px; text-align: center; text-wrap: balance; }
+
+.hier { display: block; width: 100%; min-height: 52px; margin-bottom: 26px; padding: 12px 18px; border: 1px solid var(--bord); border-radius: 16px; background: var(--carte); text-align: left; }
+.hier b { color: var(--or-clair); }
+
+.jours { display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: 30px; padding-top: 16px; border-top: 1px solid var(--bord); font-size: 0.86rem; color: var(--doux); }
+.jours span { margin-right: 8px; }
+.jours button { min-width: 44px; min-height: 44px; border: 1px solid transparent; border-radius: 50%; background: none; font-weight: 600; }
+.jours [aria-current] { border-color: var(--or); color: var(--or); }
+
+/* ----- Une goutte ouverte ----- */
+.rappel-mot { flex: 1; overflow: hidden; font-family: var(--serif); font-weight: 600; color: var(--or-clair); text-align: center; text-overflow: ellipsis; white-space: nowrap; }
+.position { flex: none; width: 44px; font-size: 0.86rem; color: var(--doux); text-align: right; font-variant-numeric: tabular-nums; }
+.grande-citation { margin: 0; font-family: var(--serif); font-size: clamp(1.45rem, 6.8vw, 1.8rem); font-style: italic; line-height: 1.42; text-wrap: pretty; }
+.grande-citation mark { background: none; color: var(--or); }
+.auteur { margin-top: 18px; color: var(--or-clair); }
+.recit mark { background: none; color: var(--or-clair); font-weight: 600; }
+.a-dire { margin-top: 8px; }
+.sous { margin: 26px 0 8px; font-size: 0.86rem; font-weight: 600; color: var(--or); }
+
+/* ----- Les jeux ----- */
+.carte-tri { display: grid; place-items: center; min-height: 168px; margin: 22px 0; padding: 22px; border: 1px solid var(--bord); border-radius: 22px; background: rgba(255, 245, 220, 0.05); font-family: var(--serif); font-size: 1.4rem; line-height: 1.4; text-align: center; text-wrap: balance; }
+.tri { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 0; }
+.tri button { justify-content: center; padding-inline: 10px; text-align: center; }
+.score { font-size: 0.9rem; color: var(--doux); }
+.retour { min-height: 3em; }
+.groupe-choix { margin: 18px 0 0; padding: 0; border: 0; }
+.groupe-choix legend { margin-bottom: 8px; padding: 0; font-size: 0.9rem; font-weight: 600; color: var(--or); }
+.groupe-choix div { display: flex; flex-wrap: wrap; gap: 8px; }
+.groupe-choix button { min-height: 44px; padding: 8px 14px; border: 1px solid rgba(255, 240, 205, 0.24); border-radius: 13px; background: rgba(255, 245, 220, 0.06); text-align: left; }
+.groupe-choix [aria-pressed="true"] { border-color: var(--or); background: rgba(245, 197, 66, 0.2); color: var(--or-clair); }
+.feuilleton { margin-top: 24px; }
+
+@media (max-height: 620px) {
+  .haut { margin-bottom: 18px; }
+  .filet button { min-height: 66px; }
+  .carte-tri { min-height: 118px; margin: 14px 0; font-size: 1.2rem; }
+}

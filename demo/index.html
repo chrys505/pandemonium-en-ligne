@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta name="robots" content="noindex">
+  <title>Pandémonium des mots · démo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="fond" id="fond" aria-hidden="true"></div>
+
+  <div class="appli">
+    <header class="haut">
+      <p class="marque">Pandémonium <span>des mots</span> <small>démo</small></p>
+      <p class="serie" id="serie" hidden></p>
+    </header>
+
+    <main>
+      <section class="ecran" id="ecran-jour"></section>
+      <section class="ecran" id="ecran-sortir" hidden></section>
+      <section class="ecran" id="ecran-mots" hidden>
+        <h1>Mes mots</h1>
+        <div id="mots-bilan"></div>
+        <label class="recherche">
+          <span class="invisible">Chercher un mot</span>
+          <input id="recherche" type="search" placeholder="Chercher un mot…" autocomplete="off" enterkeyhint="search">
+        </label>
+        <div id="mots-liste" aria-live="polite"></div>
+        <details class="outils">
+          <summary>Outils de la démo</summary>
+          <p>Pour voir les mots revenir sans attendre, avance d'un jour. Ces boutons n'existent que dans la démo.</p>
+          <div class="rangee">
+            <button class="bouton" type="button" data-action="avancer">Passer au lendemain</button>
+            <button class="bouton" type="button" data-action="recommencer">Tout recommencer</button>
+          </div>
+          <p class="note" id="outils-note" role="status"></p>
+        </details>
+      </section>
+    </main>
+
+    <nav class="barre" aria-label="Navigation">
+      <button type="button" data-ecran="jour" aria-current="page">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3h4M11 3v5.2a6.5 6.5 0 1 0 2 0V3M6.2 15h11.6"/></svg>Aujourd'hui
+      </button>
+      <button type="button" data-ecran="sortir">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4a1 1 0 0 1 1-1h8v18M3 21h11M11 12v.1M17 9l3 3-3 3M20 12h-6"/></svg>Je sors
+      </button>
+      <button type="button" data-ecran="mots">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5A1.5 1.5 0 0 1 6.500 3H19v18H6.500A1.500 1.500 0 0 1 5 19.500zM5 18.500A1.500 1.500 0 0 1 6.500 17H19M9 7.500h6"/></svg>Mes mots
+      </button>
+    </nav>
+  </div>
+
+  <!-- Le rituel et la préparation d'une sortie, en plein écran : une seule chose à la fois -->
+  <dialog class="seance" id="seance" aria-label="Séance">
+    <div class="seance-haut">
+      <button class="rond" type="button" data-action="quitter" aria-label="Fermer">✕</button>
+      <div class="avancee" id="avancee" role="progressbar" aria-label="Avancée" aria-valuemin="0"><i></i></div>
+      <div class="fiole mini" aria-hidden="true"><i class="col"></i><i class="panse"><b id="mini-liquide"></b></i></div>
+    </div>
+    <div class="seance-scene" id="scene" tabindex="-1"></div>
+    <div class="seance-bas" id="seance-bas"></div>
+  </dialog>
+
+  <!-- La fiche d'un mot -->
+  <dialog class="fiche" id="fiche" aria-label="Fiche du mot">
+    <div id="fiche-contenu"></div>
+  </dialog>
+
+  <script src="contenus/mots-plus.js"></script>
+  <script src="contenus/mots.js"></script>
+  <script src="contenus/fiches.js"></script>
+  <script src="contenus/exemples.js"></script>
+  <script src="contenus/exemples-plus.js"></script>
+  <script src="contenus/niveaux.js"></script>
+  <script src="contenus/sortie.js"></script>
+  <script src="contenus/quintessence.js"></script>
+  <script src="selection.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
