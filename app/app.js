@@ -5442,7 +5442,10 @@ function rendreCarteSortie() {
   } else {
     if (g.titre) corps += '<p class="q-goutte-titre">' + echapper(g.titre) + "</p>";
     if (g.texte) corps += '<p class="q-goutte-texte">' + echapper(g.texte) + "</p>";
-    if (g.citation) corps += '<blockquote class="q-goutte-citation">« ' + echapper(g.citation) + " »</blockquote>";
+    // Certaines questions ont déjà leurs guillemets : on ne les double pas
+    // (et des espaces insécables gardent « ? », « ! » et les guillemets collés à leur phrase)
+    if (g.citation) corps += '<blockquote class="q-goutte-citation">' + (g.citation.indexOf("«") === -1 ? "« " + echapper(g.citation) + " »" : echapper(g.citation))
+      .replace(/ ([?!:;»])/g, " $1").replace(/« /g, "« ") + "</blockquote>";
     if (g.auteur) corps += '<p class="q-goutte-auteur">— ' + echapper(g.auteur) + "</p>";
     if (g.chute) corps += '<button class="bouton petit-bouton" id="sortie-chute" type="button">✨ La chute</button>';
     if (g.conseil) corps += '<p class="q-goutte-conseil">' + echapper(g.conseil) + "</p>";
