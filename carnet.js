@@ -1679,4 +1679,11 @@ const carnet = {
   "Ardeur": "30 novembre 2026",
   "Insinuatif": "30 novembre 2026",
   "Hépatique": "30 novembre 2026",
+  "Déconfit": "2 décembre 2026",
+  "Se braquer": "2 décembre 2026",
+  "Fibrose": "2 décembre 2026",
+  "Expectorer": "2 décembre 2026",
+  "Comparution": "2 décembre 2026",
+  "Association de malfaiteurs": "2 décembre 2026",
+  "Sous le contrôle de": "2 décembre 2026",
 };

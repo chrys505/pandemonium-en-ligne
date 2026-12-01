@@ -2519,5 +2519,13 @@ const motsPlus = [
   ["Insinuatif", "Qui s'introduit doucement (vieilli).", "insinuating", "insinuante"],
   ["Hépatique", "Qui concerne le foie.", "hepatic", "hepático"],
   ["Être bien aise", "Être content (« je suis bien aise de vous voir »).", "to be very glad", "alegrarse mucho"],
-  ["Tout son soûl", "Autant qu'on en a envie (« dormir tout son soûl »).", "to one's heart's content", "hasta hartarse"]
+  ["Tout son soûl", "Autant qu'on en a envie (« dormir tout son soûl »).", "to one's heart's content", "hasta hartarse"],
+  // Note du 2026-12-02
+  ["Déconfit", "Penaud, décontenancé après un échec (« une mine déconfite »).", "crestfallen", "abatido, chasqueado"],
+  ["Se braquer", "Se fermer et refuser d'écouter, par vexation ou par crainte.", "to dig one's heels in", "cerrarse en banda"],
+  ["Fibrose", "Durcissement d'un tissu ou d'un organe, envahi par des fibres.", "fibrosis", "fibrosis"],
+  ["Expectorer", "Rejeter en toussant ce qui encombre les bronches.", "to expectorate", "expectorar"],
+  ["Comparution", "Fait de se présenter devant un juge ou un tribunal.", "court appearance", "comparecencia"],
+  ["Association de malfaiteurs", "En droit, groupe formé pour préparer des crimes ou des délits.", "criminal conspiracy", "asociación de malhechores"],
+  ["Sous le contrôle de", "« Je parle sous ton contrôle » : je le dis, mais corrige-moi si je me trompe.", "correct me if I'm wrong", "corrígeme si me equivoco"]
 ];

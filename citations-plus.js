@@ -113,7 +113,9 @@ const citationsPlus = [
   ["Le grain est dans le sillon, la moisson certainement sera belle.", "Victor Hugo, Notre-Dame de Paris (note de 1832)"],
   ["Maître Andry leva les yeux, parut mesurer un instant la hauteur du pilier, la pesanteur du drôle, multiplia mentalement cette pesanteur par le carré de la vitesse, et se tut.", "Victor Hugo, Notre-Dame de Paris (Jehan, perché sur son pilier, menace de lui tomber sur la tête)"],
   ["Un rire tellement inextinguible qu'Homère eût pris tous ces manants pour des dieux.", "Victor Hugo, Notre-Dame de Paris (le concours de grimaces)"],
-  ["Il n'y avait pas une oreille plus attentive, pas un cœur plus palpitant, pas un œil plus hagard, pas un cou plus tendu, que l'œil, l'oreille, le cou et le cœur de l'auteur.", "Victor Hugo, Notre-Dame de Paris (Gringoire écoute sa propre pièce)"]
+  ["Il n'y avait pas une oreille plus attentive, pas un cœur plus palpitant, pas un œil plus hagard, pas un cou plus tendu, que l'œil, l'oreille, le cou et le cœur de l'auteur.", "Victor Hugo, Notre-Dame de Paris (Gringoire écoute sa propre pièce)"],
+  // Note du 2026-12-02 : phrase très citée, texte original introuvable pour l'instant
+  ["Je déteste ceux qui me prennent ma solitude sans m'offrir en échange une vraie compagnie.", "Attribuée à Friedrich Nietzsche (à confirmer)"]
 ];
 
 // Expressions : [expression, sens]

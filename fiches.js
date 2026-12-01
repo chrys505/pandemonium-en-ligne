@@ -9258,4 +9258,33 @@ const fiches = {
     scene: "Premier jour des vacances : pas de réveil. Elle dort tout son soûl, jusqu'à ce que le voisin sorte sa tondeuse.",
     origine: "Du latin « satullus », rassasié. Être soûl, c'était d'abord avoir assez mangé ; le sens d'« ivre » est venu ensuite.",
   },
+  // Série 24 : note du 2026-12-02
+  "Déconfit": {
+    scene: "Il avait juré qu'il connaissait un raccourci. Une heure plus tard, devant le même rond-point, il arbore une mine déconfite.",
+    origine: "De « confit », avec le préfixe « dé- ». Le confit de canard, lui, reste de bonne humeur.",
+  },
+  "Se braquer": {
+    scene: "Au premier « tu sais, ta sauce manque un peu de sel », il se braque : bras croisés, plus un mot du repas.",
+    origine: "Sans doute d'un mot du latin populaire formé sur « bracchium », le bras. Braquer, c'est d'abord tourner, viser. Celui qui se braque se met en position de défense.",
+  },
+  "Fibrose": {
+    scene: "Sur l'échographie, le médecin montre une zone plus dure, comme une cicatrice à l'intérieur de l'organe : c'est une fibrose.",
+    origine: "De « fibre », avec le suffixe médical « -ose », qui désigne une maladie ou un état, comme dans « arthrose ».",
+  },
+  "Expectorer": {
+    scene: "Trois jours de bronchite. Le sirop promet sur la boîte d'aider à expectorer. Tout le bureau a entendu qu'il marchait.",
+    origine: "Du latin « expectorare », chasser de la poitrine (« pectus », comme dans « pectoraux »). Pour les Romains, c'était aussi chasser une idée de son cœur.",
+  },
+  "Comparution": {
+    scene: "La convocation arrive : comparution devant le tribunal lundi, à neuf heures. Il relit trois fois la date, puis cherche sa plus belle cravate.",
+    origine: "De « comparaître », se présenter devant un juge. Le mot s'emploie depuis le XVᵉ siècle.",
+  },
+  "Association de malfaiteurs": {
+    scene: "Ils n'ont encore rien volé, mais les plans du musée, les cagoules et les horaires des gardiens suffisent aux enquêteurs : association de malfaiteurs.",
+    origine: "Du latin « malefactor », celui qui fait le mal. En droit, on peut être puni pour avoir préparé un crime, même s'il n'a jamais eu lieu.",
+  },
+  "Sous le contrôle de": {
+    scene: "« Le Mont-Blanc fait 4 808 mètres, je parle sous ton contrôle », dit-il au guide. Le guide sourit et corrige : la mesure varie d'une année à l'autre.",
+    origine: "Le « contrôle », c'était d'abord un registre tenu en double pour vérifier l'original. Parler sous le contrôle de quelqu'un, c'est laisser plus savant que soi vérifier ce qu'on dit.",
+  },
 };
