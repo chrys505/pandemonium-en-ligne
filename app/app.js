@@ -494,6 +494,7 @@ function majAccueil() {
   majTeaser();
   majCompteARebours();
   majRappelRevision();
+  majVoeu();
   majBoutonQuintessence();
   verifierTitres();
   majWidgets();
@@ -5278,7 +5279,8 @@ function quelOeuf(d) {
   if (jour === 31 && mois === 10) return "halloween";
   return null;
 }
-function montrerOeuf(type, d) {
+var voeuAffiche = null;
+function montrerOeuf(type, d, aPatiente) {
   d = d || new Date();
   const heure = String(d.getHours()).padStart(2, "0") + " h " + String(d.getMinutes()).padStart(2, "0");
   let html = "";
@@ -5295,14 +5297,21 @@ function montrerOeuf(type, d) {
       '<p class="oeuf-petit">À minuit et une, il aura disparu. Garde-le bien.</p>';
   } else if (type === "miroir") {
     // L'heure du vœu (2026-11-28) : un vœu ne se regarde pas passer, il se fait. Un petit geste, dit avec un joli mot.
-    const dispo = voeuxMiroir.filter(function (v) { return fiches[v[0]]; });
+    // Pas deux fois de suite le même vœu, ni celui qui est déjà en cours
+    const dispo = voeuxMiroir.filter(function (v) { return fiches[v[0]] && v[0] !== etat.voeuDernier && !(etat.voeu && etat.voeu.mot === v[0]); });
     const v = dispo[Math.floor(Math.random() * dispo.length)] || voeuxMiroir[0];
-    html = '<p class="oeuf-icone">🪞</p><p class="oeuf-titre">' + heure + '</p><p class="oeuf-sous">L’heure du vœu</p>' +
+    voeuAffiche = { heure: heure, mot: v[0], geste: v[1] };
+    etat.voeuDernier = v[0];
+    sauver();
+    html ='<p class="oeuf-icone">🪞</p><p class="oeuf-titre">' + heure + '</p><p class="oeuf-sous">L’heure du vœu</p>' +
+      (aPatiente ? '<p class="oeuf-patience">Ton vœu a patienté pour ne pas te couper.</p>' : "") +
       '<p class="oeuf-texte">Un vœu, ça ne se regarde pas passer : ça se fait. Voici ton petit geste, et le joli mot pour le dire.</p>' +
       lienOeuf(v[0]) +
       '<p class="oeuf-voeu">' + echapper(v[1]) + "</p>" +
       '<p class="oeuf-dire">Dis-le, à voix haute ou dans ta tête :<br><i>« ' + echapper(v[2]) + " »</i></p>" +
       '<button class="bouton principal oeuf-engage" type="button">✨ Je m’y engage</button>' +
+      (etat.voeu ? '<p class="oeuf-petit oeuf-remplace">Il prendra la place de ton vœu en cours.</p>' : "") +
+      '<p class="oeuf-petit oeuf-garde" hidden>📚 « ' + echapper(v[0]) + ' » est dans tes révisions, et ton geste t’attend sur l’accueil.</p>' +
       '<p class="oeuf-petit oeuf-apres" hidden>C’est dit. Un petit geste ne change pas le monde : il change celui qui le fait. Chaque action, même minuscule, nourrit ton bonheur et la personne que tu deviens.</p>';
   } else if (type === "avril") {
     html = '<p class="oeuf-icone">📜</p><p class="oeuf-titre">Éberluture</p><p class="oeuf-sous">Mot du jour exceptionnel</p>' +
@@ -5332,28 +5341,111 @@ $("oeuf").addEventListener("click", function (e) {
   if (m) { fermerOeuf(); chercherDansLeDico(m.dataset.oeufMot); return; }
   const eng = e.target.closest(".oeuf-engage");
   if (eng) {
-    eng.hidden = true;
-    $("oeuf").querySelector(".oeuf-apres").hidden = false;
     const r = eng.getBoundingClientRect();
+    eng.hidden = true;
+    $("oeuf").querySelectorAll(".oeuf-garde, .oeuf-apres").forEach(function (p) { p.hidden = false; });
+    const remplace = $("oeuf").querySelector(".oeuf-remplace");
+    if (remplace) remplace.hidden = true;
+    if (voeuAffiche) prendreVoeu(voeuAffiche);
     if (typeof etincellesAuToucher === "function") etincellesAuToucher(r.left + r.width / 2, r.top + r.height / 2, 18);
     return;
   }
   if (e.target.closest(".oeuf-fermer") || e.target === $("oeuf")) fermerOeuf();
 });
+// L'écran est occupé : une fenêtre, un jeu, un quiz, une porte qui s'ouvre, la Soirée, le Fil ou un texte en cours.
+// Une surprise ne coupe jamais une activité (2026-12-01).
+function ecranOccupe() {
+  const dessus = document.querySelectorAll(".voile, .quintessence, .plateau, .porte, .oeuf");
+  for (let i = 0; i < dessus.length; i++) if (!dessus[i].hidden) return true;
+  if (!$("ecran-fil").hidden || !$("ecran-soiree").hidden) return true;
+  if (!$("ecran-aujourdhui").hidden && $("accueil-session").hidden) return true;
+  const champ = document.activeElement;
+  return !!champ && /^(INPUT|TEXTAREA|SELECT)$/.test(champ.tagName);
+}
+
+// Une seule heure du vœu par jour. Si l'écran est occupé, le vœu patiente 10 minutes au plus.
+var voeuEnAttente = null;
+const ATTENTE_VOEU = 10 * 60 * 1000;
 function guetterOeuf() {
   if (document.hidden) return;
-  const d = new Date();
-  const type = quelOeuf(d);
+  const d = new Date(), jour = cleJour(d);
+  let type = quelOeuf(d), moment = d;
+  if (type === "miroir") {
+    if (etat.voeuJour === jour) type = null;
+    else voeuEnAttente = d;
+  }
+  if (voeuEnAttente && (etat.voeuJour === jour || cleJour(voeuEnAttente) !== jour || d - voeuEnAttente > ATTENTE_VOEU)) voeuEnAttente = null;
+  if (ecranOccupe()) return;
+  if (!type && voeuEnAttente) { type = "miroir"; moment = voeuEnAttente; }
   if (!type) return;
   // Une fois par minute magique (heures), une fois par jour (dates)
-  const cle = (type === "avril" || type === "halloween") ? type + d.toDateString() : type + d.toDateString() + d.getHours() + ":" + d.getMinutes();
+  const cle = (type === "avril" || type === "halloween") ? type + d.toDateString() : type + d.toDateString() + moment.getHours() + ":" + moment.getMinutes();
   if (oeufsVus[cle]) return;
   oeufsVus[cle] = true;
-  montrerOeuf(type, d);
+  if (type === "miroir") {
+    voeuEnAttente = null;
+    etat.voeuJour = jour;
+    sauver();
+  }
+  montrerOeuf(type, moment, d.getHours() !== moment.getHours() || d.getMinutes() !== moment.getMinutes());
 }
+
+// ---------- Le vœu en cours : on le retrouve sur l'accueil, et le lendemain l'appli demande s'il a été fait (2026-12-01) ----------
+var voeuMessage = "";
+function majVoeu() {
+  const zone = $("voeu-rappel"), v = etat.voeu;
+  zone.hidden = !v && !voeuMessage;
+  if (zone.hidden) { zone.innerHTML = ""; return; }
+  if (!v) { zone.innerHTML = '<p class="voeu-geste">' + echapper(voeuMessage) + "</p>"; return; }
+  const d = new Date(), jour = cleJour(d);
+  const veille = cleJour(new Date(d.getFullYear(), d.getMonth(), d.getDate() - 1));
+  const demander = v.jour < jour, reporte = v.depuis < jour;
+  const p = v.depuis.split("-");
+  const quand = v.depuis === veille ? "d’hier" : "du " + new Date(p[0], p[1] - 1, p[2]).toLocaleDateString("fr-FR", { day: "numeric", month: "long" }).replace(/^1 /, "1er ");
+  zone.innerHTML =
+    '<p class="voeu-titre">🪞 ' + (demander ? "Tu l’as fait ?" : reporte ? "Ton vœu t’attend encore" : "Ton geste du jour") + "</p>" +
+    '<p class="voeu-quand">' + (reporte ? "Ton vœu " + quand + ", à " : "Promis à ") + echapper(v.heure) + " · " + echapper(v.mot) + "</p>" +
+    '<p class="voeu-geste">' + echapper(v.geste) + "</p>" +
+    '<div class="rangee"><button class="bouton principal petit-bouton" type="button" data-voeu="fait">✨ ' + (demander ? "Oui, c’est fait" : "C’est fait") + "</button>" +
+    (demander ? '<button class="bouton petit-bouton" type="button" data-voeu="garder">Pas encore</button>' : "") + "</div>" +
+    (reporte ? '<button class="voeu-filer" type="button" data-voeu="filer">Le laisser filer</button>' : "");
+}
+
+// « Je m'y engage » : le geste est gardé et le joli mot entre en révision
+function prendreVoeu(v) {
+  const jour = cleJour(new Date());
+  etat.voeu = { jour: jour, depuis: jour, heure: v.heure, mot: v.mot, geste: v.geste };
+  entrerEnRevision(v.mot);
+  voeuMessage = "";
+  sauver();
+  majVoeu();
+  majRappelRevision();
+}
+
+$("voeu-rappel").addEventListener("click", function (e) {
+  const b = e.target.closest("[data-voeu]");
+  if (!b || !etat.voeu) return;
+  const choix = b.dataset.voeu;
+  if (choix === "garder") etat.voeu.jour = cleJour(new Date());
+  else if (choix === "fait") {
+    etat.voeu = null;
+    etat.voeuxFaits = (etat.voeuxFaits || 0) + 1;
+    etat.xp += 3;
+    voeuMessage = "✨ Parole tenue : +3 ✦. " + (etat.voeuxFaits === 1 ? "C’est ton premier geste !" : "Déjà " + etat.voeuxFaits + " gestes accomplis.");
+    const r = b.getBoundingClientRect();
+    etincellesAuToucher(r.left + r.width / 2, r.top + r.height / 2, 18);
+    majCompteurs();
+  } else {
+    etat.voeu = null;
+    voeuMessage = "🍃 Il s’est envolé, et ce n’est pas grave. Un autre vœu viendra.";
+  }
+  sauver();
+  majVoeu();
+});
+majVoeu();
 setTimeout(guetterOeuf, 1500);
 setInterval(guetterOeuf, 15000);
-document.addEventListener("visibilitychange", function () { if (!document.hidden) setTimeout(guetterOeuf, 800); });
+document.addEventListener("visibilitychange", function () { if (!document.hidden) { majVoeu(); setTimeout(guetterOeuf, 800); } });
 
 // ---------- 5 minutes avant de sortir : on révise, on se cultive un peu, et on part l'esprit plus rempli (2026-11-28) ----------
 var sortie = { type: "", cartes: [], i: 0, mots: [], fin: 0, minuteur: null, poche: null };

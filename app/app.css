@@ -2609,3 +2609,17 @@ body.sorcellerie #ecran-aujourdhui { filter: hue-rotate(-25deg) saturate(1.4) br
 .oeuf-engage { width: 100%; margin-bottom: 4px; }
 .oeuf-engage[hidden], .oeuf-apres[hidden] { display: none; }
 .oeuf-miroir .oeuf-apres { opacity: .9; font-style: italic; }
+
+/* ===== Le vœu de l'heure miroir : le geste en cours, sur l'accueil (2026-12-01) ===== */
+.voeu-rappel { margin: 18px 0 4px; padding: 16px 18px; border: 1px solid rgba(170, 210, 255, 0.4); border-radius: 18px; background: linear-gradient(160deg, rgba(28, 42, 58, 0.94), rgba(11, 18, 27, 0.94)); color: #eef5ff; }
+.voeu-rappel[hidden] { display: none; }
+.voeu-rappel p { margin: 0; }
+.voeu-titre { font-family: var(--affiche); font-size: 1.12rem; font-weight: 600; color: #d6eaff; }
+.voeu-rappel .voeu-quand { margin-top: 3px; font-size: 0.8rem; color: #a9bfd6; }
+.voeu-rappel .voeu-geste { font-family: var(--serif); font-size: 1rem; line-height: 1.5; }
+.voeu-rappel .voeu-quand + .voeu-geste { margin: 10px 0 14px; }
+.voeu-filer { display: block; margin: 8px auto 0; padding: 8px 12px; border: 0; background: none; color: #a9bfd6; font: inherit; font-size: 0.8rem; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.oeuf-carte { max-height: 100%; overflow-y: auto; }
+.oeuf-patience { margin: 0 0 10px; font-size: 13px; font-style: italic; color: #bfe0ff; }
+.oeuf-garde { color: #bfe0ff; }
+.oeuf-garde[hidden], .oeuf-remplace[hidden] { display: none; }
