@@ -1736,4 +1736,5 @@ const carnet = {
   "Genius loci": "3 décembre 2026",
   "Nervus rerum": "3 décembre 2026",
   "Radicelle": "3 décembre 2026",
+  "Larper": "3 décembre 2026",
 };

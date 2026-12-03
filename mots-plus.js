@@ -2578,5 +2578,7 @@ const motsPlus = [
   ["Il sied", "Il convient, il est approprié (du verbe « seoir »).", "it befits", "conviene, procede"],
   ["Genius loci", "Le génie du lieu : l'esprit, l'atmosphère propre à un endroit.", "genius loci, spirit of place", "genius loci, espíritu del lugar"],
   ["Nervus rerum", "Le nerf des choses : ce qui fait tout marcher, en général l'argent.", "sinews of war (money)", "el nervio de las cosas"],
-  ["Radicelle", "Petite racine secondaire, très fine.", "rootlet", "raicilla"]
+  ["Radicelle", "Petite racine secondaire, très fine.", "rootlet", "raicilla"],
+  // Note du 2026-12-03 (vidéo sur le « paradoxe du larp »)
+  ["Larper", "Jouer un rôle, faire semblant d'être quelqu'un ; parfois, se comporter déjà comme la personne qu'on veut devenir.", "to LARP, to fake it till you make it", "aparentar, hacer el papel"]
 ];

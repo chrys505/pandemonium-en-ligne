@@ -9488,4 +9488,9 @@ const fiches = {
     scene: "En dépotant le basilic, on découvre une pelote de radicelles blanches, fines comme des cheveux, qui ont pris toute la place.",
     origine: "Du latin « radicella », la petite racine, diminutif de « radix ». Le radis et le radical sont de la même famille.",
   },
+  // Série 26 : note du 2026-12-03 (vidéo sur le « paradoxe du larp »)
+  "Larper": {
+    scene: "Il ne court pas encore le marathon, mais il se lève à six heures, mange comme un athlète et parle de « sa » course. Ses amis disent qu'il larpe. Lui répond : « Je m'entraîne à être celui qui la finira. » C'est le paradoxe du larp.",
+    origine: "De l'anglais « LARP », Live Action Role-Playing : le jeu de rôle grandeur nature, en costume. Sur Internet, larper, c'est jouer un personnage qu'on n'est pas. L'idée rejoint le vieux conseil « fake it till you make it » et la prophétie autoréalisatrice.",
+  },
 };
