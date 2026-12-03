@@ -9287,4 +9287,205 @@ const fiches = {
     scene: "« Le Mont-Blanc fait 4 808 mètres, je parle sous ton contrôle », dit-il au guide. Le guide sourit et corrige : la mesure varie d'une année à l'autre.",
     origine: "Le « contrôle », c'était d'abord un registre tenu en double pour vérifier l'original. Parler sous le contrôle de quelqu'un, c'est laisser plus savant que soi vérifier ce qu'on dit.",
   },
+  // Série 25 : note du 2026-12-03 (Notre-Dame de Paris, Hugo ; lectures de Jung)
+  "Calembredaine": {
+    scene: "Selon lui, il est en retard parce qu'un cygne a bloqué le périphérique. Personne ne croit à ses calembredaines, mais tout le monde attend la suivante.",
+    origine: "Origine obscure : les dictionnaires hésitent encore. Le mot sonne comme ce qu'il désigne, un bavardage qui roule et s'emmêle.",
+  },
+  "Nasiller": {
+    scene: "Enrhumé, le présentateur nasille la météo : « beau temps sur la Bretagde ». Toute la rédaction pleure de rire.",
+    origine: "De « nasal », sur le latin « nasus », le nez. Le même nez se cache dans « naseau ».",
+  },
+  "Perclus": {
+    scene: "Après sa première journée de déménagement, elle se lève perclue de courbatures : même tendre le bras vers le café lui coûte.",
+    origine: "Du latin « perclusus », fermé de toutes parts. Les membres perclus sont comme verrouillés.",
+  },
+  "Tour de Babel": {
+    scene: "À l'auberge de jeunesse, on parle italien, coréen, portugais et anglais approximatif autour de la même casserole de pâtes : une vraie tour de Babel.",
+    origine: "Dans la Bible, les hommes bâtissent une tour pour atteindre le ciel. Dieu les arrête en mélangeant leurs langues : plus personne ne se comprend. Babel, c'est Babylone.",
+  },
+  "Pulluler": {
+    scene: "On laisse le compost ouvert trois jours en août. Au retour, les moucherons pullulent au-dessus du bac.",
+    origine: "Du latin « pullulare », faire des petits, sur « pullus », le petit d'un animal. Le poulet vient de la même famille.",
+  },
+  "Soupirail": {
+    scene: "Par le soupirail de la cave, un rai de lumière tombe sur les bouteilles poussiéreuses. Le chat, lui, l'utilise comme porte.",
+    origine: "Du latin « suspiraculum », de « suspirare », respirer. Le soupirail, c'est l'endroit par où la cave soupire.",
+  },
+  "Clopin-clopant": {
+    scene: "Une ampoule au talon, il rentre de la randonnée clopin-clopant, les chaussures à la main.",
+    origine: "De « clopiner », marcher en boitant, sur l'ancien « clop », boiteux.",
+  },
+  "Cahin-caha": {
+    scene: "« Et ce mémoire, ça avance ? — Cahin-caha. Trois pages lundi, zéro depuis. »",
+    origine: "Sans doute une onomatopée qui imite les cahots d'une charrette. On y a aussi entendu le latin « hinc », d'ici, et « hac », par là.",
+  },
+  "Croupir": {
+    scene: "Son dossier croupit depuis six mois sous une pile, au fond d'un bureau. Personne n'ose y toucher.",
+    origine: "De « croupe » : croupir, c'était d'abord rester accroupi, assis sur son derrière, sans bouger. L'eau qui croupit ne bouge plus non plus.",
+  },
+  "Défroqué": {
+    scene: "Le nouveau prof de latin est un moine défroqué. Il connaît tous les psaumes par cœur et joue de la guitare électrique.",
+    origine: "De « froc », l'habit du moine. Défroquer, c'est le retirer pour de bon.",
+  },
+  "Vagissement": {
+    scene: "Trois heures du matin, dans la maternité silencieuse : un premier vagissement, et tout le couloir sourit.",
+    origine: "Du latin « vagire », crier comme un nouveau-né. Le mot imite déjà le son.",
+  },
+  "Rabougri": {
+    scene: "Sur la crête battue par le vent, les pins sont rabougris, tordus, pas plus hauts qu'un enfant. Ils ont pourtant deux cents ans.",
+    origine: "De « rabougrir », formé sur « bougre », pris au sens ancien de chétif, de pauvre diable.",
+  },
+  "Rechigner": {
+    scene: "Il rechigne à vider le lave-vaisselle, soupire, traîne. Puis il le vide en chantant quand on lui promet des crêpes.",
+    origine: "D'un mot francique qui voulait dire grimacer. Rechigner, c'était d'abord montrer les dents.",
+  },
+  "Pourpoint": {
+    scene: "Au spectacle de fin d'année, le jeune Roméo étouffe sous son pourpoint de velours, boutonné jusqu'au menton.",
+    origine: "De l'ancien verbe « pourpoindre », piquer de part en part. Le pourpoint était un vêtement matelassé et piqué, porté parfois sous l'armure.",
+  },
+  "Guenilles": {
+    scene: "Pour le bal costumé, elle s'est déguisée en naufragée : guenilles déchirées, coquillages dans les cheveux, et un vrai crabe en plastique.",
+    origine: "Origine discutée, sans doute un mot des patois de l'ouest de la France. Le mot s'emploie surtout au pluriel.",
+  },
+  "Futaille": {
+    scene: "Dans le chai, les futailles s'alignent dans la pénombre. Le vigneron tape dessus du doigt : au son, il sait lesquelles sont pleines.",
+    origine: "De « fût », le tonneau, venu du latin « fustis », le bâton, puis le bois.",
+  },
+  "Capon": {
+    scene: "« T'es pas cap de sauter du plongeoir ! Capon, va ! » Il saute, évidemment.",
+    origine: "Un mot de l'argot ancien. Il a d'abord désigné un tricheur aux cartes, puis un poltron.",
+  },
+  "Matagraboliser": {
+    scene: "Elle passe la nuit à matagraboliser sur une grille de sudoku, recommence trois fois, et découvre au matin qu'il manquait une page.",
+    origine: "Un mot inventé par Rabelais au XVIᵉ siècle. Hugo le reprend dans Notre-Dame de Paris. On croit y entendre « grabeler », éplucher dans les moindres détails.",
+  },
+  "Suppôt": {
+    scene: "Sa grand-mère le traite de suppôt de Satan parce qu'il met du ketchup sur les pâtes. Il assume.",
+    origine: "Du latin « suppositus », placé dessous. Le suppôt était d'abord un subordonné, un agent ; avec Satan, il est devenu un complice.",
+  },
+  "Aviné": {
+    scene: "Vers deux heures, une voix avinée entonne La Marseillaise sous les fenêtres, en oubliant un couplet sur deux.",
+    origine: "De « vin ». Aviner une barrique, c'est l'imbiber de vin avant de la remplir ; l'homme aviné en est imbibé lui aussi.",
+  },
+  "Hébété": {
+    scene: "Il ressort de l'examen hébété, les yeux dans le vide, incapable de dire ce qu'il a répondu à la question 3.",
+    origine: "Du latin « hebetare », émousser, de « hebes », émoussé. L'esprit hébété est comme une lame qui ne coupe plus.",
+  },
+  "Clepsydre": {
+    scene: "Au musée, une clepsydre grecque : un vase percé d'un petit trou. Au tribunal d'Athènes, chaque orateur parlait le temps que l'eau mettait à s'écouler.",
+    origine: "Du grec « klepsudra », de « kleptein », voler, et « hudôr », l'eau : l'horloge qui vole l'eau. Le kleptomane vole lui aussi.",
+  },
+  "Distique": {
+    scene: "Chez Hugo, un tabouret bancal boite comme un distique de Martial : un pied plus long que l'autre, comme ses deux vers de six et cinq pieds.",
+    origine: "Du grec « distikhon », de « di- », deux, et « stikhos », la ligne, le vers.",
+  },
+  "Faux-fuyant": {
+    scene: "« Tu as fini le rapport ? — Disons qu'il est en cours de maturation. » Encore un faux-fuyant.",
+    origine: "D'abord un sentier détourné dans les bois, par où l'on pouvait s'échapper sans être vu.",
+  },
+  "Pomme d'api": {
+    scene: "Après la luge, la petite rentre avec des joues rouges comme des pommes d'api et réclame un chocolat chaud.",
+    origine: "Du latin « malum appianum », la pomme d'Appius, d'après un Romain qui l'aurait obtenue par greffe.",
+  },
+  "Luron": {
+    scene: "Au mariage, l'oncle joyeux luron a lancé la chenille, puis la danse des canards, puis un discours que personne n'avait demandé.",
+    origine: "Sans doute d'un refrain de chanson, « lure, lure », comme les « lon lon la » des chansons populaires.",
+  },
+  "Cervoise": {
+    scene: "À la fête médiévale du village, on sert la cervoise dans des chopes en terre. Elle a un goût de pain un peu amer.",
+    origine: "Du latin « cervesia », lui-même emprunté au gaulois. L'espagnol « cerveza » en descend directement.",
+  },
+  "Clef de voûte": {
+    scene: "Le gardien n'a pas l'air de grand-chose, mais sans lui, l'équipe s'effondre. C'est la clef de voûte de la défense.",
+    origine: "Dans une voûte, la pierre du sommet est posée en dernier : elle bloque toutes les autres. Retirez-la, tout tombe.",
+  },
+  "Se le tenir pour dit": {
+    scene: "Le chat a sauté sur la plaque encore chaude une seule fois. Il se l'est tenu pour dit.",
+    origine: "Ici, « tenir » veut dire considérer : on tient la chose pour dite, une fois pour toutes, sans qu'on ait à la répéter.",
+  },
+  "Tabellion": {
+    scene: "« Nous voilà chez le tabellion », dit-il en poussant la porte du notaire, ravi de son vieux mot. Le notaire, moins.",
+    origine: "Du latin « tabellio », de « tabella », la tablette où l'on écrivait les actes.",
+  },
+  "Cognée": {
+    scene: "Après le troisième refus, il a voulu jeter le manche après la cognée. Le quatrième éditeur a dit oui.",
+    origine: "Du latin « cuneata », en forme de coin (« cuneus »). Le même coin se cache dans le mot « cunéiforme ».",
+  },
+  "Scolastique": {
+    scene: "Ils débattent depuis une heure pour savoir si un hot-dog est un sandwich. Une dispute digne de la scolastique.",
+    origine: "Du latin « scholasticus », de « schola », l'école. Au départ, le grec « skholê » voulait dire le loisir : le temps libre pour étudier.",
+  },
+  "Volute": {
+    scene: "Sur la terrasse, il regarde monter les volutes de vapeur de son thé, et oublie complètement de le boire.",
+    origine: "De l'italien « voluta », sur le latin « volvere », rouler, enrouler. Le « volume » aussi : chez les Romains, un livre était un rouleau.",
+  },
+  "Replet": {
+    scene: "Le chat de la boulangère, replet et satisfait, dort sur le sac de farine. On devine où passent les croissants ratés.",
+    origine: "Du latin « repletus », rempli. Le même mot a donné « réplétion », l'état de qui a trop mangé.",
+  },
+  "Patenté": {
+    scene: "C'est un râleur patenté : il se plaint de la pluie, puis du soleil, puis qu'il n'y a plus de quoi se plaindre.",
+    origine: "De « patente », la lettre royale qui donnait officiellement un droit. Être patenté, c'était être autorisé ; puis, par ironie, reconnu de tous.",
+  },
+  "Dépareillé": {
+    scene: "Dans le placard de la colocation : douze tasses, toutes dépareillées, et pas une seule soucoupe.",
+    origine: "De « pareil », avec le préfixe « dé- ». Ce qui est dépareillé a perdu son semblable.",
+  },
+  "Avenant": {
+    scene: "Le serveur est si avenant qu'on reste pour le dessert. Le lendemain, l'assurance envoie un avenant au contrat : bien moins aimable.",
+    origine: "De l'ancien verbe « avenir », convenir, arriver. Ce qui est avenant nous convient ; l'avenant d'un contrat vient s'ajouter à ce qui existait.",
+  },
+  "Alluvion": {
+    scene: "Après la crue, le jardin au bord de la rivière est couvert d'une boue grise. Le jardinier se réjouit : ces alluvions sont un engrais gratuit.",
+    origine: "Du latin « alluvio », l'inondation, de « alluere », baigner. Le Nil a nourri l'Égypte de ses alluvions pendant des millénaires.",
+  },
+  "Filandreux": {
+    scene: "Le céleri est filandreux, mais moins que le discours du directeur : quarante minutes, trois digressions, pas de conclusion.",
+    origine: "De « filandre », les fibres, les fils. Un discours filandreux s'étire comme un fil qu'on ne finit pas de dérouler.",
+  },
+  "Hypostasier": {
+    scene: "« Le Marché a décidé », dit le journaliste. Le marché n'est pas une personne qui décide : il l'hypostasie.",
+    origine: "Du grec « hupostasis », ce qui se tient dessous, la substance. Hypostasier, c'est donner un corps à une idée.",
+  },
+  "Noumène": {
+    scene: "Tu vois cette pomme rouge, tu la sens, tu la goûtes. Mais la pomme en elle-même, sans tes yeux ni ta langue ? Pour Kant, c'est le noumène : on ne peut pas la connaître.",
+    origine: "Du grec « nooumenon », ce qui est pensé, de « noein », penser. Il s'oppose au « phénomène », ce qui apparaît.",
+  },
+  "Atterrant": {
+    scene: "Il a confondu la date du mariage de son frère avec un dimanche de match. Le résultat est atterrant : il est arrivé au dessert, en maillot.",
+    origine: "De « atterrer », jeter à terre. Une nouvelle atterrante vous met au sol.",
+  },
+  "En faire accroire": {
+    scene: "« Ce vase est de l'époque Ming, garanti. » Le brocanteur essaie de lui en faire accroire, mais l'étiquette « Made in 2019 » dépasse encore.",
+    origine: "De l'ancien verbe « accroire », croire, qui ne survit plus que dans cette expression : « faire accroire », c'est faire croire.",
+  },
+  "Mortifier": {
+    scene: "Sa sœur lit à voix haute, au dîner de famille, son journal intime de ses treize ans. Il est mortifié.",
+    origine: "Du latin « mortificare », faire mourir. Les religieux mortifiaient leur chair par le jeûne ; on mortifie aujourd'hui l'amour-propre.",
+  },
+  "Empirisme": {
+    scene: "Pas de recette, pas de balance : sa grand-mère fait ses gâteaux par pur empirisme. Une poignée de ceci, un « ça se voit » de cela. Et c'est parfait.",
+    origine: "Du grec « empeiria », l'expérience. Dans la Grèce antique, des médecins « empiriques » soignaient d'après ce qu'ils avaient vu marcher, pas d'après des théories.",
+  },
+  "Rogue": {
+    scene: "Le vigile répond d'un ton rogue, sans lever les yeux : « C'est fermé. » Il est 17 h 58.",
+    origine: "Sans doute de l'ancien scandinave « hrókr », arrogant, apporté par les Vikings en Normandie.",
+  },
+  "Il sied": {
+    scene: "« Comme il sied à un jour de fête », dit-il en sortant le service en porcelaine. Puis il sert des chips dedans.",
+    origine: "Du verbe « seoir », du latin « sedere », être assis. Ce qui sied va bien, comme un habit bien assis sur les épaules. « Séant » et « bienséance » sont de la même famille.",
+  },
+  "Genius loci": {
+    scene: "Ce petit café a changé trois fois de propriétaire, mais garde le même charme. Il doit avoir son genius loci.",
+    origine: "Du latin : le génie du lieu. Pour les Romains, chaque endroit avait son esprit protecteur, souvent peint sous la forme d'un serpent.",
+  },
+  "Nervus rerum": {
+    scene: "Le projet de festival est génial, l'équipe est motivée. Reste le nervus rerum : qui paie les toilettes sèches ?",
+    origine: "Du latin : le nerf des choses. Cicéron disait déjà que l'argent sans limite est le nerf de la guerre.",
+  },
+  "Radicelle": {
+    scene: "En dépotant le basilic, on découvre une pelote de radicelles blanches, fines comme des cheveux, qui ont pris toute la place.",
+    origine: "Du latin « radicella », la petite racine, diminutif de « radix ». Le radis et le radical sont de la même famille.",
+  },
 };
