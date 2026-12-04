@@ -53,7 +53,7 @@ const motsRares = new Set([
   "Cornutus et hirsutus", "Légat", "Motet", "Bergerette", "Malingreux", "Petit-blanc", "Épithalame", "Pindarique",
   "Arquebuse", "Parrhésie", "Souquenille", "Pharmacopole", "Rapsodie", "Vêpres", "Parchons", "Gourmé",
   "Prud'homie", "Caudataire", "Encaquer", "Architrave", "Tellement quellement", "Hobereau", "Morisque", "Momerie",
-  "Hure", "Hunier", "Scel", "Tétraèdre", "Sourdre", "Bijection", "Bourgmestre", "Illustrissime", "Réévocation", "Surajouter", "Golem", "Thermoélectrique", "Insinuatif", "Hépatique", "Fibrose", "Expectorer", "Matagraboliser", "Hypostasier", "Nouème", "Tabellion", "Clepsydre", "Distique", "Futaille", "Capon", "Radicelle"
+  "Hure", "Hunier", "Scel", "Tétraèdre", "Sourdre", "Bijection", "Bourgmestre", "Illustrissime", "Réévocation", "Surajouter", "Golem", "Thermoélectrique", "Insinuatif", "Hépatique", "Fibrose", "Expectorer", "Matagraboliser", "Hypostasier", "Nouème", "Tabellion", "Clepsydre", "Distique", "Futaille", "Capon", "Radicelle", "Mâchicoulis", "Échanson", "Sépale", "Radiolaire", "Patristique", "Propédeutique", "Lusus naturae", "Expressis verbis"
 ]);
 
 // L'argot et la langue de rue : pas du français soutenu, mais une vraie richesse (et la langue du rap).

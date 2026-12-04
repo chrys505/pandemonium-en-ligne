@@ -9493,4 +9493,193 @@ const fiches = {
     scene: "Il ne court pas encore le marathon, mais il se lève à six heures, mange comme un athlète et parle de « sa » course. Ses amis disent qu'il larpe. Lui répond : « Je m'entraîne à être celui qui la finira. » C'est le paradoxe du larp.",
     origine: "De l'anglais « LARP », Live Action Role-Playing : le jeu de rôle grandeur nature, en costume. Sur Internet, larper, c'est jouer un personnage qu'on n'est pas. L'idée rejoint le vieux conseil « fake it till you make it » et la prophétie autoréalisatrice.",
   },
+  // Série 27 : note du 2026-12-04
+  "Couac": {
+    scene: "Le discours du témoin était parfait, jusqu'au petit couac : il s'est trompé de prénom pour la mariée. Silence, puis fou rire général.",
+    origine: "Une onomatopée qui imite le cri du canard. Au XVIIᵉ siècle, on l'a dit de la clarinette ou du hautbois qui lâche une note fausse.",
+  },
+  "Corrosif": {
+    scene: "Son humour corrosif fait rire toute la table, sauf la personne visée, qui rit un peu jaune.",
+    origine: "Du latin « corrodere », ronger de toutes parts (« rodere », ronger, comme les rongeurs). L'acide corrosif ronge le métal ; la remarque corrosive, l'amour-propre.",
+  },
+  "Comorbidité": {
+    scene: "Sur le dossier médical : diabète, hypertension. « Ce sont des comorbidités, explique la médecin, il faudra surveiller les deux en même temps. »",
+    origine: "Du latin « cum », avec, et « morbidus », malade (de « morbus », la maladie). Le mot vient de l'anglais médical des années 1970.",
+  },
+  "Gérontologie": {
+    scene: "Elle a quitté la pédiatrie pour la gérontologie : « Avec les enfants, je racontais les histoires. Ici, c'est eux qui me les racontent. »",
+    origine: "Du grec « gerôn », le vieillard, et « logos », l'étude. Le même vieillard se cache dans « gériatrie ».",
+  },
+  "Dévoiement": {
+    scene: "La fête des voisins devait rapprocher l'immeuble. Elle est devenue un concours de barbecue avec classement : un vrai dévoiement de l'idée de départ.",
+    origine: "De « dévoyer », sortir de la voie (« voie », du latin « via »). Le dévoiement, c'est prendre le mauvais chemin, au sens propre puis au figuré.",
+  },
+  "Puîné": {
+    scene: "L'aînée a hérité de la maison, le puîné du vieux vélo et de la collection de timbres. Il a toujours trouvé que c'était le meilleur lot.",
+    origine: "De « puis né », né après. Son contraire, « aîné », vient de « ains né », né avant.",
+  },
+  "Rudiment": {
+    scene: "Après trois cours de guitare, il connaît les rudiments : trois accords, et une chanson qu'il joue à toutes les soirées.",
+    origine: "Du latin « rudimentum », le premier apprentissage, de « rudis », brut, pas encore dégrossi. C'est la famille de « rude ».",
+  },
+  "Échancrer": {
+    scene: "Elle a échancré le col de son vieux t-shirt aux ciseaux. Il est devenu son préféré.",
+    origine: "De « chancre », la plaie qui ronge. Ce qui est échancré semble avoir été grignoté sur le bord.",
+  },
+  "Immémorial": {
+    scene: "Depuis des temps immémoriaux, la famille se dispute sur la même question : la galette des rois, frangipane ou brioche ?",
+    origine: "Du latin « immemorialis », dont on n'a plus la mémoire. Les juristes parlaient d'un usage immémorial : si ancien que personne ne se souvient du début.",
+  },
+  "Inextricable": {
+    scene: "Les câbles derrière la télé forment un nœud inextricable. Personne ne sait plus lequel alimente la box.",
+    origine: "Du latin « inextricabilis », dont on ne peut se dépêtrer, de « tricae », les embarras, les bagatelles. « Intrigue » est de la même famille.",
+  },
+  "Diamétralement": {
+    scene: "Elle se lève à cinq heures pour courir, lui se couche à cinq heures après ses jeux vidéo. Des rythmes diamétralement opposés, et pourtant ils s'entendent à merveille.",
+    origine: "De « diamètre », du grec « dia », à travers, et « metron », la mesure. Deux points diamétralement opposés sont aux deux bouts du diamètre d'un cercle.",
+  },
+  "Redorer son blason": {
+    scene: "Après trois défaites, le club redore son blason en battant le premier du championnat. Le soir, toute la ville klaxonne.",
+    origine: "Le blason, ce sont les armoiries d'une famille noble. Un noble ruiné épousait parfois une riche héritière pour redorer son blason.",
+  },
+  "Avoir le vent en poupe": {
+    scene: "Son petit food-truck a le vent en poupe : la file d'attente fait le tour de la place, et il ouvre un deuxième camion en mai.",
+    origine: "La poupe, c'est l'arrière du navire (du latin « puppis »). Quand le vent souffle de l'arrière, il pousse le bateau sans effort.",
+  },
+  "Campanile": {
+    scene: "Sur la place Saint-Marc, à Venise, on monte au sommet du campanile pour voir toute la lagune. Les pigeons, eux, y vont gratuitement.",
+    origine: "De l'italien « campanile », sur « campana », la cloche. La cloche latine devrait son nom à la Campanie, région réputée, dit-on, pour son bronze.",
+  },
+  "Futaie": {
+    scene: "Dans la vieille futaie de chênes, la lumière tombe d'en haut comme dans une cathédrale. On y parle à voix basse sans savoir pourquoi.",
+    origine: "De « fût », le tronc de l'arbre. Une futaie est une forêt aux grands troncs droits, qu'on laisse vieillir longtemps.",
+  },
+  "Étriqué": {
+    scene: "Sa veste de mariage, achetée il y a dix ans, est désormais un peu étriquée : il ne lève plus les bras de toute la soirée.",
+    origine: "Sans doute du néerlandais « strijken », lisser, étirer. À force d'être étiré, le tissu devient trop étroit.",
+  },
+  "Montueux": {
+    scene: "Le parcours du vélo est annoncé « légèrement montueux ». Au quatrième col, plus personne ne croit au mot « légèrement ».",
+    origine: "Du latin « montuosus », plein de montagnes, de « mons », le mont.",
+  },
+  "Moussu": {
+    scene: "Au fond du jardin, un vieux banc moussu où personne ne s'assoit plus, sauf le chat, qui le trouve très confortable.",
+    origine: "De « mousse », la petite plante verte. « Pierre qui roule n'amasse pas mousse » : celle du banc ne roule plus depuis longtemps.",
+  },
+  "Crénelé": {
+    scene: "Sur la plage, les enfants bâtissent un château crénelé. La marée l'attaque comme une armée, créneau après créneau.",
+    origine: "De « créneau », lui-même de l'ancien « cren », l'entaille. Le créneau du parking vient de là : une entaille dans la file de voitures.",
+  },
+  "Herse": {
+    scene: "Au château fort, le guide fait descendre la herse dans un grand bruit de chaînes. Les enfants reculent tous en même temps.",
+    origine: "Du latin « hirpex », le râteau à grosses dents. La grille du château ressemble à cet outil retourné.",
+  },
+  "Mâchicoulis": {
+    scene: "En levant les yeux sous la porte du château, on voit les mâchicoulis : de là-haut, les défenseurs lâchaient pierres et projectiles sur les assaillants.",
+    origine: "Origine discutée. On y entend souvent « mâcher », au sens d'écraser, et « couler » : ce qu'on y laissait tomber écrasait l'ennemi.",
+  },
+  "Échanson": {
+    scene: "Au repas de famille, l'oncle s'est nommé échanson : il fait le tour de la table avec la carafe, et oublie de se servir.",
+    origine: "D'un mot francique qui voulait dire celui qui verse à boire. L'allemand « schenken », verser, offrir, est de la même famille.",
+  },
+  "Appareiller": {
+    scene: "À l'aube, le voilier appareille. Sur le quai, il ne reste qu'un chien qui aboie et un sac de croissants oublié.",
+    origine: "De « pareil » : appareiller, c'est d'abord préparer, mettre en état. Le navire appareille quand tout est prêt pour partir.",
+  },
+  "Sépale": {
+    scene: "Sur la rose fanée, les pétales sont tombés. Restent les sépales, petites feuilles vertes qui protégeaient le bouton.",
+    origine: "Mot créé à la fin du XVIIIᵉ siècle par un botaniste, sur le modèle de « pétale ».",
+  },
+  "Tumulus": {
+    scene: "Au milieu du champ de maïs, une butte couverte d'herbe que le tracteur contourne depuis toujours. C'est un tumulus de plus de quatre mille ans.",
+    origine: "Du latin « tumulus », le tertre, de « tumere », s'enfler. La tumeur vient de la même famille.",
+  },
+  "Radiolaire": {
+    scene: "Au microscope, une goutte d'eau de mer révèle un radiolaire : une minuscule étoile de verre, ciselée comme un bijou.",
+    origine: "Du latin « radiolus », le petit rayon. Le biologiste Ernst Haeckel en a dessiné des centaines, d'une beauté presque irréelle.",
+  },
+  "Sporadique": {
+    scene: "Le wifi du train est sporadique : trois minutes de connexion, puis un tunnel, puis plus rien.",
+    origine: "Du grec « sporadikos », dispersé, de « speirein », semer. Les îles Sporades sont « semées » dans la mer Égée, et la spore est une semence.",
+  },
+  "Révolu": {
+    scene: "Elle retrouve un vieux téléphone à clapet dans un tiroir. Le temps où l'on composait un SMS en appuyant trois fois sur la même touche est révolu.",
+    origine: "Du latin « revolutus », qui a fait un tour complet. Un temps révolu a bouclé son cercle.",
+  },
+  "Lusus naturae": {
+    scene: "Au cabinet de curiosités, un trèfle à sept feuilles et une carotte en forme de main : des lusus naturae, des jeux de la nature.",
+    origine: "Du latin : le jeu de la nature. Les savants d'autrefois appelaient ainsi les bizarreries qu'ils ne savaient pas expliquer.",
+  },
+  "Insondable": {
+    scene: "Pourquoi le chat préfère-t-il le carton à son panier à quarante euros ? Mystère insondable.",
+    origine: "De « sonder », mesurer la profondeur de l'eau avec une sonde, un poids au bout d'une corde. Ce qui est insondable n'a pas de fond.",
+  },
+  "Débâcle": {
+    scene: "Cinq à zéro à la mi-temps. Dans les tribunes, plus personne ne chante : c'est la débâcle.",
+    origine: "De « débâcler », débloquer, ouvrir ce qui était barré. La débâcle, c'est d'abord la glace d'un fleuve qui se brise et part d'un coup au printemps.",
+  },
+  "Expressis verbis": {
+    scene: "« Tu ne m'as jamais dit que tu étais allergique aux noix ! — Pas expressis verbis, mais je recrache tous les gâteaux aux noix depuis dix ans. »",
+    origine: "Du latin : en mots exprès. C'est le contraire du sous-entendu.",
+  },
+  "Estudiantin": {
+    scene: "Coloc à six, pâtes au beurre le jeudi et révisions à trois heures du matin : la vie estudiantine dans toute sa splendeur.",
+    origine: "De l'espagnol « estudiantina », la troupe d'étudiants qui jouaient de la musique dans les rues.",
+  },
+  "Désavouer": {
+    scene: "Le ministre désavoue son conseiller : « Je n'ai jamais validé ce tweet. » Le conseiller, lui, garde les captures d'écran.",
+    origine: "De « avouer », au sens ancien de reconnaître : le vassal avouait son seigneur. Désavouer, c'est refuser de reconnaître comme sien.",
+  },
+  "Tomber de Charybde en Scylla": {
+    scene: "Pour éviter les bouchons, il prend la petite route. Elle est fermée pour travaux, et la déviation repasse par l'autoroute. Il est tombé de Charybde en Scylla.",
+    origine: "Dans l'Odyssée, Ulysse doit passer un détroit entre deux dangers : Charybde, un tourbillon qui avale les navires, et Scylla, un monstre à six têtes. Fuir l'un, c'est s'approcher de l'autre.",
+  },
+  "Patristique": {
+    scene: "À la bibliothèque, tout un rayon de patristique : saint Augustin, saint Jérôme, des volumes épais comme des pavés.",
+    origine: "Du latin « pater », le père. Les « Pères de l'Église » sont les premiers grands penseurs chrétiens, des premiers siècles.",
+  },
+  "Propédeutique": {
+    scene: "Son grand-père se souvient de la « propé », l'année qu'on passait avant d'entrer vraiment en faculté. « Le tri se faisait là », dit-il.",
+    origine: "Du grec « pro », avant, et « paideuein », enseigner (la même famille que « pédagogie »). C'est l'enseignement d'avant l'enseignement.",
+  },
+  "Amorphe": {
+    scene: "Lundi, huit heures, premier cours. La classe est amorphe : vingt-cinq regards fixés dans le vide, et un bâillement contagieux.",
+    origine: "Du grec « a- », sans, et « morphê », la forme. On le retrouve dans « métamorphose », le changement de forme.",
+  },
+  "Décontenancé": {
+    scene: "Il avait préparé toutes les réponses pour l'entretien, sauf une : « Quel animal seriez-vous ? » Décontenancé, il a répondu « un lundi ».",
+    origine: "De « contenance », la manière de se tenir. Celui qui est décontenancé ne sait plus comment se tenir.",
+  },
+  "Licou": {
+    scene: "Au centre équestre, la monitrice montre comment passer le licou. Le poney, lui, préfère mâchonner sa manche.",
+    origine: "De « lier » et de l'ancien « col », le cou : le lien du cou.",
+  },
+  "Persona non grata": {
+    scene: "Depuis qu'il a raconté la fin de la série à tout le monde, il est persona non grata au club de visionnage du jeudi.",
+    origine: "Du latin : personne qui n'est pas agréée. En diplomatie, un pays peut déclarer un diplomate étranger persona non grata ; il doit alors partir.",
+  },
+  "Supercherie": {
+    scene: "La photo du monstre du loch Ness a fait le tour du monde pendant soixante ans. C'était une supercherie : un sous-marin jouet coiffé d'une tête sculptée.",
+    origine: "De l'italien « soperchieria », l'excès, l'abus, de « soperchio », ce qui dépasse. La supercherie dépasse les bornes de l'honnêteté.",
+  },
+  "Véracité": {
+    scene: "Il jure avoir croisé une star au supermarché. Personne ne doute de la véracité de l'histoire, jusqu'à ce qu'il montre la photo floue d'un sosie.",
+    origine: "Du latin « verax », qui dit vrai, de « verus », vrai. C'est la même famille que « vérité » et « véridique ».",
+  },
+  "Prémonitoire": {
+    scene: "Elle rêve qu'elle rate son train. Le lendemain, elle le rate vraiment. Rêve prémonitoire, ou réveil réglé trop tard ?",
+    origine: "Du latin « praemonere », avertir d'avance, de « monere », avertir. Le moniteur aussi avertit et conseille.",
+  },
+  "Oripeaux": {
+    scene: "Au grenier, la vieille malle de théâtre : capes de velours râpé, couronnes en carton, oripeaux d'un royaume de fin d'année.",
+    origine: "De « or » et « peau » : l'oripeau était une fine lame de laiton qui imitait l'or. Tout ce qui brille n'est pas or.",
+  },
+  "Conciliabule": {
+    scene: "Dans un coin de la cour, trois enfants tiennent un conciliabule. Le lendemain, la maîtresse trouve une grenouille dans son tiroir.",
+    origine: "Du latin « conciliabulum », le lieu de réunion, de « concilium », l'assemblée. L'Église l'a d'abord dit des réunions de dissidents.",
+  },
+  "Inactuel": {
+    scene: "Écrire des lettres à la plume, à l'époque des messages vocaux : c'est son petit plaisir inactuel.",
+    origine: "Nietzsche a intitulé un de ses livres « Considérations inactuelles » : penser à contre-courant de son époque, pour mieux la voir.",
+  },
 };
