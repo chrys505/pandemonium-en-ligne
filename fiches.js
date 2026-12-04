@@ -9682,4 +9682,237 @@ const fiches = {
     scene: "Écrire des lettres à la plume, à l'époque des messages vocaux : c'est son petit plaisir inactuel.",
     origine: "Nietzsche a intitulé un de ses livres « Considérations inactuelles » : penser à contre-courant de son époque, pour mieux la voir.",
   },
+  // Série 28 : note du 2026-12-04 (Notre-Dame de Paris, Hugo ; lectures de Jung)
+  "État second": {
+    scene: "Après sa nuit blanche de révisions, elle passe l'examen dans un état second. À la sortie, elle ne se souvient plus d'avoir écrit trois pages.",
+    origine: "Au XIXᵉ siècle, le médecin bordelais Eugène Azam décrit une patiente qui vivait par moments comme une autre personne. Il appelle cela sa « condition seconde ».",
+  },
+  "Ses pairs": {
+    scene: "Le prix du public lui fait plaisir, mais c'est le prix décerné par ses pairs, les autres cuisiniers, qu'il a encadré au-dessus du four.",
+    origine: "Du latin « par », égal. On le retrouve dans « hors pair », sans égal, « au pair », et les « pairs de France », égaux entre eux auprès du roi.",
+  },
+  "Produit en croix": {
+    scene: "La recette est pour 4, ils sont 7. Elle sort un crayon : 250 grammes de farine fois 7, divisé par 4. Le produit en croix sauve le gâteau.",
+    origine: "On écrit les quatre nombres en tableau, et l'on multiplie en diagonale : les deux flèches dessinent une croix.",
+  },
+  "Chartreuse": {
+    scene: "En montant vers le monastère, le guide précise que les moines ne parlent presque jamais. Ils fabriquent pourtant, depuis des siècles, une liqueur verte au secret bien gardé.",
+    origine: "De la Grande Chartreuse, le monastère fondé par saint Bruno en 1084 dans le massif de la Chartreuse, près de Grenoble. Les moines y sont des chartreux.",
+  },
+  "Damasquiné": {
+    scene: "Au musée, une épée damasquinée : des arabesques d'or courent sur la lame d'acier, aussi fines qu'un dessin à la plume.",
+    origine: "De Damas, en Syrie, ville célèbre pour ses artisans qui incrustaient l'or et l'argent dans le métal. Le damas, le tissu, vient de la même ville.",
+  },
+  "Encoignure": {
+    scene: "Le chat a choisi son royaume : l'encoignure entre le radiateur et la bibliothèque. Personne n'a le droit d'y poser un carton.",
+    origine: "De « coin ». L'encoignure, c'est le coin vu de l'intérieur, là où les deux murs se rejoignent.",
+  },
+  "Tiare": {
+    scene: "Pour ses vingt ans, elle porte une tiare en plastique doré toute la soirée. Elle refuse de l'enlever, même pour danser.",
+    origine: "Du grec « tiara », la coiffure haute des rois perses. La tiare du pape avait trois couronnes superposées.",
+  },
+  "Guilloché": {
+    scene: "Sur la montre de son grand-père, le cadran guilloché attrape la lumière : des centaines de fines lignes gravées qui forment des vagues.",
+    origine: "Peut-être du nom d'un graveur, Guillot, qui aurait inventé l'outil. Les dictionnaires restent prudents.",
+  },
+  "Soubassement": {
+    scene: "En creusant le soubassement de la vieille maison, les ouvriers trouvent une pièce de monnaie de Louis XV et une bouteille vide.",
+    origine: "De « sous » et « bas » : ce qui est tout en bas, sous la construction.",
+  },
+  "Quadrangulaire": {
+    scene: "Le cloître est quadrangulaire : quatre galeries autour d'un jardin carré, où les moines marchaient en lisant.",
+    origine: "Du latin « quadrangulus », de « quattuor », quatre, et « angulus », l'angle.",
+  },
+  "Crécelle": {
+    scene: "À la fête foraine, un enfant fait tourner sa crécelle sans s'arrêter. Au bout d'une heure, son père en rêve la nuit.",
+    origine: "Du latin populaire « crepicella », de « crepitare », crépiter. Au Moyen Âge, les lépreux agitaient une crécelle pour annoncer leur passage.",
+  },
+  "Trille": {
+    scene: "Dans le jardin, un merle lance un trille si long qu'on se demande quand il respire.",
+    origine: "De l'italien « trillo », qui imite le son : le mot tremble comme la note.",
+  },
+  "Strette": {
+    scene: "À la fin de la fugue, les voix se bousculent : à peine le thème commencé à droite, il repart à gauche. C'est la strette, et le public retient son souffle.",
+    origine: "De l'italien « stretta », le resserrement, l'étreinte. Les entrées du thème se serrent les unes contre les autres.",
+  },
+  "Tutti": {
+    scene: "Le violon solo se tait, le chef lève les bras : tutti ! Tout l'orchestre éclate en même temps, et le bébé du premier rang se réveille.",
+    origine: "De l'italien : tous. La musique a emprunté à l'italien une grande partie de son vocabulaire : piano, forte, allegro…",
+  },
+  "Confrérie": {
+    scene: "La confrérie du camembert défile en robe verte et toque blanche. Ils jurent fidélité au fromage, la main sur une boîte en bois.",
+    origine: "De « confrère », du latin « frater », le frère. Au Moyen Âge, les confréries réunissaient les gens d'un même métier ou d'une même dévotion.",
+  },
+  "Tournebroche": {
+    scene: "Au restaurant médiéval, le poulet tourne lentement devant les flammes, entraîné par un vieux tournebroche qui grince comme une horloge.",
+    origine: "De « tourner » et « broche ». Autrefois, dans certaines cuisines, c'était un petit chien qui le faisait tourner en courant dans une roue.",
+  },
+  "Ébahissement": {
+    scene: "Quand le magicien sort son téléphone de l'œuf qu'elle vient de casser, l'ébahissement se lit sur toute la table.",
+    origine: "De « ébahir », sur l'ancien « baer », ouvrir la bouche, comme dans « bayer aux corneilles ». L'ébahi reste bouche bée.",
+  },
+  "Florin": {
+    scene: "Dans le jeu de société, on paie l'auberge en florins. Il a déjà dépensé tous les siens en bière virtuelle.",
+    origine: "De l'italien « fiorino », la monnaie de Florence, frappée d'une fleur de lys à partir de 1252.",
+  },
+  "Plaidoirie": {
+    scene: "Pour obtenir un chien, elle prépare une plaidoirie complète : arguments, graphique et promesse écrite de le promener tous les matins.",
+    origine: "De « plaider », sur « plaid », l'ancienne assemblée de justice, du latin « placitum », la décision, ce qui a plu au juge.",
+  },
+  "Cartulaire": {
+    scene: "L'historienne déchiffre un cartulaire du XIIᵉ siècle : l'abbaye y a recopié, page après page, ses terres, ses moulins et ses droits.",
+    origine: "Du latin médiéval « chartularium », de « charta », la charte, le document. La carte vient de la même famille.",
+  },
+  "Centurion": {
+    scene: "Dans la BD, le centurion romain compte ses légionnaires et en trouve toujours un de moins après le passage des Gaulois.",
+    origine: "Du latin « centurio », le chef d'une centurie, une compagnie de cent hommes en principe, souvent quatre-vingts en réalité.",
+  },
+  "Tonsure": {
+    scene: "En perdant ses cheveux au sommet du crâne, il plaisante : « Je me suis fait moine sans le vouloir, j'ai déjà la tonsure. »",
+    origine: "Du latin « tonsura », de « tondere », tondre. Les clercs se faisaient raser le haut du crâne en signe d'humilité.",
+  },
+  "Décrétale": {
+    scene: "Dans Notre-Dame de Paris, Frollo a étudié décrétale sur décrétale : des montagnes de lettres papales, apprises comme d'autres apprennent des poèmes.",
+    origine: "Du latin « decretalis », de « decretum », la décision. Le décret de nos ministres vient du même mot.",
+  },
+  "Contusion": {
+    scene: "Après sa chute de trottinette, le médecin rassure : pas de fracture, juste une belle contusion, qui passera du violet au jaune en dix jours.",
+    origine: "Du latin « contusio », de « contundere », frapper, broyer. Le contondant, l'objet qui frappe sans couper, est de la même famille.",
+  },
+  "Navrure": {
+    scene: "Dans le vieux roman de chevalerie, le chevalier soigne ses navrures avec un onguent, puis remonte à cheval comme si de rien n'était.",
+    origine: "De « navrer », qui voulait d'abord dire blesser, percer de coups. Aujourd'hui on est navré pour une broutille ; autrefois, on l'était à l'épée.",
+  },
+  "Colimaçon": {
+    scene: "L'escalier en colimaçon de la tour monte sur deux cents marches. En haut, tout le monde a le vertige, et un peu la nausée.",
+    origine: "De « limaçon », le petit escargot. L'escalier en colimaçon tourne comme sa coquille.",
+  },
+  "Aspérité": {
+    scene: "Le grimpeur cherche du bout des doigts la moindre aspérité dans la paroi. Une prise de deux millimètres, et il repart.",
+    origine: "Du latin « asperitas », de « asper », rugueux, âpre. « Âpre » et « exaspérer » sont de la même famille.",
+  },
+  "Rachitique": {
+    scene: "Sur le balcon, un basilic rachitique : trois feuilles pâles au bout d'une tige trop longue. Il lui faudrait du soleil, pas des encouragements.",
+    origine: "Du grec « rhakhis », la colonne vertébrale. Le rachitisme est une maladie, due au manque de vitamine D, qui déforme les os des enfants.",
+  },
+  "S'atrophier": {
+    scene: "Après six semaines de plâtre, sa jambe gauche s'est atrophiée : on dirait qu'elle appartient à quelqu'un d'autre.",
+    origine: "Du grec « atrophia », le manque de nourriture, de « a- », sans, et « trophê », la nourriture. Un muscle mal nourri, ou qu'on n'utilise pas, s'amaigrit.",
+  },
+  "Espalier": {
+    scene: "Contre le mur du potager, les poiriers en espalier étendent leurs branches comme des bras. Les poires y mûrissent au chaud.",
+    origine: "De l'italien « spalliera », de « spalla », l'épaule : l'arbre s'appuie contre le mur comme on s'adosse.",
+  },
+  "Bruissement": {
+    scene: "La nuit, dans la tente, un bruissement dans les feuilles. Hérisson ou sanglier ? Personne ne dort plus.",
+    origine: "De « bruire », faire un bruit léger et confus. C'est le cousin discret du mot « bruit ».",
+  },
+  "Cabestan": {
+    scene: "Sur le vieux voilier, six marins poussent les barres du cabestan en chantant. L'ancre remonte, couverte d'algues.",
+    origine: "Sans doute du provençal « cabestran », de « cabestre », la corde, du latin « capistrum », le licou.",
+  },
+  "Phosphorescent": {
+    scene: "La nuit, en se baignant en Bretagne, chaque mouvement allume des étincelles bleues dans l'eau : du plancton phosphorescent.",
+    origine: "Du grec « phôsphoros », qui porte la lumière. Le phosphore a été nommé ainsi parce qu'il luit dans l'obscurité.",
+  },
+  "Pilotis": {
+    scene: "Au bord du lac, les cabanes sur pilotis ont les pieds dans l'eau. Le matin, on pêche depuis sa fenêtre.",
+    origine: "De « pilot », le gros pieu. Venise repose sur des millions de pieux de bois enfoncés dans la lagune.",
+  },
+  "Éperonner": {
+    scene: "Éperonnée par les encouragements de la foule, elle double trois coureuses dans la dernière ligne droite.",
+    origine: "De « éperon », la pointe fixée au talon du cavalier, d'un mot francique. Le navire de guerre avait aussi son éperon, pour percer la coque ennemie.",
+  },
+  "Gorgone": {
+    scene: "Le matin, avant son café, la cheffe a un regard de gorgone. Toute l'équipe attend la deuxième tasse pour lui parler.",
+    origine: "Du grec « Gorgô », la terrible. Les trois Gorgones avaient des serpents pour cheveux ; la plus célèbre, Méduse, changeait en pierre qui la regardait.",
+  },
+  "Angélus": {
+    scene: "Dans le village, l'angélus sonne à midi. Le boulanger lève la tête : c'est l'heure de fermer, et de passer à table.",
+    origine: "Du premier mot de la prière latine « Angelus Domini », l'ange du Seigneur. Millet a peint deux paysans qui s'arrêtent de travailler pour la réciter.",
+  },
+  "Guivre": {
+    scene: "Sur le logo d'une vieille marque de voitures italiennes, une guivre couronnée tient un personnage dans sa gueule. Les touristes la prennent pour un dragon.",
+    origine: "Du latin « vipera », la vipère. Les blasons du Moyen Âge l'ont dotée d'ailes et d'un air féroce.",
+  },
+  "Tarasque": {
+    scene: "Chaque année, à Tarascon, une grande Tarasque en carton défile dans les rues. Elle fouette la foule de sa queue, et les enfants hurlent de joie.",
+    origine: "La légende dit que sainte Marthe a dompté ce monstre qui dévorait les voyageurs au bord du Rhône. La ville de Tarascon lui doit son nom, ou l'inverse.",
+  },
+  "Morose": {
+    scene: "Novembre, pluie, nuit à 17 heures. Toute la ville a l'air morose, sauf le vendeur de marrons chauds.",
+    origine: "Du latin « morosus », de mauvaise humeur, de « mos, moris », l'humeur, le caractère.",
+  },
+  "Matutinal": {
+    scene: "Son jogging matutinal la fait sourire jusqu'au soir. Ses voisins, réveillés par la porte, sourient moins.",
+    origine: "Du latin « matutinus », du matin, d'après Matuta, la déesse romaine de l'aurore. « Matin » et « matinal » viennent de là.",
+  },
+  "Rancir": {
+    scene: "Le beurre oublié depuis un mois au fond du placard a ranci. L'odeur ouvre la porte avant vous.",
+    origine: "Du latin « rancidus », rance. Hugo l'écrit dans Notre-Dame de Paris : à la longue, le meilleur lard rancit.",
+  },
+  "Béjaune": {
+    scene: "Premier jour au journal : il demande où est la photocopieuse couleur pour la radio. Les anciens sourient. C'est un béjaune.",
+    origine: "De « bec jaune » : le jeune oiseau a encore le bec jaune. Au Moyen Âge, les nouveaux étudiants s'appelaient des béjaunes, et payaient à boire aux anciens.",
+  },
+  "Houspiller": {
+    scene: "Il rentre à deux heures du matin et se fait houspiller dans l'entrée par sa colocataire, en pyjama et bras croisés.",
+    origine: "Sans doute de l'ancien « houssepignier », de « housser », battre, et « pigner », peigner : malmener en tirant les cheveux.",
+  },
+  "Muid": {
+    scene: "Dans Notre-Dame de Paris, des étudiants chahuteurs vont jusqu'à défoncer les muids de vin : des tonneaux de plusieurs centaines de litres.",
+    origine: "Du latin « modius », le boisseau, une mesure. Le muid de vin de Paris faisait environ 270 litres.",
+  },
+  "Contrister": {
+    scene: "« Votre départ me contriste », écrit sa vieille voisine sur une carte. Il trouve ce mot d'une élégance folle.",
+    origine: "Du latin « contristare », rendre triste, de « tristis », triste.",
+  },
+  "Licite": {
+    scene: "« Est-il licite de manger la dernière part sans demander ? » La question divise la colocation depuis trois ans.",
+    origine: "Du latin « licitus », permis, de « licet », il est permis. Son contraire, « illicite », est bien plus employé.",
+  },
+  "Satiété": {
+    scene: "Il a répété la même blague jusqu'à satiété. Au dixième « c'est l'histoire d'un pingouin », plus personne ne rit.",
+    origine: "Du latin « satietas », de « satis », assez. C'est la famille de « satisfaire », faire assez.",
+  },
+  "Présomption": {
+    scene: "Le juge le rappelle : tant que la culpabilité n'est pas prouvée, l'accusé bénéficie de la présomption d'innocence.",
+    origine: "Du latin « praesumptio », de « praesumere », prendre d'avance. Présumer, c'est juger avant d'avoir toutes les preuves.",
+  },
+  "Fatum": {
+    scene: "Trois pneus crevés sur le même trajet en un mois. Il ne parle plus de malchance, mais de fatum.",
+    origine: "Du latin « fatum », ce qui a été dit, de « fari », parler : la parole des dieux, qu'on ne peut pas changer. « Fatal » et « fée » en descendent.",
+  },
+  "Prémisse": {
+    scene: "« Tous les chats aiment le poisson ; Moustache est un chat ; donc Moustache aime le poisson. » Moustache, lui, refuse le poisson : une des prémisses était fausse.",
+    origine: "Du latin « praemissa », mise en avant. Les prémisses sont posées avant la conclusion, comme les fondations avant la maison.",
+  },
+  "Cosmopolite": {
+    scene: "Dans le métro, il entend cinq langues en trois stations. Il adore ce quartier cosmopolite.",
+    origine: "Du grec « kosmos », le monde, et « politês », le citoyen. À qui lui demandait d'où il venait, le philosophe Diogène aurait répondu : « Je suis citoyen du monde. »",
+  },
+  "Claustration": {
+    scene: "Pour finir son roman, elle s'impose une semaine de claustration : téléphone éteint, rideaux tirés, pâtes et café.",
+    origine: "Du latin « claustrum », la clôture, qui a aussi donné « cloître ». La claustrophobie est la peur d'être enfermé.",
+  },
+  "Anamnèse": {
+    scene: "Avant d'examiner le patient, le médecin fait l'anamnèse : depuis quand, comment, et est-ce que ça vous était déjà arrivé ?",
+    origine: "Du grec « anamnêsis », le ressouvenir. Pour Platon, apprendre, c'était se ressouvenir de ce que l'âme savait déjà.",
+  },
+  "Urbi et orbi": {
+    scene: "Il a eu son permis du premier coup et l'a annoncé urbi et orbi : famille, voisins, collègues, et même le livreur.",
+    origine: "Du latin : à la ville et au monde. C'est la bénédiction que le pape adresse à Rome et à toute la Terre.",
+  },
+  "Scepticisme": {
+    scene: "« Perdez dix kilos en dormant ! » La publicité est accueillie avec un scepticisme poli.",
+    origine: "Du grec « skeptesthai », examiner, observer. Le sceptique n'est pas d'abord celui qui refuse de croire, mais celui qui veut examiner avant.",
+  },
+  "Occultation": {
+    scene: "Le rapport mentionnait l'accident, mais la page avait disparu du dossier. Les enquêteurs parlent d'occultation de preuves.",
+    origine: "Du latin « occultare », cacher, de « occultus », caché. Les sciences occultes sont les sciences cachées ; en astronomie, la Lune occulte une étoile quand elle passe devant.",
+  },
+  "Proliférer": {
+    scene: "On a laissé un seul pied de menthe au potager. Trois ans plus tard, elle a proliféré jusque sous la terrasse.",
+    origine: "Du latin « proles », la descendance, et « ferre », porter : porter des rejetons. Les cellules, les rumeurs et la menthe prolifèrent.",
+  },
 };
