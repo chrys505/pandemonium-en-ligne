@@ -9915,4 +9915,221 @@ const fiches = {
     scene: "On a laissé un seul pied de menthe au potager. Trois ans plus tard, elle a proliféré jusque sous la terrasse.",
     origine: "Du latin « proles », la descendance, et « ferre », porter : porter des rejetons. Les cellules, les rumeurs et la menthe prolifèrent.",
   },
+  // Série 29 : note du 2026-12-06 (L'Avare, Molière ; lectures de Jung)
+  "Pastiche": {
+    scene: "Pour l'anniversaire de sa mère, il écrit un pastiche de fable de La Fontaine : « Maître Chat, sur un canapé perché… ». Toute la famille connaît le modèle, tout le monde rit.",
+    origine: "De l'italien « pasticcio », le pâté, le mélange. Le pastiche mêle les ingrédients d'un style comme on garnit une croûte.",
+  },
+  "Virtuosité": {
+    scene: "Le pianiste de la gare joue avec une telle virtuosité que les voyageurs ratent leur train exprès pour écouter la fin.",
+    origine: "De l'italien « virtuoso », de « virtù », la vertu au sens de la force, du talent. Le virtuose est d'abord un homme de grand mérite.",
+  },
+  "Contrepoint": {
+    scene: "Dans le film, la scène de bataille est accompagnée d'une berceuse très douce. Ce contrepoint rend l'image encore plus bouleversante.",
+    origine: "Du latin médiéval « punctus contra punctum », point contre point : les notes s'écrivaient avec des points, et l'on posait une note contre une autre.",
+  },
+  "Rétif": {
+    scene: "L'âne s'arrête net au milieu du chemin, rétif, les quatre pattes plantées. Ni carotte ni discours ne le feront repartir.",
+    origine: "Du latin populaire « restivus », de « restare », s'arrêter. Le cheval rétif refuse d'avancer ; chez Molière, il y a des esprits rétifs que la vérité fait cabrer.",
+  },
+  "Revêche": {
+    scene: "La gardienne de l'immeuble a l'air revêche, toujours sourcils froncés. Puis on découvre qu'elle nourrit tous les chats du quartier.",
+    origine: "Origine incertaine. Le mot a d'abord désigné une étoffe rêche, rugueuse au toucher, avant de qualifier les caractères.",
+  },
+  "Parcimonie": {
+    scene: "Elle distribue les compliments avec parcimonie. Alors, quand elle dit « pas mal », toute l'équipe le prend pour une médaille.",
+    origine: "Du latin « parcimonia », de « parcere », épargner, ménager.",
+  },
+  "Pécuniaire": {
+    scene: "« Je ne suis pas venu pour l'argent », dit-il. Puis il demande si l'intérêt pécuniaire du poste est négociable.",
+    origine: "Du latin « pecunia », l'argent, lui-même de « pecus », le bétail. Chez les premiers Romains, la richesse se comptait en têtes de bétail.",
+  },
+  "Pitance": {
+    scene: "À la fin du mois, sa pitance se résume à des pâtes et une boîte de thon. Le thon, il le garde pour le dimanche.",
+    origine: "Du latin médiéval « pietantia », sur « pietas », la pitié : la portion donnée aux moines par charité.",
+  },
+  "Bailler": {
+    scene: "« Mon chien a mangé mes devoirs ? Vous me la baillez belle », répond le prof sans même lever les yeux.",
+    origine: "Du latin « bajulare », porter un fardeau, d'où donner, remettre. À ne pas confondre avec « bâiller », ouvrir la bouche.",
+  },
+  "Didascalie": {
+    scene: "Dans le texte de la pièce, une didascalie en italique : « (Il se cache sous la table.) ». L'acteur, qui fait un mètre quatre-vingt-dix, soupire.",
+    origine: "Du grec « didaskalia », l'enseignement : les indications que l'auteur donnait aux acteurs et au chœur pour les faire répéter.",
+  },
+  "Hardes": {
+    scene: "Il arrive au festival avec ses hardes dans un sac poubelle et une tente prêtée. Il en repart trois jours plus tard sans la tente.",
+    origine: "Origine discutée. Le mot a d'abord désigné le bagage, les affaires qu'on emporte, avant de se réduire aux vieux vêtements.",
+  },
+  "Rosser": {
+    scene: "Dans le théâtre de Guignol, le gendarme se fait rosser à coups de bâton, et toute la salle d'enfants applaudit.",
+    origine: "Origine discutée. Chez Molière, les valets se font sans cesse rosser par leurs maîtres, et en rient le plus souvent.",
+  },
+  "Qui se sent morveux, qu'il se mouche": {
+    scene: "« Certains ne rangent jamais leur vaisselle. Je ne vise personne : qui se sent morveux, qu'il se mouche. » Trois colocataires baissent les yeux.",
+    origine: "Un vieux proverbe : le morveux, c'est celui qui a le nez qui coule. Molière le met dans L'Avare.",
+  },
+  "Justaucorps": {
+    scene: "Au gala de danse, vingt petites filles en justaucorps rose entrent sur scène. L'une d'elles salue sa grand-mère au lieu de danser.",
+    origine: "De « juste au corps » : au XVIIᵉ siècle, c'était une veste d'homme ajustée, qui descendait jusqu'aux genoux.",
+  },
+  "Barrette": {
+    scene: "Elle perd en moyenne une barrette par jour. Le fond de son sac en contient une collection qui ferait pâlir un musée.",
+    origine: "De l'italien « berretta », le bonnet. La barrette des cardinaux est un bonnet carré ; la pince à cheveux a gardé le nom.",
+  },
+  "Lardé": {
+    scene: "Chez Molière, un père moque son fils, lardé de rubans de la tête aux pieds, comme un rôti qu'on aurait piqué de lardons.",
+    origine: "De « lard » : larder, c'est piquer une viande de petits morceaux de lard. Au figuré, on est lardé de coups, de remarques ou de rubans.",
+  },
+  "Denier": {
+    scene: "Il a payé le voyage de ses propres deniers, sans un sou des parents. Il le rappelle à chaque photo.",
+    origine: "Du latin « denarius », la pièce de dix as. Le mot a donné « dinar » en arabe, et le « d » de l'ancienne monnaie anglaise.",
+  },
+  "Bardé": {
+    scene: "Bardé de diplômes, il se retrouve démuni devant le premier robinet qui fuit.",
+    origine: "De « barde », l'armure qui protégeait le cheval de guerre, d'un mot arabe qui désignait le bât. En cuisine, on barde aussi un rôti de fines tranches de lard.",
+  },
+  "Dextérité": {
+    scene: "Avec une dextérité de chirurgien, la grand-mère pèle la pomme en un seul long ruban, sans jamais le casser.",
+    origine: "Du latin « dexter », qui est à droite. La main droite passait pour la plus habile ; la gauche, « sinister », pour la maladroite.",
+  },
+  "Damoiseau": {
+    scene: "Avec ses chemises repassées et son parfum qu'on sent depuis l'ascenseur, ses collègues l'appellent le damoiseau.",
+    origine: "Du latin populaire « dominicellus », le petit seigneur, de « dominus », le maître. « Demoiselle » est sa sœur.",
+  },
+  "Gager": {
+    scene: "« Je gage qu'il arrive en retard », dit-elle. Il entre à l'instant, essoufflé, avec une heure de retard. Elle a gagné.",
+    origine: "De « gage », ce qu'on remet en garantie, d'un mot francique. Parier, c'est mettre quelque chose en gage.",
+  },
+  "Aigrir": {
+    scene: "Vingt ans de promesses non tenues ont aigri le vieux voisin. Il ne sourit plus qu'à ses tomates.",
+    origine: "De « aigre », du latin « acer », piquant. Le vinaigre, c'est le vin devenu aigre.",
+  },
+  "Malgracieux": {
+    scene: "Le serveur pose les assiettes d'un geste malgracieux, sans un mot. La soupe, elle, est délicieuse.",
+    origine: "De « mal » et « gracieux ». Molière l'emploie dans L'Avare ; le mot est aujourd'hui vieilli, et d'autant plus savoureux.",
+  },
+  "Fesse-mathieu": {
+    scene: "Il prête vingt euros à son frère avec un intérêt de deux euros par semaine. Toute la famille le surnomme le fesse-mathieu.",
+    origine: "On l'explique souvent par saint Matthieu, ancien collecteur d'impôts devenu le patron des changeurs : l'usurier serait capable de le battre pour en tirer de l'argent.",
+  },
+  "Aboucher": {
+    scene: "Le cousin a abouché le jeune cuisinier avec un restaurateur. Un café plus tard, il avait trouvé son premier poste.",
+    origine: "De « bouche » : mettre bouche à bouche, faire se parler. On abouche aussi deux tuyaux, en raccordant leurs bouts.",
+  },
+  "Draconien": {
+    scene: "Régime draconien : plus de sucre, plus de fromage, plus de pain. Il a tenu jusqu'au jeudi.",
+    origine: "De Dracon, législateur d'Athènes au VIIᵉ siècle avant notre ère. Ses lois étaient si dures qu'on disait qu'il les avait écrites avec du sang.",
+  },
+  "Créancier": {
+    scene: "Ses créanciers sont nombreux : la banque, son frère, et sa voisine, à qui il doit toujours un œuf et deux citrons.",
+    origine: "De « créance », du latin « credere », croire. Le créancier, c'est celui qui vous a fait confiance.",
+  },
+  "Dûment": {
+    scene: "Le formulaire, dûment rempli, signé et daté, est revenu trois fois : il manquait toujours une case au verso.",
+    origine: "De « dû », participe de « devoir » : fait comme on le devait, dans les règles.",
+  },
+  "Usure": {
+    scene: "Dans L'Avare, Harpagon prête à usure : des intérêts énormes, et une partie du prêt payée en vieux objets inutiles.",
+    origine: "Du latin « usura », l'usage, puis l'intérêt payé pour l'usage de l'argent, de « uti », se servir. L'autre usure, celle du pantalon, vient aussi de l'usage.",
+  },
+  "Nippes": {
+    scene: "Elle range ses nippes dans une valise trop petite, s'assoit dessus et appelle son frère à l'aide pour la fermer.",
+    origine: "Origine incertaine. Le mot sent la friperie et le grenier depuis le XVIIᵉ siècle.",
+  },
+  "Taffetas": {
+    scene: "Sa robe de taffetas froufroute à chaque pas. Impossible de passer inaperçue dans le couloir.",
+    origine: "Du persan « tafta », tissé, tressé, arrivé en français par l'italien. Le tissu vient des routes de la soie.",
+  },
+  "Mousquet": {
+    scene: "Au musée de l'Armée, un mousquet plus grand qu'un enfant. Le guide explique qu'il fallait une minute pour le recharger.",
+    origine: "De l'italien « moschetto », d'abord un petit oiseau de proie, de « mosca », la mouche. Les mousquetaires lui doivent leur nom.",
+  },
+  "Rogaton": {
+    scene: "Dimanche soir, on dîne de rogatons : un fond de gratin, trois tranches de jambon et la moitié d'une quiche.",
+    origine: "Du latin « rogatum », la chose demandée, de « rogare », demander. Le mot a d'abord désigné une requête, puis des restes sans valeur.",
+  },
+  "Patibulaire": {
+    scene: "Barbe de trois jours, lunettes noires, cicatrice : le nouveau voisin a une mine patibulaire. Il est professeur de flûte.",
+    origine: "Du latin « patibulum », le gibet. Une mine patibulaire, c'est une tête à finir pendu.",
+  },
+  "Fredaine": {
+    scene: "La grand-mère raconte ses fredaines de jeunesse : un bal en cachette, une course en scooter, rien de plus. Les petits-enfants sont déçus.",
+    origine: "Origine incertaine, peut-être de l'ancien provençal « fredan », le vaurien.",
+  },
+  "Euphémisme": {
+    scene: "« La situation est un peu compliquée », dit le pilote, alors qu'un moteur est en feu. C'est un euphémisme.",
+    origine: "Du grec « euphêmismos », de « eu », bien, et « phêmi », je parle : bien parler, adoucir ce qui fait peur.",
+  },
+  "Chiche": {
+    scene: "« T'es pas chiche de manger le piment entier ! — Chiche ! » Dix minutes plus tard, il a bu trois litres de lait.",
+    origine: "Peut-être du latin « ciccum », la petite chose sans valeur : l'avare est chiche, il donne peu. « Chiche ! », c'est montrer qu'on n'est pas avare de courage.",
+  },
+  "Vertement": {
+    scene: "Interrompue pour la cinquième fois, elle répond vertement à son collègue. Le silence qui suit dure toute la réunion.",
+    origine: "De « vert », au sens ancien de vif et vigoureux, comme la jeune pousse.",
+  },
+  "Turquerie": {
+    scene: "Dans Le Bourgeois gentilhomme, Monsieur Jourdain est fait « Mamamouchi » au cours d'une fausse cérémonie turque : une turquerie qui a fait rire Louis XIV.",
+    origine: "De « turc ». Après la venue d'un ambassadeur ottoman en 1669, Paris s'est passionné pour les turbans, le café et les décors à l'orientale.",
+  },
+  "Honoris causa": {
+    scene: "L'université remet un doctorat honoris causa à un vieux luthier. Il n'a jamais passé le bac, mais tous les violonistes du monde jouent ses instruments.",
+    origine: "Du latin : pour l'honneur, pour honorer. Le titre récompense une œuvre, sans thèse ni examen.",
+  },
+  "Neurasthénie": {
+    scene: "Dans les romans du XIXᵉ siècle, les personnages souffrent de neurasthénie : épuisés, tristes, ils partent prendre les eaux.",
+    origine: "Du grec « neuron », le nerf, et « astheneia », la faiblesse. Le mot a été lancé par un médecin américain en 1869.",
+  },
+  "Narcose": {
+    scene: "Les plongeurs le savent : en profondeur, l'air respiré peut provoquer une narcose, une ivresse qui fait perdre ses repères.",
+    origine: "Du grec « narkôsis », l'engourdissement. Le narcotique, qui endort, et le narcisse, la fleur, seraient de la même famille.",
+  },
+  "Catatonie": {
+    scene: "Devant la facture du garagiste, il reste figé une longue minute, en pleine catatonie.",
+    origine: "Du grec « kata », vers le bas, et « tonos », la tension. Le psychiatre allemand Karl Kahlbaum l'a décrite en 1874.",
+  },
+  "Savetier": {
+    scene: "Dans la fable de La Fontaine, le savetier chante du matin au soir. Le financier, son voisin, lui donne cent écus : il ne chante plus jamais.",
+    origine: "De « savate », la vieille chaussure. Le savetier réparait les souliers usés ; le cordonnier en fabriquait des neufs.",
+  },
+  "Obtus": {
+    scene: "Il refuse de goûter le plat parce qu'il est vert. « Ne sois pas si obtus », soupire sa sœur, la fourchette tendue.",
+    origine: "Du latin « obtusus », émoussé. L'angle obtus est ouvert et mou ; l'esprit obtus, comme une lame émoussée, ne coupe plus.",
+  },
+  "Fumiste": {
+    scene: "Son rapport de stage tient en une page, dont la moitié de remerciements. Son tuteur le trouve un peu fumiste.",
+    origine: "Le fumiste était l'ouvrier qui entretient les cheminées. Le sens de farceur viendrait d'une comédie du XIXᵉ siècle où un fumiste multipliait les mauvaises blagues.",
+  },
+  "Sublunaire": {
+    scene: "Il contemple les étoiles, puis baisse les yeux vers la vaisselle qui l'attend. Retour au monde sublunaire.",
+    origine: "Du latin « sub », sous, et « luna », la Lune. Pour Aristote, tout ce qui est sous la Lune change et se corrompt ; au-dessus, le ciel est parfait et éternel.",
+  },
+  "Sélénite": {
+    scene: "Dans le vieux film de Méliès, les savants alunissent dans l'œil de la Lune et tombent sur des Sélénites bondissants.",
+    origine: "Du grec « Selênê », la Lune. Cyrano de Bergerac et Jules Verne ont fait rêver aux habitants de la Lune.",
+  },
+  "Cum grano salis": {
+    scene: "Il raconte qu'il a pêché un brochet d'un mètre cinquante. Ses amis prennent l'histoire cum grano salis.",
+    origine: "Du latin : avec un grain de sel. Pline l'Ancien conseillait de prendre un ancien antidote contre le poison avec un grain de sel.",
+  },
+  "Sine qua non": {
+    scene: "Pour accepter le poste, une condition sine qua non : pouvoir venir au bureau avec son chien.",
+    origine: "Du latin « condicio sine qua non », la condition sans laquelle rien ne se fait.",
+  },
+  "Entrer en lice": {
+    scene: "Après trois ans de cuisine en amateur, elle entre en lice au concours du meilleur fromager de la région.",
+    origine: "La lice, c'était le champ clos où les chevaliers s'affrontaient dans les tournois. Y entrer, c'était accepter le combat.",
+  },
+  "Lorelei": {
+    scene: "Sur le Rhin, le bateau passe devant un grand rocher. Le guide raconte qu'une sirène, la Lorelei, y peignait ses cheveux d'or et faisait chavirer les bateliers.",
+    origine: "D'un rocher du Rhin, en Allemagne, où l'écho est puissant. Le poète Heinrich Heine en a fait un poème célèbre en 1824.",
+  },
+  "Inouï": {
+    scene: "Trois jours de soleil en Bretagne en plein novembre : un événement inouï, salué par tout le village.",
+    origine: "De « in- », pas, et « ouï », entendu, du verbe « ouïr » : ce qu'on n'a jamais entendu dire.",
+  },
+  "Tirer sa révérence": {
+    scene: "Après quarante ans au comptoir, le patron du café tire sa révérence. Le dernier jour, tous les habitués viennent en cravate.",
+    origine: "La révérence, c'est le salut qu'on fait en partant, du latin « reverentia », le respect. On « tire » la révérence comme on tire son chapeau.",
+  },
 };
