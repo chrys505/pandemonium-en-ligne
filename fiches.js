@@ -10132,4 +10132,217 @@ const fiches = {
     scene: "Après quarante ans au comptoir, le patron du café tire sa révérence. Le dernier jour, tous les habitués viennent en cravate.",
     origine: "La révérence, c'est le salut qu'on fait en partant, du latin « reverentia », le respect. On « tire » la révérence comme on tire son chapeau.",
   },
+  // Série 30 : note du 2026-12-06, deuxième (Notre-Dame de Paris, Hugo ; lectures de Jung)
+  "Stalle": {
+    scene: "Dans le chœur de la cathédrale, les stalles de bois sculpté ont des petits sièges cachés : les moines s'y appuyaient en faisant semblant d'être debout.",
+    origine: "Du latin médiéval « stallum », d'un mot francique qui désignait la place, l'emplacement. L'anglais « stall », l'étal, est de la même famille.",
+  },
+  "Abroger": {
+    scene: "La vieille loi qui interdisait aux Parisiennes de porter le pantalon n'a été abrogée qu'en 2013. Personne ne la respectait depuis longtemps.",
+    origine: "Du latin « abrogare », de « rogare », demander : à Rome, on demandait au peuple d'adopter une loi ; l'abroger, c'était la lui faire retirer.",
+  },
+  "Squalide": {
+    scene: "La salle de bains de l'auberge était si squalide qu'il s'est lavé les dents avec une bouteille d'eau, dans le jardin.",
+    origine: "Du latin « squalidus », couvert de crasse, de « squalor », la saleté.",
+  },
+  "Pousse-cailloux": {
+    scene: "Son grand-père, ancien pousse-cailloux, compte encore les kilomètres de marche qu'il a faits au service militaire.",
+    origine: "Le fantassin marche à pied, et pousse les cailloux du chemin du bout de ses souliers. Hugo l'emploie pour une bande de gamins des rues.",
+  },
+  "Mérelles": {
+    scene: "Sur certaines marches d'églises anciennes, on devine encore des plateaux de mérelles, gravés dans la pierre par des joueurs du Moyen Âge.",
+    origine: "De « mérel », le jeton, le pion. Notre marelle, qu'on saute à cloche-pied, vient de ce vieux jeu de plateau.",
+  },
+  "In-folio": {
+    scene: "À la bibliothèque, il faut deux mains et une table entière pour ouvrir l'in-folio de botanique. Les fleurs y sont grandeur nature.",
+    origine: "Du latin « in folio », en feuille : la grande feuille d'imprimerie n'est pliée qu'une fois. Pliée deux fois, elle donne l'in-quarto.",
+  },
+  "Congratuler": {
+    scene: "Après le match, les deux entraîneurs se congratulent devant les caméras. Dans les vestiaires, ils ne se parlent plus.",
+    origine: "Du latin « congratulari », féliciter ensemble. Aujourd'hui, le mot a souvent une pointe d'ironie.",
+  },
+  "Fiel": {
+    scene: "Sa critique du film est pleine de fiel : on comprend vite qu'il connaît le réalisateur, et qu'il ne l'aime pas.",
+    origine: "Du latin « fel », la bile, au goût très amer. Hugo écrit que les compliments entre savants sont un vase de fiel emmiellé.",
+  },
+  "Geôle": {
+    scene: "Au château, le guide ouvre la geôle : une pièce sans fenêtre où l'on tient à peine debout. Les enfants ressortent très vite.",
+    origine: "Du latin populaire « caveola », la petite cage, de « cavea ». Le geôlier en garde la clé.",
+  },
+  "Bailliage": {
+    scene: "Sur la place du village, une maison porte encore l'inscription « Bailliage » : c'est là qu'on rendait la justice au nom du roi.",
+    origine: "De « bailli », l'officier du roi, de l'ancien verbe « baillir », gouverner, administrer.",
+  },
+  "Vache à lait": {
+    scene: "Ses neveux ne l'appellent que pour son anniversaire, et pour lui emprunter de l'argent. Il commence à se sentir vache à lait.",
+    origine: "La vache qu'on trait chaque jour donne sans jamais rien recevoir. Hugo parle déjà de traire une belle mamelle.",
+  },
+  "Compère": {
+    scene: "Le magicien choisit une spectatrice « au hasard » dans la salle. Elle tire la bonne carte du premier coup : c'est sa compère.",
+    origine: "Du latin chrétien « compater », le parrain, par rapport aux parents de l'enfant. Le compère est devenu l'ami fidèle, puis le complice.",
+  },
+  "Esculape": {
+    scene: "« Alors, grand Esculape, qu'avez-vous trouvé ? » demande le patient en riant à son médecin, qui ne rit pas.",
+    origine: "Esculape, ou Asclépios en grec, était le dieu de la médecine. Son bâton, entouré d'un serpent, est resté le symbole des médecins.",
+  },
+  "Preste": {
+    scene: "D'un geste preste, le serveur rattrape la carafe avant qu'elle ne touche le sol. Toute la terrasse applaudit.",
+    origine: "De l'italien « presto », rapide. En musique, presto veut dire très vite.",
+  },
+  "Philtre": {
+    scene: "Dans la légende, Tristan et Iseut boivent par erreur un philtre d'amour. Ils ne pourront plus jamais se quitter.",
+    origine: "Du grec « philtron », de « philein », aimer. C'est la même racine que « philosophie », l'amour de la sagesse.",
+  },
+  "Dartre": {
+    scene: "En hiver, le vent sec lui donne des dartres sur les joues. Sa grand-mère sort aussitôt la crème à l'huile d'amande.",
+    origine: "Du bas latin « derbita », sans doute d'origine gauloise.",
+  },
+  "Mener grand train": {
+    scene: "Le jeune héritier mène grand train : voiture de sport, voyages, fêtes. Deux ans plus tard, il revend la voiture.",
+    origine: "Le train, c'était la suite d'un grand personnage : chevaux, voitures et domestiques. Plus le train était grand, plus la vie coûtait cher.",
+  },
+  "Boustrophédon": {
+    scene: "Sur la vieille inscription grecque, la première ligne se lit de gauche à droite, la suivante de droite à gauche. C'est du boustrophédon.",
+    origine: "Du grec « bous », le bœuf, et « strephein », tourner : l'écriture va et vient comme le bœuf qui laboure le champ, sillon après sillon.",
+  },
+  "Cyprin": {
+    scene: "Dans le bassin du parc, les cyprins dorés montent à la surface dès qu'un enfant s'approche avec un morceau de pain.",
+    origine: "Du grec « kuprinos », la carpe. Le poisson rouge est un cyprin venu de Chine.",
+  },
+  "Mirifique": {
+    scene: "La publicité promet un résultat mirifique : des abdominaux en dix jours, sans effort. Il a acheté la ceinture vibrante.",
+    origine: "Du latin « mirificus », qui fait merveille, de « mirus », étonnant. Le miracle et le mirage sont de la même famille.",
+  },
+  "Pontifical": {
+    scene: "Il explique la recette des pâtes d'un ton pontifical, comme s'il dictait une loi. Il a mis trop de sel.",
+    origine: "De « pontife », du latin « pontifex », celui qui fait les ponts. À Rome, les pontifes étaient des prêtres, peut-être chargés à l'origine des ponts sacrés.",
+  },
+  "Chenet": {
+    scene: "Les bûches roulent hors de la cheminée : un des chenets est tombé. Le chat, lui, ne bouge pas du tapis.",
+    origine: "Sans doute de « chien » : les premiers chenets étaient souvent ornés de chiens couchés devant le feu.",
+  },
+  "Rudoyer": {
+    scene: "L'entraîneur rudoie ses joueurs pendant tout le match, puis leur offre des glaces à la fin.",
+    origine: "De « rude ». Rudoyer, c'est se montrer rude avec quelqu'un.",
+  },
+  "Sacerdoce": {
+    scene: "Infirmière de nuit depuis vingt ans, elle dit que ce n'est pas un métier, c'est un sacerdoce.",
+    origine: "Du latin « sacerdos », le prêtre, celui qui accomplit les choses sacrées (« sacer »).",
+  },
+  "Passereau": {
+    scene: "Sur la terrasse, un passereau vole une miette dans l'assiette puis repart, l'air de rien.",
+    origine: "Du latin « passer », le moineau. Le poète Catulle a écrit des vers célèbres sur le moineau de sa bien-aimée.",
+  },
+  "Dolmen": {
+    scene: "Au milieu de la lande bretonne, une immense dalle posée sur trois pierres. Les enfants se cachent dessous : c'est un dolmen de cinq mille ans.",
+    origine: "Du breton « taol », la table, et « men », la pierre : la table de pierre. Le mot s'est répandu à la fin du XVIIIᵉ siècle.",
+  },
+  "Cromlech": {
+    scene: "Au lever du soleil, les pierres du cromlech projettent de longues ombres dans l'herbe. Personne ne sait vraiment à quoi servait ce cercle.",
+    origine: "Du gallois « crwm », courbe, et « llech », la pierre plate : les pierres en cercle. Stonehenge en est le plus célèbre.",
+  },
+  "Excroissance": {
+    scene: "La véranda ajoutée en 1980 est une excroissance de plastique sur la belle maison de pierre. Les nouveaux propriétaires l'ont démolie le premier jour.",
+    origine: "Du latin « excrescere », croître en dehors. Ce qui pousse là où ce n'était pas prévu.",
+  },
+  "Jacquerie": {
+    scene: "Quand la mairie a voulu supprimer le marché du dimanche, la petite ville a connu une vraie jacquerie : pétitions, banderoles et poireaux brandis.",
+    origine: "De « Jacques Bonhomme », le surnom moqueur donné au paysan. La Grande Jacquerie de 1358 fut une révolte des paysans contre les nobles.",
+  },
+  "Roideur": {
+    scene: "Hugo parle de la roideur du dogme : une pensée raide, figée, qui refuse de bouger.",
+    origine: "Ancienne façon d'écrire et de prononcer « raideur », comme « roi » et « froid » se disaient avec le même son. On disait aussi « roide » pour raide.",
+  },
+  "Perpétrer": {
+    scene: "Le vol a été perpétré en plein jour, pendant que le gardien du musée regardait le match sur son téléphone.",
+    origine: "Du latin « perpetrare », accomplir jusqu'au bout. Le mot ne s'emploie que pour un crime ou un méfait : on ne perpètre pas un gâteau.",
+  },
+  "Ubiquité": {
+    scene: "Réunion à Lyon à dix heures, déjeuner à Paris à midi : il lui faudrait le don d'ubiquité.",
+    origine: "Du latin « ubique », partout. Les théologiens disaient que Dieu a l'ubiquité.",
+  },
+  "Hérésiarque": {
+    scene: "Dans le club de lecture, elle a osé dire qu'elle préférait le film au livre. On la regarde depuis comme une hérésiarque.",
+    origine: "Du grec « hairesis », le choix, et « arkhos », le chef. L'hérésie, c'est d'abord choisir une autre voie que l'Église.",
+  },
+  "Étisie": {
+    scene: "Hugo décrit une architecture malade d'étisie : maigre, épuisée, qui n'a plus la force de rien bâtir de nouveau.",
+    origine: "Altération de « hectisie », de la fièvre « hectique », une fièvre lente qui épuisait les malades, du grec « hektikos », habituel.",
+  },
+  "Romancero": {
+    scene: "Sa grand-mère andalouse connaît par cœur des vers du romancero, qu'elle chante en épluchant les légumes.",
+    origine: "De l'espagnol « romance », un poème épique chanté. Le romancero rassemble ces vieux poèmes de chevaliers, de batailles et d'amours.",
+  },
+  "Rhapsodie": {
+    scene: "Au concert, le pianiste attaque une rhapsodie de Liszt. Ses doigts vont si vite qu'on croit entendre deux pianos.",
+    origine: "Du grec « rhaptein », coudre, et « ôidê », le chant. Les rhapsodes grecs cousaient ensemble des morceaux des poèmes d'Homère.",
+  },
+  "Hottée": {
+    scene: "Hugo écrit que chaque siècle apporte sa hottée de plâtras à la cathédrale, comme un ouvrier qui déverse son panier.",
+    origine: "De « hotte », le grand panier qu'on porte sur le dos, celui des vendangeurs et du père Noël.",
+  },
+  "Plâtras": {
+    scene: "Après les travaux, il reste des plâtras partout : dans le salon, dans l'escalier, et même dans le sucrier.",
+    origine: "De « plâtre », avec le suffixe « -as », qui marque souvent un tas désordonné, comme dans « fatras ».",
+  },
+  "Supplanter": {
+    scene: "Le streaming a supplanté le DVD en quelques années. Ses vieux films sont désormais dans un carton, au garage.",
+    origine: "Du latin « supplantare », faire un croc-en-jambe, de « planta », la plante du pied. On supplante quelqu'un en lui faisant perdre l'équilibre.",
+  },
+  "Lettres patentes": {
+    scene: "Au musée, une lettre patente du roi, avec son grand sceau de cire : elle accordait à une ville le droit de tenir un marché.",
+    origine: "Du latin « patens », ouvert : ces lettres étaient ouvertes et lisibles par tous, au contraire des lettres de cachet, scellées et secrètes.",
+  },
+  "Pennon": {
+    scene: "Dans le film de chevalerie, chaque cavalier porte un pennon aux couleurs de son seigneur, qui claque au vent en pleine charge.",
+    origine: "De « penne », la plume, du latin « penna ». Le petit drapeau flotte au bout de la lance comme une plume.",
+  },
+  "Morion": {
+    scene: "Les gardes suisses du Vatican portent encore un morion, ce casque à crête dont les bords remontent en pointe devant et derrière.",
+    origine: "De l'espagnol « morrión ». Le casque était porté par les soldats espagnols et les conquistadors du XVIᵉ siècle.",
+  },
+  "Fieffé": {
+    scene: "Il jure qu'il n'a pas touché au gâteau, avec de la crème jusqu'aux oreilles. Un fieffé menteur.",
+    origine: "De « fief », la terre donnée par un seigneur : être fieffé, c'était être pourvu d'un fief en bonne et due forme. On est ainsi menteur en titre, officiellement.",
+  },
+  "Apanage": {
+    scene: "La curiosité n'est pas l'apanage des enfants : sa grand-mère de quatre-vingt-dix ans s'est mise au japonais.",
+    origine: "Du latin médiéval « apanare », donner du pain (« panis »). L'apanage, c'était la terre donnée aux frères du roi pour vivre.",
+  },
+  "Icelle": {
+    scene: "Le vieux contrat de location parle de « la maison et les dépendances d'icelle ». Le locataire relit trois fois avant de comprendre : de cette maison.",
+    origine: "De l'ancien français « icel », celui-ci, avec le petit « i- » des vieux démonstratifs, comme dans « ici ». Les notaires l'ont gardé longtemps.",
+  },
+  "In extremis": {
+    scene: "Il saute dans le train in extremis, les portes se referment sur son sac. Le sac voyage à moitié dehors jusqu'à la gare suivante.",
+    origine: "Du latin : dans les derniers moments. On le disait d'abord des sacrements donnés à un mourant.",
+  },
+  "Synchronicité": {
+    scene: "Elle pense à une amie perdue de vue depuis dix ans, et son téléphone sonne : c'est elle. Jung y aurait vu une synchronicité.",
+    origine: "Mot créé par Jung, du grec « sun », avec, et « khronos », le temps : deux faits qui arrivent ensemble et semblent se répondre, sans cause commune.",
+  },
+  "C'est là que le bât blesse": {
+    scene: "Le projet est génial, l'équipe est prête. Mais personne ne sait qui va payer : c'est là que le bât blesse.",
+    origine: "Le bât est la selle de bois de l'âne. Quand il le blesse, l'animal souffre en silence, et seul celui qui le soulève voit la plaie.",
+  },
+  "Numineux": {
+    scene: "En entrant dans la grotte, devant les chevaux peints il y a trente mille ans, tout le groupe se tait. Quelque chose de numineux flotte dans l'air.",
+    origine: "Du latin « numen », la puissance divine, qui vient du geste des dieux qui font signe de la tête. Le théologien Rudolf Otto a lancé le mot en 1917.",
+  },
+  "Envergure": {
+    scene: "L'albatros a la plus grande envergure des oiseaux : plus de trois mètres, ailes déployées. Le projet du maire en a beaucoup moins.",
+    origine: "De « vergue », la pièce de bois qui porte la voile. L'envergure, c'était d'abord la largeur de la voile, puis celle des ailes, puis celle des ambitions.",
+  },
+  "À bâtons rompus": {
+    scene: "Ils ont parlé à bâtons rompus toute la soirée : les voyages, leur premier chat, la fin du monde, la meilleure pizza.",
+    origine: "Battre le tambour à bâtons rompus, c'était frapper par petits coups interrompus. La conversation à bâtons rompus s'arrête et repart sans cesse.",
+  },
+  "Plénière": {
+    scene: "Après les ateliers en petits groupes, tout le monde se retrouve en séance plénière. Le micro ne marche pas.",
+    origine: "Du latin « plenarius », complet, de « plenus », plein : tout le monde est là.",
+  },
+  "Testudo": {
+    scene: "Dans le péplum, les légionnaires lèvent leurs boucliers au-dessus de leurs têtes : la testudo avance sous une pluie de flèches.",
+    origine: "Du latin « testudo », la tortue. Serrés sous leurs boucliers, les soldats ressemblent à une carapace qui avance lentement.",
+  },
 };
