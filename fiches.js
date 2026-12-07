@@ -10345,4 +10345,253 @@ const fiches = {
     scene: "Dans le péplum, les légionnaires lèvent leurs boucliers au-dessus de leurs têtes : la testudo avance sous une pluie de flèches.",
     origine: "Du latin « testudo », la tortue. Serrés sous leurs boucliers, les soldats ressemblent à une carapace qui avance lentement.",
   },
+  // Série 31 : note du 2026-12-07 (Notre-Dame de Paris, Hugo ; lectures de Jung)
+  "Brimer": {
+    scene: "En stage, il se sentait brimé : on lui confiait les photocopies et jamais la parole. Dans sa nouvelle équipe, on lui demande son avis dès le premier jour.",
+    origine: "Le mot vient de l'argot des écoles militaires du XIXᵉ siècle, où la « brimade » était la vexation imposée aux nouveaux. Il viendrait d'un mot régional qui voulait dire geler.",
+  },
+  "Déambuler": {
+    scene: "Le dimanche, elle déambule dans les allées du marché aux puces, sans liste ni but, et revient avec une lampe en forme de flamant rose.",
+    origine: "Du latin « deambulare », se promener. Le « déambulatoire » est l'allée qui fait le tour du chœur d'une église.",
+  },
+  "Andromède": {
+    scene: "Par une nuit sans lune, loin des villes, on voit à l'œil nu une petite tache floue : la galaxie d'Andromède, à 2,5 millions d'années-lumière.",
+    origine: "Dans la mythologie grecque, Andromède est enchaînée à un rocher pour être livrée à un monstre marin. Persée la délivre. Le ciel garde leur histoire en constellations.",
+  },
+  "Andromaque": {
+    scene: "Au lycée, elle a joué Andromaque de Racine. Elle connaît encore par cœur les vers où la veuve d'Hector refuse d'épouser Pyrrhus.",
+    origine: "Dans l'Iliade, Andromaque est l'épouse d'Hector, le héros troyen. Après la chute de Troie, elle devient la captive de ses ennemis.",
+  },
+  "Grelotter": {
+    scene: "Sur le quai, à six heures du matin, il grelotte dans sa veste trop légère. Le train a vingt minutes de retard.",
+    origine: "De « grelot », la petite clochette : celui qui grelotte tremble comme un grelot qui tinte.",
+  },
+  "Prendre en grippe": {
+    scene: "Le chat a pris en grippe le nouvel aspirateur robot. Il le suit dans toute la maison en sifflant.",
+    origine: "La « grippe », avant d'être une maladie, voulait dire une fantaisie soudaine, un caprice. On prend quelqu'un en grippe comme on attrape une lubie.",
+  },
+  "Surpiqûre": {
+    scene: "Sur son jean, la surpiqûre orange dessine les poches et les coutures. C'est elle qui donne au jean son allure.",
+    origine: "De « sur » et « piqûre » : la piqûre de l'aiguille, faite par-dessus le tissu, bien visible.",
+  },
+  "Vider son sac": {
+    scene: "Après trois mois à tout garder pour elle, elle vide son sac à son frère, au café. Deux heures plus tard, elle se sent légère.",
+    origine: "Le sac est plein de tout ce qu'on n'a jamais dit. Le vider, c'est tout sortir d'un coup, sans rien trier.",
+  },
+  "Embonpoint": {
+    scene: "Le chat de la boulangerie a pris un certain embonpoint. Il ne saute plus sur le comptoir : il y monte par l'escabeau.",
+    origine: "De « en bon point », en bon état. Au départ, l'embonpoint, c'était la bonne santé ; être rond était bon signe.",
+  },
+  "Congrûment": {
+    scene: "Chez Hugo, le juge sourd tranche sans appel et très congrûment : il condamne n'importe qui, mais dans les formes.",
+    origine: "Du latin « congruus », qui convient. On parle de « portion congrue » pour la part minimale qu'on donne à quelqu'un.",
+  },
+  "Massepain": {
+    scene: "Sur le marché de Noël, des massepains en forme de petits cochons roses. Elle en achète un pour le regarder, pas pour le manger.",
+    origine: "Probablement de l'italien « marzapane ». L'origine plus lointaine est discutée ; l'allemand « Marzipan » en est le cousin.",
+  },
+  "Garrotter": {
+    scene: "Dans le film, les cambrioleurs garrottent le gardien sur sa chaise. Il réussit à se libérer en ronflant très fort.",
+    origine: "De « garrot », le bâton qu'on tourne pour serrer une corde. Le garrot des secouristes serre aussi pour arrêter le sang.",
+  },
+  "Hallebarde": {
+    scene: "« Il pleut des hallebardes ! » Il traverse le parking en courant, le parapluie retourné par le vent.",
+    origine: "Du moyen haut allemand « helmbarte », la hache à manche. La pluie qui tombe en hallebardes ressemble à des lames qui piquent le sol.",
+  },
+  "Sinuosité": {
+    scene: "La route du col enchaîne les sinuosités. À l'arrière, le petit frère demande pour la dixième fois si on est bientôt arrivés.",
+    origine: "Du latin « sinuosus », plein de courbes, de « sinus », le pli, la courbe.",
+  },
+  "Apostropher": {
+    scene: "Au marché, un vendeur l'apostrophe : « Hé, la dame au chapeau ! Goûtez-moi cette tomate ! »",
+    origine: "Du grec « apostrophê », le fait de se détourner pour s'adresser à quelqu'un. Le petit signe « ' » porte le même nom : la lettre qui s'en va.",
+  },
+  "Impartialité": {
+    scene: "L'arbitre est le cousin d'un des joueurs. Son impartialité est mise en doute dès le premier penalty.",
+    origine: "De « partial », qui prend parti, de « part ». Être impartial, c'est ne choisir aucune part.",
+  },
+  "Hart": {
+    scene: "Dans Notre-Dame de Paris, le juge menace : cela mériterait la hart ! Autrement dit, la corde du pendu.",
+    origine: "D'un mot francique qui désignait le lien de bois souple, la branche tordue servant de corde.",
+  },
+  "Regrattier": {
+    scene: "Au Moyen Âge, le regrattier rachetait du sel ou de la volaille en gros, puis les revendait au détail, un peu plus cher, au coin des rues.",
+    origine: "De « regratter », revendre au détail, sans doute de « gratter » : gratter encore un petit bénéfice sur chaque vente.",
+  },
+  "Sauvagine": {
+    scene: "À l'aube, dans les marais, le guide montre la sauvagine qui s'envole : canards, oies, sarcelles, dans un grand bruit d'ailes.",
+    origine: "De « sauvage », du latin « silvaticus », qui vit dans la forêt (« silva »).",
+  },
+  "Houssine": {
+    scene: "Le vieux maître d'école de Hugo menace son élève d'un carillon de houssines : une volée de coups de baguette.",
+    origine: "De « houx », l'arbuste aux feuilles piquantes : la houssine était d'abord une baguette de houx.",
+  },
+  "Châtellenie": {
+    scene: "Sur la vieille carte du musée, le pays est découpé en châtellenies, chacune autour de son château.",
+    origine: "De « châtelain », le seigneur du château, du latin « castellum », le petit château fort.",
+  },
+  "Jurisconsulte": {
+    scene: "Avant de signer, il consulte son oncle, ancien jurisconsulte, qui lit le contrat avec une loupe et un crayon rouge.",
+    origine: "Du latin « juris consultus », savant en droit, consulté sur le droit (« jus, juris »).",
+  },
+  "Enluminure": {
+    scene: "Dans le manuscrit, la première lettre de la page est une enluminure : un dragon doré s'y enroule autour d'un A rouge.",
+    origine: "De « enluminer », du latin « illuminare », éclairer. L'or et les couleurs vives faisaient briller la page.",
+  },
+  "Populeux": {
+    scene: "Le marché de Belleville, le dimanche matin, est le quartier le plus populeux de la ville : on y avance au rythme de la foule.",
+    origine: "Du latin « populosus », de « populus », le peuple.",
+  },
+  "À perpétuité": {
+    scene: "Le client fidèle a reçu une carte « café gratuit à perpétuité ». Le café a fermé six mois plus tard.",
+    origine: "Du latin « perpetuitas », de « perpetuus », continu, qui dure sans fin.",
+  },
+  "S'apitoyer": {
+    scene: "Après son échec au permis, il s'est apitoyé sur son sort tout le week-end. Lundi, il a réservé une nouvelle date.",
+    origine: "De « pitié », du latin « pietas ». S'apitoyer, c'est se laisser gagner par la pitié.",
+  },
+  "Gorgerette": {
+    scene: "Sur le tableau de la Renaissance, la jeune femme porte une gorgerette de dentelle blanche, fine comme une toile d'araignée.",
+    origine: "De « gorge » : la petite pièce de tissu qui couvrait la gorge et le haut de la poitrine.",
+  },
+  "Supplice de Tantale": {
+    scene: "Au régime, il passe devant la boulangerie tous les matins. Les croissants chauds en vitrine : un vrai supplice de Tantale.",
+    origine: "Dans la mythologie grecque, Tantale est puni aux Enfers : de l'eau jusqu'au menton et des fruits au-dessus de la tête, qui s'éloignent dès qu'il veut boire ou manger.",
+  },
+  "Caparaçon": {
+    scene: "Au défilé de la fête médiévale, les chevaux portent des caparaçons rouge et or qui descendent presque jusqu'aux sabots.",
+    origine: "De l'espagnol « caparazón », sans doute de « capa », la cape : le cheval est drapé comme dans un grand manteau.",
+  },
+  "Zibeline": {
+    scene: "Au musée, le manteau d'une impératrice russe, doublé de zibeline. Le guide précise qu'il valait le prix d'un village entier.",
+    origine: "De l'italien « zibellino », venu d'un mot slave. La martre zibeline vit dans les forêts de Sibérie.",
+  },
+  "Clairet": {
+    scene: "Au déjeuner d'été, on sert un clairet de Bordeaux bien frais, entre le rouge et le rosé.",
+    origine: "De « clair » : un vin plus clair que les autres rouges. Les Anglais en ont tiré « claret », leur nom pour le vin de Bordeaux.",
+  },
+  "Ménestrel": {
+    scene: "À la fête du château, un ménestrel chante des ballades en s'accompagnant au luth. Les enfants réclament l'histoire du dragon.",
+    origine: "Du latin « ministerialis », le serviteur, de « ministerium », le service. Le ménestrel servait le seigneur par sa musique.",
+  },
+  "Dinandier": {
+    scene: "Dans l'atelier, le dinandier frappe une plaque de cuivre au marteau pendant des heures. Elle devient lentement un plat brillant.",
+    origine: "De Dinant, ville de Belgique célèbre au Moyen Âge pour ses objets de cuivre jaune : la « dinanderie ».",
+  },
+  "Bimbeloterie": {
+    scene: "Le stand de souvenirs déborde de bimbeloterie : tours Eiffel en plastique, boules à neige et porte-clés clignotants.",
+    origine: "De « bimbelot », le petit jouet, le colifichet. « Bibelot » est de la même famille.",
+  },
+  "Béguin": {
+    scene: "En CM2, il avait le béguin pour sa voisine de table. Il lui offrait ses gommes parfumées, sans jamais oser lui parler.",
+    origine: "Des béguines, des femmes pieuses de Flandre qui portaient une coiffe nouée sous le menton. Le bonnet de bébé porte encore ce nom.",
+  },
+  "Emmailloter": {
+    scene: "Après le bain, elle emmaillote le bébé dans une serviette moelleuse. Il ressemble à un petit burrito endormi.",
+    origine: "De « maillot », qui désignait d'abord les langes du bébé avant de désigner le maillot de bain ou de football.",
+  },
+  "Roquet": {
+    scene: "Le roquet des voisins aboie à chaque passant. Il fait la taille d'un chausson, mais se prend pour un loup.",
+    origine: "Origine discutée. Le roquet aboie, et mordille volontiers les chevilles.",
+  },
+  "Crayère": {
+    scene: "En Champagne, la visite descend à trente mètres sous terre, dans les crayères : des galeries de craie où dorment des millions de bouteilles.",
+    origine: "De « craie », du latin « creta », la terre de Crète, une argile blanche.",
+  },
+  "Galetas": {
+    scene: "Étudiant, il vivait dans un galetas sous les toits : un lit, une plaque électrique, et une fenêtre ouverte sur les pigeons.",
+    origine: "De Galata, la tour d'Istanbul : le mot a d'abord désigné les étages hauts d'un bâtiment, puis les pièces mansardées sous les toits.",
+  },
+  "Échevelé": {
+    scene: "Elle sort de la tempête sur la plage, échevelée, le sable dans les yeux, et éclate de rire.",
+    origine: "De « chevel », l'ancienne forme de « cheveu », avec le préfixe « é- » : les cheveux qui partent dans tous les sens.",
+  },
+  "Bréviaire": {
+    scene: "Ce livre de cuisine de sa grand-mère est devenu son bréviaire : taché, annoté, ouvert tous les soirs.",
+    origine: "Du latin « breviarium », l'abrégé, de « brevis », court. Le bréviaire rassemble les prières que le prêtre récite chaque jour.",
+  },
+  "Léthargique": {
+    scene: "Le lendemain du réveillon, toute la famille est léthargique sur le canapé. Seul le chien réclame sa promenade.",
+    origine: "Du grec « lêthargos », de « Lêthê », l'oubli. Le Léthé était le fleuve des Enfers dont l'eau faisait tout oublier.",
+  },
+  "Bastion": {
+    scene: "Ce petit village est le dernier bastion du bal musette : tous les samedis, accordéon et valse jusqu'à minuit.",
+    origine: "De l'italien « bastione », de « bastire », bâtir. Le bastion était la partie avancée d'un rempart, la plus défendue.",
+  },
+  "Irrécusable": {
+    scene: "Il nie avoir mangé les chocolats. Mais la preuve est irrécusable : il y a du chocolat sur son pull.",
+    origine: "De « récuser », refuser un témoin ou un juge, du latin « recusare ». Ce qui est irrécusable ne peut pas être écarté.",
+  },
+  "Aviver": {
+    scene: "Il souffle doucement sur les braises pour aviver le feu. Puis il souffle trop fort, et la cendre vole partout.",
+    origine: "De « vif », du latin « vivus », vivant. Aviver, c'est rendre plus vivant.",
+  },
+  "Chape de plomb": {
+    scene: "En août, une chape de plomb tombe sur la ville. Même les pigeons restent à l'ombre.",
+    origine: "La chape est un grand manteau sans manches. Dante imagine, en enfer, des hypocrites condamnés à porter des chapes de plomb dorées.",
+  },
+  "Exubérance": {
+    scene: "Son exubérance remplit la pièce : elle parle fort, rit fort, danse en cuisinant. Les dîners sans elle sont bien calmes.",
+    origine: "Du latin « exuberare », regorger, de « uber », la mamelle, l'abondance. On parle aussi d'une végétation exubérante.",
+  },
+  "Éphémère": {
+    scene: "Le restaurant éphémère n'ouvre que trois semaines, sur le toit d'un parking. Il faut réserver un mois à l'avance.",
+    origine: "Du grec « ephêmeros », qui ne dure qu'un jour (« hêmera »). L'éphémère, un insecte, ne vit adulte que quelques heures.",
+  },
+  "Volition": {
+    scene: "Se lever à six heures pour courir sous la pluie : pure volition, aucun plaisir.",
+    origine: "Du latin « volo », je veux. C'est la volonté prise sur le fait, au moment où l'on décide.",
+  },
+  "Précognition": {
+    scene: "Elle a refusé de monter dans l'ascenseur, sans savoir pourquoi. Il est tombé en panne entre deux étages. Elle parle de précognition ; son frère, de hasard.",
+    origine: "Du latin « prae », avant, et « cognitio », la connaissance. Aucune expérience sérieuse n'a jamais montré que cela existe.",
+  },
+  "Caustique": {
+    scene: "Son humour caustique fait mouche au dîner : chaque remarque pique, mais personne n'ose répondre.",
+    origine: "Du grec « kaustikos », qui brûle, de « kaiein », brûler. La soude caustique brûle la peau ; l'esprit caustique, l'amour-propre.",
+  },
+  "Catalyseur": {
+    scene: "L'arrivée de la nouvelle stagiaire a servi de catalyseur : en un mois, toute l'équipe s'est mise à travailler autrement.",
+    origine: "Du grec « katalusis », la dissolution. En chimie, le catalyseur accélère une réaction sans être consommé.",
+  },
+  "Catharsis": {
+    scene: "Après le film, toute la salle pleure. En sortant, on se sent bizarrement léger : c'est la catharsis.",
+    origine: "Du grec « katharsis », la purification. Pour Aristote, la tragédie purge les spectateurs de leur pitié et de leur peur.",
+  },
+  "Syncope": {
+    scene: "En voyant la facture d'électricité, il a failli faire une syncope. Puis il a vu qu'elle couvrait un an.",
+    origine: "Du grec « sunkopê », la coupure, de « koptein », couper. Le cœur, ou la mesure musicale, est comme coupé un instant.",
+  },
+  "Inhumer": {
+    scene: "Dans le petit cimetière du village, on inhume la doyenne, cent trois ans. Tout le village est là.",
+    origine: "Du latin « inhumare », mettre en terre, de « humus », la terre. L'humilité et l'homme seraient de la même famille.",
+  },
+  "Stèle": {
+    scene: "Au musée du Louvre, la stèle du code d'Hammurabi : un bloc de basalte noir couvert de lois gravées il y a près de quatre mille ans.",
+    origine: "Du grec « stêlê », la pierre dressée, la colonne.",
+  },
+  "Préfigurer": {
+    scene: "Les vieux dessins de Léonard de Vinci préfigurent l'hélicoptère, quatre siècles avant le premier vol.",
+    origine: "Du latin « praefigurare », représenter d'avance, de « figura », la forme.",
+  },
+  "Rococo": {
+    scene: "La chambre d'hôtel est très rococo : miroirs dorés, angelots au plafond et rideaux à pompons. Il n'ose pas s'asseoir.",
+    origine: "De « rocaille », les décors de coquillages et de pierres des grottes artificielles. Le mot s'est moqué de ce style chargé.",
+  },
+  "Leurrer": {
+    scene: "Il s'est laissé leurrer par la photo de l'annonce : la « vue mer » était une affiche collée au mur.",
+    origine: "De « leurre », un faux oiseau que le fauconnier agitait pour rappeler son faucon, d'un mot francique qui voulait dire l'appât.",
+  },
+  "Confiner": {
+    scene: "Sa passion pour les plantes confine à l'obsession : quatre-vingts pots dans un deux-pièces, et une fougère dans la salle de bains.",
+    origine: "De « confins », les limites, du latin « confinis », voisin. Confiner, c'est enfermer dans des limites, ou en être tout proche.",
+  },
+  "A priori": {
+    scene: "Il avait des a priori contre la cuisine végétarienne. Puis il a goûté le curry de lentilles de sa colocataire.",
+    origine: "Du latin : à partir de ce qui vient avant, c'est-à-dire avant toute expérience. Son contraire est « a posteriori ».",
+  },
+  "Arbitraire": {
+    scene: "Le chef a décidé que le vendredi, on ne parlerait plus qu'en anglais au bureau. Personne ne sait pourquoi : décision arbitraire.",
+    origine: "Du latin « arbitrarius », de « arbiter », l'arbitre, le juge. L'arbitraire, c'est quand tout dépend du seul choix de celui qui décide.",
+  },
 };
