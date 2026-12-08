@@ -10594,4 +10594,97 @@ const fiches = {
     scene: "Le chef a décidé que le vendredi, on ne parlerait plus qu'en anglais au bureau. Personne ne sait pourquoi : décision arbitraire.",
     origine: "Du latin « arbitrarius », de « arbiter », l'arbitre, le juge. L'arbitraire, c'est quand tout dépend du seul choix de celui qui décide.",
   },
+  // Série 32 : note du 2026-12-08 (expressions du quotidien, institutions, système nerveux)
+  "Transhumance": {
+    scene: "Début juin, la route du col est bloquée pendant une heure : mille brebis montent vers les estives, les chiens devant, le berger derrière, les cloches qui résonnent dans la vallée.",
+    origine: "Du latin « trans », au-delà, et « humus », la terre : passer d'une terre à une autre. Au figuré, on parle de la transhumance des vacanciers vers la mer.",
+  },
+  "Pour ce faire": {
+    scene: "Elle voulait courir son premier semi-marathon en avril. Pour ce faire, elle a calé trois sorties par semaine dans son agenda, comme des rendez-vous.",
+    origine: "Le « ce » est ici un vieux pronom neutre, qui veut dire « cela ». On le retrouve dans « ce faisant » ou « sur ce ». Le tour est un peu soutenu, très courant à l'écrit.",
+  },
+  "Rendre la monnaie de sa pièce": {
+    scene: "Il l'avait laissé poireauter quarante minutes au café. La fois suivante, elle est arrivée avec quarante minutes de retard, souriante : il a compris qu'on lui rendait la monnaie de sa pièce.",
+    origine: "L'image vient du commerce : on rend la monnaie avec la même valeur que la pièce reçue. Attention à la forme : on dit « rendre la monnaie de sa pièce », pas « faire payer la monnaie ».",
+  },
+  "Faire table rase": {
+    scene: "Après la rupture, il a vidé l'appartement, changé de numéro et repeint les murs. Faire table rase, disait-il. Le chat, lui, est resté.",
+    origine: "Traduction du latin « tabula rasa », la tablette de cire raclée pour effacer ce qui y était écrit. Le philosophe Locke s'en est servi pour dire qu'à la naissance l'esprit est une page blanche.",
+  },
+  "En tout point": {
+    scene: "Le gâteau de sa voisine était en tout point identique à celui de sa grand-mère : même croûte, même parfum de fleur d'oranger. Elle a demandé la recette en tremblant presque.",
+    origine: "Littéralement : sur chaque point examiné. On trouve aussi « en tous points », au pluriel ; les deux formes sont admises.",
+  },
+  "En avoir plein le casque": {
+    scene: "Après trois heures de réunion sur la couleur du logo, elle a refermé son ordinateur : elle en avait plein le casque, la suite attendrait demain.",
+    origine: "Expression familière, où le « casque » désigne la tête, comme dans « en avoir plein la tête ». Proche de « en avoir ras le bol ».",
+  },
+  "Pillard": {
+    scene: "Au retour des vacances, son colocataire avait vidé le frigo, fini le fromage et ouvert le bon vin. Un vrai pillard, mais il avait laissé un mot d'excuse et des fleurs.",
+    origine: "De « piller », mot apparu au Moyen Âge pour le saccage des villes prises par les soldats. Le suffixe « -ard » ajoute une nuance péjorative, comme dans « vantard ».",
+  },
+  "Méchant comme la gale": {
+    scene: "Le chien du voisin, petit et frisé, était méchant comme la gale : il aboyait au facteur, mordait les lacets et grognait même contre son reflet.",
+    origine: "La gale est une maladie de peau due à un minuscule acarien. Elle démange, s'attrape facilement et s'accroche : de là l'image d'une méchanceté tenace et contagieuse.",
+  },
+  "Féru": {
+    scene: "Férue de littérature, elle reconnaissait un Hugo à trois phrases et glissait des citations de Molière dans ses textos, au grand désespoir de ses amis.",
+    origine: "Ancien participe du verbe « férir », frapper, qu'on retrouve dans « sans coup férir ». Être féru, c'était d'abord être frappé, blessé ; puis frappé d'amour, et enfin passionné.",
+  },
+  "Inopérant": {
+    scene: "Le répulsif anti-moustiques s'est révélé inopérant : au matin, ils avaient tous des piqûres et la bouteille était vide.",
+    origine: "De « in- », qui marque le contraire, et « opérant », qui agit, du latin « operari », travailler. En droit, un argument inopérant est un argument qui ne peut pas changer la décision.",
+  },
+  "Réversibilité": {
+    scene: "Avant de casser le mur entre la cuisine et le salon, l'architecte a parlé de réversibilité : une cloison légère, qu'on pourrait remonter si la famille s'agrandissait.",
+    origine: "Du latin « revertere », revenir. En physique, une transformation réversible peut se faire dans les deux sens ; en droit, la pension de réversibilité revient au conjoint d'une personne décédée.",
+  },
+  "Motion de censure": {
+    scene: "Au journal de 20 heures, on annonçait le vote d'une motion de censure. Son grand-père a monté le son : « Si elle passe, le gouvernement tombe ce soir. »",
+    origine: "Prévue par la Constitution française de 1958 (article 49). Elle doit être signée par au moins un dixième des députés et votée par la majorité absolue de l'Assemblée. Elle a rarement abouti : en 1962, puis en 2024.",
+  },
+  "Incantatoire": {
+    scene: "Le coach répétait « il faut y croire » à chaque mi-temps. Un discours incantatoire : beau à entendre, mais l'équipe perdait toujours trois à zéro.",
+    origine: "De « incantation », du latin « incantare », prononcer une formule magique, de « cantare », chanter. Un discours incantatoire compte sur la répétition des mots plus que sur les actes.",
+  },
+  "Tirer sur la corde": {
+    scene: "Il empruntait la voiture de sa sœur tous les week-ends et la rendait le réservoir vide. Un dimanche, elle a gardé les clés : il avait trop tiré sur la corde.",
+    origine: "L'image est simple : à force de tirer sur une corde, elle finit par casser. On dit aussi « la corde va casser » pour annoncer qu'une patience arrive à sa limite.",
+  },
+  "Tournée générale": {
+    scene: "Pour fêter son nouveau poste, il a lancé une tournée générale. Le patron du bar a applaudi, et douze inconnus ont trinqué à sa santé.",
+    origine: "La « tournée », c'est le tour de table des verres qu'une personne offre. « Générale » : pour tout le monde dans la salle, même ceux qu'on ne connaît pas.",
+  },
+  "À bout de nerfs": {
+    scene: "Après trois nuits sans sommeil avec le bébé, elle était à bout de nerfs : elle a fondu en larmes parce que la cuillère était tombée par terre.",
+    origine: "Au bout d'une chose, il n'en reste plus. On imaginait autrefois les nerfs comme des fils tendus qui transmettent l'énergie : à bout de nerfs, la réserve est épuisée.",
+  },
+  "Avoir un grain": {
+    scene: "Sa tante parle à ses plantes, les appelle par leur prénom et leur lit le journal le matin. Elle a un grain, mais ses tomates sont les plus belles du village.",
+    origine: "Sans doute un raccourci de « avoir un grain de folie » : une petite dose, juste un grain. Le mot rappelle aussi le « grain » des marins, le coup de vent soudain.",
+  },
+  "Se raccrocher à": {
+    scene: "Pendant le confinement, il se raccrochait à une habitude : un café à la fenêtre à sept heures, en regardant la boulangerie d'en face ouvrir.",
+    origine: "De « raccrocher », accrocher de nouveau. L'image est celle d'une personne qui tombe et saisit une branche ou une corde pour ne pas sombrer.",
+  },
+  "Système nerveux autonome": {
+    scene: "En pleine nuit, il dort à poings fermés, et pourtant son cœur bat, il respire, son estomac digère. C'est le système nerveux autonome qui travaille pendant qu'il rêve.",
+    origine: "Le mot « autonome » vient du grec « autos », soi-même, et « nomos », la loi : il se gouverne tout seul, sans notre volonté. Le terme a été proposé par le physiologiste anglais John Langley à la fin du XIXᵉ siècle.",
+  },
+  "Système nerveux sympathique": {
+    scene: "Un chien surgit en aboyant derrière la grille : son cœur s'emballe, ses mains deviennent moites, ses jambes sont prêtes à courir. Le système sympathique vient de s'allumer.",
+    origine: "On pensait autrefois que ces nerfs mettaient les organes en « sympathie », c'est-à-dire en relation, du grec « sun », avec, et « pathos », ce qu'on ressent. Il prépare au combat ou à la fuite.",
+  },
+  "Système nerveux parasympathique": {
+    scene: "Après le repas de dimanche, allongée dans le hamac, elle sent son cœur ralentir et ses paupières devenir lourdes. Le parasympathique a repris la main.",
+    origine: "Du grec « para », à côté : le système qui fonctionne à côté du sympathique, et souvent en sens inverse. On dit qu'il gère le repos et la digestion. Une respiration lente et profonde aide à l'activer.",
+  },
+  "Être dans le même bateau": {
+    scene: "La veille de l'examen, toute la promo révisait à la bibliothèque jusqu'à minuit. « On est tous dans le même bateau », disait l'un en partageant ses fiches. Lui, au moins, le pensait.",
+    origine: "L'image est celle d'un navire en mer : passagers et équipage partagent le même sort, s'il coule, tout le monde coule. On dit aussi « être embarqué dans la même galère ».",
+  },
+  "Galère": {
+    scene: "Trouver un appart à Paris en septembre, c'est la galère : quarante personnes à chaque visite, et un dossier qu'on recopie le soir jusqu'à minuit.",
+    origine: "La galère était un navire de guerre à rames, où ramaient les condamnés, les « galériens ». Chez Molière, dans Les Fourberies de Scapin, Géronte répète : « Que diable allait-il faire dans cette galère ? »",
+  },
 };
