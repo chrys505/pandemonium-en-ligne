@@ -11136,4 +11136,325 @@ const fiches = {
     scene: "Sous les projecteurs, la bague brillait de mille feux. Il a pris sa main, et elle a dit oui avant même qu'il pose la question.",
     origine: "Les « feux » d'un diamant sont les éclats de couleur que produit la lumière en le traversant. Mille, pour dire un nombre infini.",
   },
+  // Série 34 : note du 2026-12-10 (Notre-Dame de Paris, Hugo ; biologie ; argot ; expressions)
+  "Homéostasie": {
+    scene: "Il fait 35 degrés dehors et tu transpires sans y penser : ton corps refroidit ta peau pour rester à 37. C'est l'homéostasie qui travaille en silence.",
+    origine: "Du grec homoios, « semblable », et stasis, « état stable ». Le mot a été créé en 1926 par le physiologiste américain Walter Cannon, qui prolongeait l'idée de « milieu intérieur » de Claude Bernard.",
+  },
+  "Déontologie": {
+    scene: "Le médecin a refusé de dire à la mère ce que son fils de vingt ans lui avait confié. « C'est une question de déontologie, madame. » Elle est repartie fâchée, mais rassurée pour la suite.",
+    origine: "Du grec deon, « ce qu'il faut faire », et logos, « discours ». Le mot vient du philosophe anglais Jeremy Bentham, au début du 19ᵉ siècle.",
+  },
+  "Armorié": {
+    scene: "Dans la vitrine de la brocante, une vieille chevalière armoriée : un lion debout sur un fond rayé. Le vendeur jurait qu'elle venait d'un château.",
+    origine: "De armoiries, le blason d'une famille, lui-même tiré de armes : à l'origine, on peignait ces signes sur les boucliers pour se reconnaître au combat.",
+  },
+  "Colleté": {
+    scene: "Chez Hugo, les dames de la noblesse jugent un homme « bien colleté » : il porte un col soigné, signe qu'il sait s'habiller.",
+    origine: "De col, le collet du vêtement. Le mot a vieilli ; on garde surtout « collet monté », pour une personne raide et guindée.",
+  },
+  "Lingère": {
+    scene: "Dans l'hôtel de luxe, la lingère connaît chaque drap par son numéro. Rien ne quitte la lingerie sans passer par ses mains.",
+    origine: "De linge, lui-même venu du latin linum, « le lin ». La lingerie était d'abord la pièce où l'on rangeait le linge, avant de désigner les sous-vêtements.",
+  },
+  "Svelte": {
+    scene: "Sur la vieille photo, la grand-mère à vingt ans, svelte dans sa robe d'été, pose devant un vélo. Personne ne la reconnaît du premier coup.",
+    origine: "De l'italien svelto, « dégagé, vif ». Le mot est arrivé en français par le vocabulaire des peintres, pour parler des figures élancées.",
+  },
+  "Nonchalamment": {
+    scene: "Il est arrivé à l'entretien avec dix minutes de retard et s'est assis nonchalamment, une main dans la poche. Le recruteur a noté quelque chose.",
+    origine: "De nonchalant, ancien participe de chaloir, « importer, se soucier ». Le non-chalant est celui à qui rien ne chaut, à qui rien n'importe. On retrouve chaloir dans « peu me chaut ».",
+  },
+  "Harnois": {
+    scene: "Le vieux chef de chantier, blanchi sous le harnois, sait au bruit d'une perceuse si le mur va tenir.",
+    origine: "Ancienne forme de harnais. Au Moyen Âge, le mot désignait l'armure complète du chevalier. « Blanchi sous le harnois », c'est avoir vieilli dans son métier.",
+  },
+  "Soudard": {
+    scene: "Chez Hugo, le beau capitaine a pris à l'armée des manières de soudard : il jure, il boit, et il a peur qu'un juron lui échappe devant les dames.",
+    origine: "De l'ancien français soudoier, « soldat payé », tiré de solde. Le suffixe -ard a donné au mot son sens méprisant.",
+  },
+  "Baudrier": {
+    scene: "Avant de grimper, le moniteur vérifie chaque baudrier en tirant d'un coup sec sur les boucles. Personne ne monte tant qu'il n'a pas hoché la tête.",
+    origine: "Mot ancien, d'origine discutée. Il désignait la bande portée en écharpe qui tenait l'épée ; l'escalade a repris le mot pour son harnais.",
+  },
+  "Prendre le mors aux dents": {
+    scene: "Il avait juste prévu de ranger son bureau. Il a pris le mors aux dents : à minuit, il avait vidé la cave, repeint l'entrée et trié dix ans de papiers.",
+    origine: "Le mors est la barre de métal dans la bouche du cheval. Quand le cheval le serre entre ses dents, le cavalier ne peut plus le diriger : il s'emballe.",
+  },
+  "Suranné": {
+    scene: "Elle a gardé le papier peint à fleurs de sa grand-mère. Ses amis le trouvent suranné ; elle, elle y voit tout un monde.",
+    origine: "De sur et an : « qui a passé l'année ». C'était d'abord un mot de juriste pour un acte expiré depuis plus d'un an.",
+  },
+  "Point de mire": {
+    scene: "Elle est arrivée au mariage en costume rouge vif. Pendant une heure, elle a été le point de mire de toute la salle, mariée comprise.",
+    origine: "La mire est le petit repère au bout du canon qu'on aligne avec la cible. Le point de mire, c'est l'endroit visé, puis ce que tous les regards visent.",
+  },
+  "Damoiselle": {
+    scene: "Chez Hugo, les nobles damoiselles regardent entrer la bohémienne et la trouvent, malgré elles, éblouissante. Leur jalousie s'organise sans un mot.",
+    origine: "Ancienne forme de demoiselle, du latin populaire domnicella, « petite dame ». Le mot garde un parfum de château et de roman de chevalerie.",
+  },
+  "Prestement": {
+    scene: "Le serveur a rattrapé prestement le verre qui tombait du plateau, sans renverser une goutte. La table a applaudi.",
+    origine: "De preste, emprunté à l'italien presto, « rapide ». C'est le même presto que les musiciens lisent sur leurs partitions.",
+  },
+  "Au demeurant": {
+    scene: "« Il est un peu brusque. Au demeurant, c'est le meilleur mécanicien du quartier. » Elle a fini par lui confier sa voiture.",
+    origine: "De demeurer, « rester » : ce qui demeure, ce qui reste à dire. L'expression ajoute une remarque qui nuance ce qui précède.",
+  },
+  "Guimpe": {
+    scene: "Sur les tableaux anciens, les religieuses ont le visage encadré d'une guimpe blanche qui cache le cou et les cheveux.",
+    origine: "Du francique wimpil, « voile ». L'anglais a gardé le même mot : wimple.",
+  },
+  "Farouche": {
+    scene: "Le chat du refuge est resté farouche pendant trois semaines, caché sous le lit. Un soir, il est venu dormir sur ses pieds.",
+    origine: "Du latin forasticus, « qui est du dehors », comme un animal qui vit loin des maisons. Par extension, le mot a pris le sens de violent, acharné : « une résistance farouche ».",
+  },
+  "Charmeresse": {
+    scene: "« C'est une charmeresse », lâche une dame noble chez Hugo, en parlant de la bohémienne. Dans sa bouche, ce n'est pas un compliment : c'est une accusation de sorcellerie.",
+    origine: "Ancien féminin de charmeur, de charme, au sens premier de formule magique (du latin carmen, « chant, incantation »).",
+  },
+  "Malencontreux": {
+    scene: "Un malencontreux coup de coude, et le café s'est répandu sur le clavier du patron, cinq minutes avant la réunion.",
+    origine: "De mal et de l'ancien encontre, « rencontre ». Ce qui est malencontreux, c'est ce qu'on rencontre au mauvais moment.",
+  },
+  "Concurremment": {
+    scene: "Elle prépare son concours concurremment avec un travail de nuit. Elle dort peu, mais elle tient.",
+    origine: "De concurrent, du latin concurrere, « courir ensemble ». Avant de parler de rivalité, le mot voulait dire « en même temps ».",
+  },
+  "Escarcelle": {
+    scene: "Après le vide-grenier, il a compté sa recette sur la table de la cuisine : quatre-vingts euros tombés dans son escarcelle.",
+    origine: "De l'italien scarsella, « petite bourse ». Au Moyen Âge, c'était une grande bourse pendue à la ceinture ; chez Hugo, l'archidiacre la jette avec colère à son frère.",
+  },
+  "Fandango": {
+    scene: "Au festival, une vieille dame a lancé ses castagnettes et dansé un fandango endiablé. Les jeunes du premier rang ont eu du mal à suivre.",
+    origine: "Mot espagnol, d'origine incertaine. Cette danse vive à trois temps se dansait à deux, sur le son des guitares et des castagnettes.",
+  },
+  "Teston": {
+    scene: "Chez Hugo, le poète danse dans les carrefours pour gagner quelques testons. De quoi manger, pas de quoi rêver.",
+    origine: "De l'italien testone, de testa, « tête » : la pièce portait le portrait du roi. On l'a frappée en France à partir de la Renaissance.",
+  },
+  "Baladin": {
+    scene: "Sur la place, un baladin jongle avec des torches pendant que son chien fait le tour des spectateurs, un chapeau dans la gueule.",
+    origine: "De baller, « danser », comme dans bal et ballet. Le baladin est un danseur ou un comédien qui va de ville en ville.",
+  },
+  "Penaud": {
+    scene: "Le chien est revenu penaud, la queue basse, avec un coussin en lambeaux dans la gueule. Difficile de le gronder.",
+    origine: "De peine. Le penaud est celui qui est dans la peine, honteux de ce qu'il vient de faire.",
+  },
+  "Calebasse": {
+    scene: "Au Sénégal, sa tante servait le lait caillé dans une grande calebasse. Elle en a gardé une, accrochée au mur de son studio.",
+    origine: "De l'espagnol calabaza, « courge ». On vide et on fait sécher le fruit pour en faire un bol, une gourde ou la caisse d'un instrument, comme la kora.",
+  },
+  "Guet": {
+    scene: "Pendant qu'il prépare la surprise dans le salon, sa sœur fait le guet à la fenêtre pour voir arriver la voiture.",
+    origine: "De guetter, d'origine germanique. Au Moyen Âge, le guet était la troupe qui faisait la ronde la nuit pour la sécurité de la ville.",
+  },
+  "Tomber en loques": {
+    scene: "Son vieux jean préféré tombe en loques, mais il refuse de le jeter : chaque trou a une histoire.",
+    origine: "Loque vient sans doute du néerlandais locke, « mèche, flocon ». Un vêtement en loques ne tient plus que par quelques fils.",
+  },
+  "Herculéen": {
+    scene: "Déménager un piano au cinquième sans ascenseur : un travail herculéen. Ils étaient quatre, et l'un d'eux a dû s'asseoir dans l'escalier.",
+    origine: "D'Hercule, le héros de la mythologie connu pour sa force et ses douze travaux. Ce qui est herculéen demande une force de héros.",
+  },
+  "Sagace": {
+    scene: "Elle a compris en deux questions que le vendeur cachait un défaut sur la voiture. Une acheteuse sagace, il n'avait pas prévu.",
+    origine: "Du latin sagax, qui se disait d'un chien à l'odorat fin, capable de flairer une piste. L'esprit sagace flaire ce que les autres ne voient pas.",
+  },
+  "Déboire": {
+    scene: "Après bien des déboires avec trois propriétaires successifs, il a enfin trouvé un appartement où tout fonctionne.",
+    origine: "De boire : au départ, le déboire est le mauvais goût qu'une boisson laisse dans la bouche. Puis l'amertume qui reste après une déception.",
+  },
+  "Pruderie": {
+    scene: "La grand-tante a couvert la statue du salon d'un foulard avant l'arrivée du curé. La famille rit encore de cette pruderie.",
+    origine: "De prude, tiré de prud'homme, prude femme : à l'origine, une femme sage et honnête. Le mot a glissé vers la pudeur exagérée.",
+  },
+  "Le gîte et le couvert": {
+    scene: "En échange de quelques heures au potager, la ferme lui offrait le gîte et le couvert. Il est resté tout l'été.",
+    origine: "Le gîte est l'endroit où l'on couche, de gésir, « être couché ». Le couvert, c'est la table mise. L'expression réunit les deux besoins du voyageur.",
+  },
+  "Guèbre": {
+    scene: "Chez Hugo, le poète affirme que les bohèmes « sont un peu guèbres » et adorent le soleil. Ce n'est pas vrai, mais il aime les mots rares.",
+    origine: "Du persan gabr, nom donné par les musulmans aux zoroastriens, fidèles de l'ancienne religion de Perse, où le feu est sacré.",
+  },
+  "Aubade": {
+    scene: "Pour leurs dix ans de mariage, il a convaincu trois amis musiciens de jouer une aubade sous la fenêtre, à sept heures du matin. Les voisins ont moins apprécié.",
+    origine: "De aube, le lever du jour, sur le modèle de sérénade, qui se jouait le soir.",
+  },
+  "Complies": {
+    scene: "Chez Hugo, autrefois, les cloches de Notre-Dame sonnaient du matin jusqu'aux complies. Le sonneur n'arrêtait pas de la journée.",
+    origine: "Du latin completa, « achevée » : c'est la prière qui achève la journée, la dernière des heures que chantent les moines, avant le coucher.",
+  },
+  "Beffroi": {
+    scene: "Dans le Nord, chaque ville a son beffroi. Du haut de celui de Lille, on voit par temps clair jusqu'à la Belgique.",
+    origine: "Du germanique bergfrid, « tour de protection ». Le beffroi était la tour de guet de la ville, où l'on sonnait l'alarme.",
+  },
+  "Arpège": {
+    scene: "Il ne sait jouer qu'une chanson à la guitare, mais il fait ses arpèges avec tant de soin que tout le monde se tait.",
+    origine: "De l'italien arpeggio, de arpa, « harpe » : on joue les notes de l'accord une à une, comme on pince les cordes d'une harpe.",
+  },
+  "Grègues": {
+    scene: "Chez Hugo, l'étudiant découvre un matin que ses grègues sont trouées de partout. Il décide d'aller réclamer de l'argent à son frère.",
+    origine: "De l'occitan grega, « grecque » : une culotte à la grecque. L'expression ancienne « tirer ses grègues » voulait dire s'enfuir.",
+  },
+  "Calamité": {
+    scene: "La grêle a tout détruit en dix minutes : vignes, toitures, voitures. Le maire a demandé qu'on déclare le village en état de calamité.",
+    origine: "Du latin calamitas, « désastre, fléau », qui s'est d'abord dit des récoltes détruites. On dit aussi en riant d'un ami maladroit : « Quelle calamité ! »",
+  },
+  "Houppelande": {
+    scene: "Le vieux professeur traversait la cour en hiver dans une houppelande qui balayait la neige. Les élèves l'appelaient le magicien.",
+    origine: "Mot d'origine discutée, peut-être venu de l'espagnol hopalanda. Au Moyen Âge, c'était une robe longue et ample, portée par les hommes comme par les femmes.",
+  },
+  "Entrebâillé": {
+    scene: "Par la porte entrebâillée, elle a entendu ses parents parler de son anniversaire. Elle a fait semblant de rien pendant une semaine.",
+    origine: "De entre et bâiller, au sens ancien d'« être ouvert ». Une porte qui bâille, c'est une porte mal fermée ; entrebâillée, juste un peu ouverte.",
+  },
+  "Vélin": {
+    scene: "Au musée, les vieux manuscrits sur vélin n'ont presque pas jauni en six cents ans. Le papier d'un journal de l'an dernier, si.",
+    origine: "De veel, ancienne forme de veau : le vélin était fait de peau de jeune veau, plus fine que le parchemin ordinaire.",
+  },
+  "Moyeu": {
+    scene: "Chez Hugo, au centre de sa toile tendue dans la lucarne, l'araignée se tient immobile comme le moyeu d'une roue de dentelle.",
+    origine: "Du latin modiolus, « petit vase » : le moyeu est le centre creux de la roue, où passe l'axe et d'où partent les rayons.",
+  },
+  "Matras": {
+    scene: "Dans la cellule de l'archidiacre, chez Hugo : des cornues, des fioles, des matras couverts de poussière. Un laboratoire d'alchimiste à l'abandon.",
+    origine: "Mot ancien d'origine discutée, peut-être apparenté à l'arabe. C'est un vase de verre au long col, utilisé pour chauffer les liquides.",
+  },
+  "Poêlon": {
+    scene: "Sa grand-mère faisait fondre le chocolat dans un vieux poêlon en cuivre. Le goût, dit-il, n'était jamais le même dans une casserole.",
+    origine: "Diminutif de poêle, du latin patella, « petit plat ». Le poêlon est une petite poêle épaisse, faite pour cuire doucement.",
+  },
+  "Passim": {
+    scene: "Dans la bibliographie de son mémoire, elle a écrit « passim » à côté d'un livre : elle s'en était servie à plusieurs endroits, pas à une page précise.",
+    origine: "Mot latin qui veut dire « çà et là, de tous côtés ». On l'emploie dans les références pour dire qu'une idée revient dans plusieurs passages.",
+  },
+  "Grimoire": {
+    scene: "Son ordonnance ressemblait à un grimoire. Le pharmacien a mis cinq minutes à déchiffrer le nom du médicament.",
+    origine: "Altération de grammaire. Pour les gens du Moyen Âge, les livres en latin des savants étaient incompréhensibles, presque magiques. Le mot a fini par désigner les livres de sorcellerie.",
+  },
+  "Songe-creux": {
+    scene: "Son oncle passe ses soirées à dessiner des machines qui ne marcheront jamais. Toute la famille le traite de songe-creux, mais tout le monde l'écoute.",
+    origine: "De songer et creux : celui qui rêve à des choses vides, sans fondement. Chez Hugo, l'archidiacre parle tout seul « avec les intermittences d'un songe-creux ».",
+  },
+  "Taillandier": {
+    scene: "Dans le village, il reste un taillandier : il forge encore des serpes et des haches pour les forestiers du coin.",
+    origine: "De tailler. Le taillandier fabrique tout ce qui taille : haches, serpes, faux, cognées. Chez Hugo, un outil est « plus formidable dans mes mains qu'un hutin aux mains d'un taillandier ».",
+  },
+  "Exorde": {
+    scene: "Son exorde était si long que la moitié de la salle regardait déjà son téléphone avant qu'il arrive au sujet.",
+    origine: "Du latin exordium, « commencement », de exordiri, « commencer à tisser ». Les orateurs antiques soignaient l'exorde pour gagner leur public dès les premiers mots.",
+  },
+  "Bastonnade": {
+    scene: "Chez Hugo, l'archidiacre reproche à son frère une bastonnade donnée à un petit vicomte. Le frère jure qu'il n'a fait que se défendre.",
+    origine: "De l'italien bastonata, de bastone, « bâton ». Le mot a gardé un air de comédie : dans les farces de Molière, la bastonnade est un classique.",
+  },
+  "Talmellier": {
+    scene: "Chez Hugo, l'étudiant supplie son frère de lui donner un sou pour acheter une croûte chez un talmellier. Il veut surtout l'argent pour la taverne.",
+    origine: "Ancien nom du boulanger au Moyen Âge (on écrivait aussi talemelier), peut-être lié au tamis qui servait à bluter la farine.",
+  },
+  "Anapeste": {
+    scene: "Pour attendrir son frère, l'étudiant de Hugo cite un anapeste d'Eschyle sur la douleur. Il espère que la poésie grecque fera ouvrir la bourse.",
+    origine: "Du grec anapaistos, « frappé à rebours » : deux syllabes brèves puis une longue, l'inverse du dactyle (une longue puis deux brèves).",
+  },
+  "Tartare": {
+    scene: "Chez Hugo, l'étudiant décrit sa bourse vide comme un gouffre plus noir et plus profond que le Tartare. Il exagère, bien sûr.",
+    origine: "Du grec Tartaros, le gouffre au plus profond des Enfers, où les dieux enfermaient leurs pires ennemis. Rien à voir avec la sauce, qui vient des Tatars.",
+  },
+  "S'entaverner": {
+    scene: "Chez Hugo, l'archidiacre devine ce que fera son frère de l'argent : il s'entavernera, il se battra, il ira voir les filles. Il ne se trompe pas.",
+    origine: "De taverne, du latin taberna, « boutique, échoppe ». S'entaverner, c'est s'enfermer à la taverne, y passer ses journées.",
+  },
+  "Se rencoigner": {
+    scene: "À la fête, ne connaissant personne, il s'est rencoigné près de la bibliothèque. Il a fini par discuter deux heures avec le chat de la maison.",
+    origine: "De coin, avec re- et en- : se remettre dans un coin, s'y serrer. Chez Hugo, l'étudiant se rencoigne sous le fourneau pour ne pas être vu.",
+  },
+  "Stryge": {
+    scene: "Sur la tour de Notre-Dame, une chimère accoudée regarde Paris, la tête dans les mains. On l'appelle la Stryge, comme le démon de la nuit.",
+    origine: "Du latin strix, « chouette, oiseau de nuit ». Les Romains imaginaient des femmes-oiseaux qui venaient la nuit boire le sang des enfants.",
+  },
+  "Official": {
+    scene: "Chez Hugo, la bohémienne danse chaque jour sur le parvis malgré la défense de l'official. Le juge de l'évêque n'a pas fini d'en entendre parler.",
+    origine: "Du latin officialis, « qui remplit une fonction ». L'official était le juge qui rendait la justice de l'Église au nom de l'évêque.",
+  },
+  "Escarboucle": {
+    scene: "Dans le conte, le dragon gardait une escarboucle si brillante qu'elle éclairait la grotte comme en plein jour.",
+    origine: "Du latin carbunculus, « petit charbon » : la pierre rouge ressemble à une braise. Les légendes lui prêtaient le pouvoir de briller dans l'obscurité.",
+  },
+  "Treuil": {
+    scene: "La voiture était coincée dans le fossé. Le dépanneur a accroché le câble, lancé le treuil, et elle est remontée en trente secondes.",
+    origine: "Du latin torculum, « pressoir ». Chez Hugo, « la question au treuil » est un supplice : on étirait l'accusé avec des cordes pour le faire avouer.",
+  },
+  "Chat-huant": {
+    scene: "La nuit, au camping, un chat-huant hululait dans le pin au-dessus des tentes. Les enfants ont cru à un fantôme jusqu'au matin.",
+    origine: "De chat, pour sa tête ronde aux grands yeux, et de huer, « crier » : c'est l'oiseau qui crie la nuit. Chez Hugo, l'étudiant appelle ainsi les deux hommes en noir.",
+  },
+  "Bégueule": {
+    scene: "Elle n'est pas bégueule : elle a ri plus fort que tout le monde à la blague un peu limite de l'oncle.",
+    origine: "De bée gueule, « gueule bée », la bouche ouverte d'étonnement. Le mot s'est appliqué à ceux qui s'offusquent de tout.",
+  },
+  "Gousset": {
+    scene: "Son grand-père sortait sa montre du gousset d'un geste lent, regardait l'heure, et annonçait qu'on était en retard.",
+    origine: "De gousse, peut-être pour la forme. Le gousset était d'abord la pièce d'armure sous l'aisselle, puis une petite poche. On dit encore « avoir le gousset bien garni ».",
+  },
+  "Guérite": {
+    scene: "Devant le palais, le garde est resté immobile dans sa guérite pendant que les touristes prenaient des photos à vingt centimètres de son nez.",
+    origine: "Mot ancien, sans doute lié à l'idée de se garer, de se mettre à l'abri. La guérite protège la sentinelle de la pluie et du vent.",
+  },
+  "Fripier": {
+    scene: "Chez le fripier de la rue, elle a trouvé un perfecto en cuir des années 80 pour quinze euros. Il lui va comme s'il avait été fait pour elle.",
+    origine: "De friper, « froisser, user ». La friperie vend des vêtements déjà portés ; le mot est revenu à la mode avec la seconde main.",
+  },
+  "Layette": {
+    scene: "Sa sœur attend son premier bébé. Toute la famille a passé l'après-midi à plier la layette : des bodies minuscules, des chaussons, des bonnets.",
+    origine: "De laie, ancien mot pour « boîte, coffre ». La layette était d'abord le petit coffre où l'on rangeait le linge du nouveau-né.",
+  },
+  "Morlingue": {
+    scene: "Au moment de payer, il a fouillé toutes ses poches : plus de morlingue. Il l'avait oublié sur le comptoir du bar d'avant.",
+    origine: "Mot d'argot du 19ᵉ siècle, d'origine discutée. Il désigne le porte-monnaie, puis le portefeuille.",
+  },
+  "Mornifle": {
+    scene: "Dans le vieux film de gangsters, le caïd parle de la mornifle à récupérer, puis colle une mornifle à celui qui l'a perdue.",
+    origine: "Mot d'argot ancien, d'origine discutée. Il a deux sens : la gifle, et la monnaie. Les deux se donnent du plat de la main.",
+  },
+  "Moine bourru": {
+    scene: "Chez Hugo, la taverne où vont boire l'étudiant et le capitaine porte un nom à faire peur : le Moine bourru. Ça n'empêche personne d'y entrer.",
+    origine: "Fantôme de la tradition parisienne, vêtu de bure (d'où bourru), qui courait les rues la nuit pour effrayer les passants. Les parents l'invoquaient pour faire rentrer les enfants.",
+  },
+  "Parisis": {
+    scene: "Chez Hugo, l'étudiant compte et recompte ses deniers parisis. Il en manque toujours pour la taverne.",
+    origine: "Du latin Parisii, le peuple gaulois qui a donné son nom à Paris. La monnaie parisis était frappée à Paris et valait un quart de plus que celle de Tours, dite tournois.",
+  },
+  "Haudriette": {
+    scene: "Chez Hugo, l'étudiant prétend qu'il veut deux florins pour la layette d'une pauvre haudriette. Son frère lui fait remarquer que les religieuses n'ont pas de bébés.",
+    origine: "Du nom d'Étienne Haudry, bourgeois de Paris et proche du roi Saint Louis selon la tradition, qui fonda un hospice tenu par des femmes pieuses : les Haudriettes.",
+  },
+  "Marmot": {
+    scene: "Le dimanche, la maison de sa grand-mère se remplit de marmots qui courent partout. Elle dit que c'est le seul bruit qu'elle supporte.",
+    origine: "Peut-être de marmotter, « marmonner », ou de marmouset. Le mot s'emploie avec tendresse ou agacement selon le jour.",
+  },
+  "Brodequin": {
+    scene: "Chez Hugo, l'étudiant montre ses brodequins percés : la semelle tire la langue. Il demande si l'on a jamais vu cothurne plus tragique.",
+    origine: "Mot ancien, apparenté à l'espagnol borceguí. Au théâtre antique, le brodequin était la chaussure basse des comédiens, le cothurne celle des tragédiens.",
+  },
+  "Marmouset": {
+    scene: "Sur la façade de la vieille église, un petit marmouset grimace sous une gouttière. Les enfants s'amusent à lui faire des grimaces en retour.",
+    origine: "Mot ancien d'origine discutée. On appelait aussi marmousets les jeunes conseillers du roi Charles VI, que les grands seigneurs méprisaient.",
+  },
+  "Stoïque": {
+    scene: "Elle s'est cassé le poignet au ski et est restée stoïque jusqu'à l'hôpital. C'est en sortant du plâtre qu'elle a pleuré.",
+    origine: "Des stoïciens, philosophes grecs qui se réunissaient sous un portique d'Athènes, la stoa. Ils enseignaient à supporter ce qu'on ne peut pas changer.",
+  },
+  "Écu": {
+    scene: "Chez Hugo, l'étudiant hésite : s'il va voir son frère, il attrapera un sermon. Mais peut-être aussi un écu. Le sermon est sûr, l'écu est douteux.",
+    origine: "Du latin scutum, « bouclier ». L'écu était le bouclier du chevalier ; on a ensuite appelé ainsi les pièces de monnaie qui portaient un bouclier armorié.",
+  },
+  "Cens": {
+    scene: "Au 19ᵉ siècle, son ancêtre paysan n'avait pas le droit de voter : il ne payait pas assez d'impôt pour atteindre le cens.",
+    origine: "Du latin census, le recensement des citoyens et de leurs biens à Rome. Le cens fut une redevance due au seigneur, puis le seuil d'impôt pour voter, d'où « suffrage censitaire ».",
+  },
+  "Savoir d'où l'on vient": {
+    scene: "À trente ans, il est allé voir le village de ses grands-parents pour la première fois. « Pour savoir où l'on va, il faut savoir d'où l'on vient », lui a dit sa mère.",
+    origine: "Proverbe très répandu, attribué à plusieurs auteurs sans source sûre. Il rappelle que connaître son histoire aide à choisir son chemin.",
+  },
 };
