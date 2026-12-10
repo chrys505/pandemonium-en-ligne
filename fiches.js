@@ -10687,4 +10687,453 @@ const fiches = {
     scene: "Trouver un appart à Paris en septembre, c'est la galère : quarante personnes à chaque visite, et un dossier qu'on recopie le soir jusqu'à minuit.",
     origine: "La galère était un navire de guerre à rames, où ramaient les condamnés, les « galériens ». Chez Molière, dans Les Fourberies de Scapin, Géronte répète : « Que diable allait-il faire dans cette galère ? »",
   },
+  // Série 33 : note du 2026-12-10 (lectures de Jung ; Notre-Dame de Paris, Hugo ; expressions)
+  "Je puis": {
+    scene: "Au téléphone avec la banque, il s'est surpris à dire « je puis vous assurer que ce virement est bien parti ». Son colocataire a levé un sourcil.",
+    origine: "Ancienne forme du verbe pouvoir, qui a survécu dans la langue soutenue. Dans la question, elle reste obligatoire : on dit « puis-je ? », jamais « peux-je ? ».",
+  },
+  "Teigne": {
+    scene: "Son pull préféré était criblé de petits trous : une teigne s'était installée dans l'armoire. Et sa voisine, une vraie teigne, lui a reproché de secouer le pull par la fenêtre.",
+    origine: "Du latin « tinea », ver, mite. Le mot désigne la larve qui ronge la laine, une maladie du cuir chevelu, puis, au figuré, quelqu'un de hargneux qui ne lâche rien.",
+  },
+  "Autant que faire se peut": {
+    scene: "Le médecin lui a conseillé d'éviter le sucre autant que faire se peut. Elle a hoché la tête en pensant au gâteau d'anniversaire du lendemain.",
+    origine: "Tournure ancienne où « se pouvoir » veut dire « être possible » : autant que faire (la chose) est possible. On la garde telle quelle, comme un bloc.",
+  },
+  "Privat-docent": {
+    scene: "Avant de devenir célèbre, le jeune médecin donnait ses cours comme privat-docent : un amphithéâtre presque vide, quelques étudiants curieux, et l'envie d'en faire plus.",
+    origine: "De l'allemand « Privatdozent », enseignant privé. Dans les universités allemandes et suisses, il avait le droit d'enseigner sans être professeur titulaire. Jung l'a été à Zurich avant de renoncer à ce poste.",
+  },
+  "Tabler sur": {
+    scene: "Pour le pique-nique, ils tablaient sur vingt personnes. Il en est venu quarante, et les sandwiches ont été coupés en deux, puis en quatre.",
+    origine: "Au départ, un terme du jeu de tables, l'ancêtre du trictrac : « tabler », c'était poser ses pions sur la table et compter ses coups. D'où l'idée de compter sur quelque chose.",
+  },
+  "Sub specie aeternitatis": {
+    scene: "Il ruminait encore sa dispute de la veille. Son amie lui a dit : « Regarde ça sub specie aeternitatis : dans cent ans, qui s'en souviendra ? » Il a ri, et c'était déjà moins lourd.",
+    origine: "Formule latine du philosophe Spinoza, dans son Éthique : comprendre les choses du point de vue de l'éternité, et non de notre petit moment présent.",
+  },
+  "Chaire": {
+    scene: "Dans la vieille église du village, la chaire en bois sculpté domine encore la nef. Plus personne n'y monte, mais les enfants rêvent d'y grimper pour faire un discours.",
+    origine: "Du latin « cathedra », siège. On parle de la chaire du prédicateur et de la chaire du professeur. La cathédrale est l'église où se trouve le siège de l'évêque, et « chaise » est le même mot qui a changé de forme.",
+  },
+  "Mandala": {
+    scene: "Chaque matin, avant d'ouvrir ses mails, elle colorie un mandala pendant dix minutes. Les cercles se remplissent, et sa tête se vide.",
+    origine: "Du sanskrit « mandala », cercle. Dans l'hindouisme et le bouddhisme, c'est une image du cosmos. Jung en a dessiné presque chaque jour pendant une période de sa vie : il y voyait une image du Soi, du centre de la personne.",
+  },
+  "Propension": {
+    scene: "Il a une propension à tout remettre au lendemain. Sa déclaration d'impôts l'attend depuis trois semaines, rangée bien en vue, sous une pile de magazines.",
+    origine: "Du latin « propensio », penchant, de « propendere », pencher en avant. Une propension, c'est une pente naturelle sur laquelle on glisse facilement.",
+  },
+  "Utilitarisme": {
+    scene: "En cours de philo, le prof a posé le dilemme : sacrifier une personne pour en sauver cinq ? Les utilitaristes de la classe ont levé la main tout de suite.",
+    origine: "Doctrine des philosophes anglais Jeremy Bentham et John Stuart Mill : une action est bonne si elle produit le plus grand bonheur pour le plus grand nombre. Au sens courant, le mot vise aussi un esprit qui ne voit que l'utile.",
+  },
+  "Journellement": {
+    scene: "La boulangère voit journellement les mêmes visages : la dame au chien à sept heures, l'étudiant pressé à huit heures, le monsieur aux croissants à neuf heures.",
+    origine: "De « journel », ancien adjectif qui voulait dire quotidien, tiré de « jour ». Le mot est un peu soutenu ; à l'oral, on dit plutôt « tous les jours ».",
+  },
+  "Sente": {
+    scene: "Derrière la maison de ses grands-parents, une sente descend à travers les ronces jusqu'à la rivière. Ils l'appelaient le chemin secret.",
+    origine: "Du latin « semita », petit chemin. Le mot « sentier » en vient aussi. La sente est encore plus étroite : on y passe un par un.",
+  },
+  "Individuation": {
+    scene: "À quarante ans, elle a quitté son poste à la banque pour devenir céramiste. Sa psy parle d'individuation ; sa mère, de crise. Elle, elle dit simplement qu'elle se sent enfin elle-même.",
+    origine: "Du latin « individuus », qui ne peut pas être divisé. Chez Jung, l'individuation est le chemin d'une vie : intégrer ses parts inconscientes pour devenir un être entier, unique.",
+  },
+  "Circumambulation": {
+    scene: "Au temple, les pèlerins faisaient lentement le tour du stupa, toujours dans le même sens, en murmurant une prière. Elle les a suivis, sans connaître les mots, juste le rythme.",
+    origine: "Du latin « circum », autour, et « ambulare », marcher. Beaucoup de religions tournent autour d'un lieu sacré. Jung reprenait l'image : on ne va pas droit au centre de soi, on en fait le tour, en se rapprochant.",
+  },
+  "Magnolia": {
+    scene: "Chaque printemps, le magnolia de la cour fleurit avant même d'avoir des feuilles. Pendant dix jours, tout l'immeuble descend prendre des photos.",
+    origine: "Nommé au XVIIIᵉ siècle par le botaniste Charles Plumier en l'honneur de Pierre Magnol, directeur du jardin botanique de Montpellier.",
+  },
+  "Salutaire": {
+    scene: "Sa chute à vélo a été salutaire : depuis, il porte un casque, il ralentit dans les descentes et il ne regarde plus son téléphone en roulant.",
+    origine: "Du latin « salutaris », de « salus », la santé, le salut. Ce qui est salutaire fait du bien, même quand ça ne fait pas plaisir sur le moment.",
+  },
+  "À proprement parler": {
+    scene: "« Ce n'est pas, à proprement parler, un restaurant », a-t-il prévenu. C'était une cuisine au fond d'une cour, quatre tables et une grand-mère aux fourneaux. Le meilleur repas de leur séjour.",
+    origine: "Littéralement : en parlant de façon propre, c'est-à-dire exacte. La formule sert à corriger un mot trop large ou trop vague.",
+  },
+  "Actus gratiae": {
+    scene: "Après des semaines de blocage, l'idée de son roman lui est venue sous la douche, entière, évidente. Elle n'a rien fait pour la mériter : un actus gratiae, disait-elle en riant.",
+    origine: "Latin : acte de grâce. En théologie, la grâce est un don que l'on reçoit sans l'avoir gagné. Jung parlait ainsi des intuitions qui surgissent d'elles-mêmes.",
+  },
+  "Prendre son essor": {
+    scene: "Sa petite boutique en ligne de bougies a pris son essor le jour où une influenceuse en a montré une dans une vidéo. Trois cents commandes en une nuit.",
+    origine: "« Essor » vient du vieux verbe « essorer », qui voulait dire exposer à l'air, s'élancer dans l'air. L'essor, c'est d'abord l'envol d'un oiseau, puis le développement de toute chose.",
+  },
+  "Ultérieur": {
+    scene: "La réunion a été reportée à une date ultérieure. Tout le monde a compris : jamais.",
+    origine: "Du latin « ulterior », qui est au-delà, plus loin. Son contraire est « antérieur », qui vient avant.",
+  },
+  "Genèse": {
+    scene: "Dans les bonus du film, le réalisateur raconte la genèse de son histoire : un fait divers lu dans un train, griffonné sur un ticket, puis dix ans de réécriture.",
+    origine: "Du grec « genesis », naissance, origine. La Genèse est le premier livre de la Bible, celui qui raconte la création du monde.",
+  },
+  "Tributaire": {
+    scene: "Son humeur est tributaire de la météo : grand soleil, elle chante ; ciel gris, elle se recouche après le réveil.",
+    origine: "Du latin « tributum », l'impôt. Un peuple tributaire payait un tribut à un autre, donc il en dépendait. Une rivière tributaire se jette dans une autre.",
+  },
+  "Néoplatonisme": {
+    scene: "En lisant Jung, il tombe sans cesse sur le néoplatonisme. Il a fini par acheter un petit livre sur Plotin, qu'il lit dans le métro, en soulignant au crayon.",
+    origine: "Courant né au IIIᵉ siècle autour de Plotin. Pour lui, tout émane de l'Un, comme la lumière d'une source, et l'âme cherche à y remonter. Il a beaucoup inspiré la mystique chrétienne et l'alchimie.",
+  },
+  "Indigence": {
+    scene: "Le dossier était d'une indigence rare : trois pages, dont une de titre. Le professeur l'a rendu avec un seul mot dans la marge : « Et ? »",
+    origine: "Du latin « indigentia », besoin, de « indigere », manquer. L'indigence est la grande pauvreté ; au figuré, la pauvreté d'une idée ou d'un travail.",
+  },
+  "Thalamus": {
+    scene: "En cours de biologie, la prof a comparé le thalamus à un standard téléphonique : tout ce qu'on voit, entend ou touche y passe avant d'arriver au cortex.",
+    origine: "Du grec « thalamos », chambre, chambre nuptiale. Les anatomistes ont donné ce nom à cette zone cachée au cœur du cerveau, comme une pièce intérieure.",
+  },
+  "Essorillement": {
+    scene: "Au musée de la Justice, une vitrine présentait les châtiments d'autrefois. Devant le panneau sur l'essorillement, un enfant s'est bouché les oreilles, par réflexe.",
+    origine: "De « oreille » : essoriller, c'est couper les oreilles. On l'infligeait jadis aux voleurs et aux criminels, et on le faisait aussi à certains chiens.",
+  },
+  "Moellon": {
+    scene: "En rénovant la vieille grange, ils ont gratté l'enduit et découvert les moellons : des pierres irrégulières, posées à la main il y a deux siècles.",
+    origine: "Mot d'origine incertaine. Le moellon est une pierre à peine taillée, qu'on noie dans le mortier pour monter un mur, contrairement à la pierre de taille, bien équarrie.",
+  },
+  "À contrecœur": {
+    scene: "Il a prêté sa console à son petit cousin à contrecœur, en répétant trois fois de ne pas toucher à sa sauvegarde.",
+    origine: "Le contrecœur est d'abord le fond d'une cheminée. Au figuré, agir à contrecœur, c'est agir contre son cœur, contre son envie.",
+  },
+  "Chiourme": {
+    scene: "Dans le film, on entend la chiourme avant de la voir : le claquement des rames, les chaînes, le cri du garde-chiourme qui donne la cadence.",
+    origine: "De l'italien « ciurma », équipage de rameurs, qui viendrait du grec « keleusma », le chant qui rythmait les coups de rame. Le garde-chiourme surveillait les forçats.",
+  },
+  "Ardillon": {
+    scene: "L'ardillon de sa ceinture s'est cassé au mariage de sa cousine. Il a passé la soirée à remonter discrètement son pantalon.",
+    origine: "Mot ancien d'origine incertaine. L'ardillon est la petite pointe qui entre dans le trou de la ceinture ; c'est aussi la pointe recourbée d'un hameçon.",
+  },
+  "Ballotter": {
+    scene: "Ballotté entre deux offres d'emploi, il a fait un tableau des avantages, puis un deuxième, puis il a tiré à pile ou face.",
+    origine: "De « ballotte », une petite balle. Ballotter, c'est être lancé d'un côté à l'autre comme une balle, au gré des vagues ou des décisions des autres.",
+  },
+  "Calleux": {
+    scene: "Après six mois de guitare, il montrait fièrement ses doigts calleux : la corne au bout des doigts, la preuve qu'il s'entraînait vraiment.",
+    origine: "Du latin « callosus », de « callum », la peau durcie. Dans le cerveau, le corps calleux est le pont de fibres qui relie les deux moitiés.",
+  },
+  "Livrée": {
+    scene: "À l'entrée du grand hôtel, un portier en livrée bordeaux et boutons dorés lui a ouvert la porte. Il s'est senti, pour une minute, dans un film d'époque.",
+    origine: "Du verbe « livrer » : la livrée, c'était à l'origine les vêtements livrés par le seigneur à ses gens. On parle aussi de la livrée d'un animal, son pelage ou son plumage.",
+  },
+  "Tourmenteur juré": {
+    scene: "Au chapitre du pilori, Hugo fait monter un personnage sinistre : le tourmenteur juré, celui dont le métier officiel est de faire souffrir.",
+    origine: "« Tourmenteur » vient de « tourment », la torture. « Juré » signifie qu'il avait prêté serment pour exercer cette charge, au service de la justice du roi.",
+  },
+  "Colonne torse": {
+    scene: "À Saint-Pierre de Rome, elle a levé les yeux vers le baldaquin du Bernin : quatre immenses colonnes torses en bronze, qui semblent tourner vers le ciel.",
+    origine: "« Torse » vient du latin « torquere », tordre. On l'appelle aussi colonne salomonique, car on croyait que le temple de Salomon en avait de semblables.",
+  },
+  "Taon": {
+    scene: "Au bord de la rivière, un taon lui a piqué le mollet. Il a sauté si haut que toute la famille en rit encore.",
+    origine: "Du latin « tabanus ». Seule la femelle pique, pour se nourrir de sang. Le mot se prononce « ton », comme le « ton » d'une voix.",
+  },
+  "Lanière": {
+    scene: "Les lanières de ses sandales lui ont laissé des marques blanches sur les pieds bronzés : un souvenir de vacances en forme de quadrillage.",
+    origine: "De l'ancien français « lasne », courroie. Une lanière est une bande longue et étroite de cuir ou de tissu, qui sert à attacher, à porter ou à fouetter.",
+  },
+  "Roidir": {
+    scene: "Chez Hugo, les muscles de Quasimodo « se roidissent » sous les coups. Elle a relu la phrase deux fois : ce vieux mot rendait la scène encore plus raide.",
+    origine: "Forme ancienne de « raidir », de « roide », ancienne forme de « raide ». Au XVIIᵉ siècle, le son « oi » se prononçait souvent « è », d'où la forme moderne.",
+  },
+  "Prévôté": {
+    scene: "En visitant le vieux quartier, le guide a montré une façade : « Ici siégeait la prévôté. On y jugeait les voleurs du marché. »",
+    origine: "De « prévôt », du latin « praepositus », celui qui est placé devant, le chef. Le prévôt rendait la justice au nom du roi ou d'un seigneur ; la prévôté, c'est sa charge et son tribunal.",
+  },
+  "Flagellation": {
+    scene: "Au musée, devant le tableau de la Flagellation du Christ, le guide a fait remarquer la lumière : tout le drame se joue dans le contraste entre l'ombre et le clair.",
+    origine: "Du latin « flagellum », petit fouet. La flagellation était un châtiment public. Au figuré, on parle d'autoflagellation quand on se reproche tout sans cesse.",
+  },
+  "Pagne": {
+    scene: "Pour la fête costumée sur le thème de la préhistoire, il est venu en pagne de fausse fourrure. En plein mois de janvier.",
+    origine: "De l'espagnol « paño », pièce d'étoffe, du latin « pannus », morceau de tissu. On retrouve la même racine dans « panneau » et « pan ».",
+  },
+  "Bonnet carré": {
+    scene: "Chez Hugo, la foule se moque des « bonnets carrés » et de leur jargon. Elle a compris en lisant la note : il parle des magistrats et des gens de loi.",
+    origine: "Le bonnet carré était la coiffe des docteurs, des clercs et des magistrats. Hugo s'en sert pour désigner ces gens de justice qui parlent latin pour dire des choses simples.",
+  },
+  "Picador": {
+    scene: "Dans le roman qu'il lisait, le picador s'avance sur son cheval caparaçonné, la longue pique en avant. Hugo compare ainsi le peuple qui tourmente Quasimodo à une arène.",
+    origine: "De l'espagnol « picar », piquer. Dans la corrida, le picador est le cavalier qui affaiblit le taureau avec sa pique, avant l'entrée des banderilleros.",
+  },
+  "Banderille": {
+    scene: "Hugo compare les injures lancées à Quasimodo à des banderilles : chaque moquerie se plante et s'ajoute à la précédente.",
+    origine: "De l'espagnol « banderilla », petite bannière, à cause des rubans de couleur qui l'ornent. On la plante dans le cou du taureau pendant la corrida.",
+  },
+  "Pantelant": {
+    scene: "Il est arrivé au sommet de la tour Eiffel à pied, pantelant, rouge, le cœur battant à tout rompre. Elle l'attendait en haut, sortie de l'ascenseur.",
+    origine: "Du verbe ancien « panteler », haleter, qui serait lié à « pantois ». Un être pantelant respire par saccades, épuisé, ou bouleversé par une émotion.",
+  },
+  "Faire la moue": {
+    scene: "Quand le serveur a annoncé qu'il n'y avait plus de tiramisu, elle a fait la moue. Il est revenu cinq minutes plus tard avec la dernière part, trouvée en cuisine.",
+    origine: "Mot ancien d'origine germanique, qui désignait la grimace qu'on fait avec les lèvres. La moue dit la bouderie, le dédain ou le doute.",
+  },
+  "Périphrase": {
+    scene: "Au lieu de dire Paris, l'animateur répétait « la Ville lumière ». Au bout de la troisième périphrase, tout le monde avait compris qu'il avait un texte à placer.",
+    origine: "Du grec « periphrasis », de « peri », autour, et « phrasis », la manière de dire : on tourne autour du mot. Hugo appelle ainsi le soleil « le grand-duc des chandelles ».",
+  },
+  "Briguer": {
+    scene: "Elle brigue le poste de déléguée de classe depuis la sixième. Cette année, elle a fait des affiches, des badges et même un petit discours filmé.",
+    origine: "De « brigue », manœuvre pour obtenir quelque chose, venu de l'italien « briga », querelle, tracas. Briguer, c'est chercher à obtenir avec ardeur, parfois par intrigue.",
+  },
+  "Arbalétrier": {
+    scene: "Dans le jeu vidéo, il a posté ses arbalétriers sur les remparts. Le château a tenu trois vagues d'assaut avant de tomber.",
+    origine: "De « arbalète », du latin « arcuballista », arc et machine de jet. Plus lente que l'arc, l'arbalète était plus puissante et demandait moins d'entraînement.",
+  },
+  "Rinceau": {
+    scene: "En levant les yeux dans l'église, elle a remarqué les rinceaux peints au plafond : des feuilles d'acanthe qui s'enroulent sans fin, comme une vigne en or.",
+    origine: "Du latin populaire « ramusculus », petit rameau. Le rinceau est un ornement de feuillages enroulés, très présent dans l'art romain et à la Renaissance.",
+  },
+  "Solive": {
+    scene: "En arrachant le faux plafond, ils ont découvert les solives anciennes, en chêne, noircies par le temps. Ils ont décidé de les laisser apparentes.",
+    origine: "De « sole », pièce de bois posée à plat, du latin « solum », le sol. Les solives soutiennent le plancher, posées en parallèle entre les grosses poutres.",
+  },
+  "Bahut": {
+    scene: "Dans le grenier de sa grand-mère, un vieux bahut en bois sculpté contenait tout : des lettres, des dentelles, un uniforme d'écolier. Le même qu'elle portait au bahut, disait-elle.",
+    origine: "Le bahut était d'abord un coffre de voyage, puis un buffet. Au XIXᵉ siècle, les élèves l'ont pris pour désigner leur lycée, par dérision.",
+  },
+  "Chatoyer": {
+    scene: "Sous les lumières du bar, sa robe de paillettes chatoyait à chaque mouvement : bleu, puis vert, puis violet.",
+    origine: "De « chat » : chatoyer, c'est briller comme l'œil d'un chat, avec des reflets qui changent selon l'angle. On parle aussi d'un style chatoyant, riche et coloré.",
+  },
+  "Banneret": {
+    scene: "Dans le roman historique, le chevalier banneret plante sa bannière carrée dans le sol, et ses hommes viennent se ranger derrière lui.",
+    origine: "De « bannière ». Le chevalier banneret était assez puissant pour lever ses propres troupes et les mener sous sa bannière, contrairement au simple chevalier.",
+  },
+  "Bravache": {
+    scene: "Sur le parking, il jouait les bravaches : « Même pas peur. » Puis une guêpe s'est posée sur son bras, et il a couru jusqu'à la voiture.",
+    origine: "De l'italien « bravaccio », mauvais brave, de « bravo », courageux. Le bravache fait du bruit pour paraître courageux, sans l'être vraiment.",
+  },
+  "Physionomiste": {
+    scene: "Le physionomiste de la boîte de nuit l'a reconnu d'un regard : « Toi, tu étais là samedi, et tu as cassé un verre. » Il est rentré chez lui.",
+    origine: "De « physionomie », du grec « physis », la nature, et « gnômôn », celui qui connaît : celui qui sait lire les visages. À l'entrée des boîtes, c'est le videur qui choisit qui entre.",
+  },
+  "Fourbir": {
+    scene: "La veille du débat, elle fourbissait ses arguments sur des fiches, avec des chiffres et des exemples, pour ne rien laisser au hasard.",
+    origine: "D'un mot germanique qui voulait dire nettoyer. Fourbir une arme, c'était l'astiquer jusqu'à la faire briller. « Fourbir ses armes » veut dire se préparer à la lutte.",
+  },
+  "Accordée": {
+    scene: "Dans la pièce de théâtre, le vieux marchand présente son accordée à toute la ville. Le public sait déjà qu'elle en aime un autre.",
+    origine: "Participe du verbe « accorder » : la jeune fille dont on a accordé la main. Le mot est vieilli ; on dit aujourd'hui fiancée.",
+  },
+  "Incunable": {
+    scene: "À la bibliothèque, on lui a montré un incunable sous verre : une page imprimée en 1480, aux lettres noires et rouges, encore aussi nettes qu'au premier jour.",
+    origine: "Du latin « incunabula », les langes, le berceau. Les incunables sont les livres nés au berceau de l'imprimerie, avant 1501.",
+  },
+  "Seigneurial": {
+    scene: "Le gîte était une ancienne demeure seigneuriale : une cheminée où l'on tenait debout, des fenêtres à meneaux et une table pour vingt personnes.",
+    origine: "De « seigneur », du latin « senior », plus âgé. Le seigneurial est ce qui appartient au seigneur, ou ce qui en a la grandeur.",
+  },
+  "Solve et coagula": {
+    scene: "Après sa rupture, elle avait tout démonté : sa routine, ses amis, sa ville. Puis tout s'était recomposé autrement. Solve et coagula, disait-elle, en citant les alchimistes.",
+    origine: "Devise latine des alchimistes : dissous, puis coagule. Il faut défaire la matière pour la recomposer sous une forme plus noble. Jung y voyait une image de la transformation intérieure.",
+  },
+  "Tenir en haleine": {
+    scene: "La série l'a tenu en haleine jusqu'à trois heures du matin. Chaque épisode finissait sur une question, et il appuyait sur « suivant ».",
+    origine: "L'haleine est le souffle. Tenir quelqu'un en haleine, c'est le garder dans l'attente, le souffle suspendu, sans lui laisser le temps de respirer.",
+  },
+  "Opus magnum": {
+    scene: "L'écrivain travaillait depuis vingt ans à son opus magnum : une trilogie de deux mille pages, dont personne n'avait lu une ligne.",
+    origine: "Latin : la grande œuvre. Pour les alchimistes, c'était le Grand Œuvre, la transformation de la matière en or ou en pierre philosophale. On parle aussi du « magnum opus » d'un artiste, son chef-d'œuvre.",
+  },
+  "Épiméthée": {
+    scene: "Prométhée avait prévenu son frère : n'accepte aucun cadeau des dieux. Épiméthée a pourtant épousé Pandore, et la jarre s'est ouverte.",
+    origine: "En grec, Prométhée est « celui qui réfléchit avant », Épiméthée « celui qui réfléchit après ». Le poète suisse Carl Spitteler en a tiré un poème, que Jung commente dans Types psychologiques.",
+  },
+  "Tao": {
+    scene: "Sur la tasse de son oncle, un petit texte du Tao Te King : « Le voyage de mille lieues commence par un pas. » Il le lit chaque matin, avant le café.",
+    origine: "Du chinois « dao », la voie, le chemin. Dans le taoïsme, attribué au sage Lao-tseu, le Tao est le principe qui fait couler toute chose, qu'on ne peut pas définir.",
+  },
+  "Libido": {
+    scene: "Dans son livre sur Jung, il souligne un passage : la libido n'est pas seulement sexuelle, c'est l'énergie de la vie, celle qui pousse à créer, à aimer, à chercher.",
+    origine: "Latin : désir, envie. Chez Freud, c'est l'énergie de la pulsion sexuelle. Jung l'a élargie à toute l'énergie psychique, et c'est une des raisons de leur rupture.",
+  },
+  "Surmoi": {
+    scene: "Devant la troisième part de pizza, son surmoi lui parlait avec la voix de sa mère : « Tu vas avoir mal au ventre. » Elle a pris la part quand même.",
+    origine: "Traduction de l'allemand « Über-Ich », le moi d'au-dessus, chez Freud. C'est la voix intérieure qui juge et interdit, formée par les règles reçues dans l'enfance.",
+  },
+  "Assidûment": {
+    scene: "Il a suivi assidûment ses cours d'espagnol pendant un an, sans en manquer un seul. À Séville, il a commandé ses tapas sans hésiter.",
+    origine: "De « assidu », du latin « assiduus », qui est assis auprès, qui reste là. Faire une chose assidûment, c'est y revenir avec régularité et application.",
+  },
+  "Paracelse": {
+    scene: "Sur un mur de la pharmacie, une vieille gravure de Paracelse, la main sur le pommeau de son épée. Le pharmacien raconte qu'il est le père de la toxicologie.",
+    origine: "Médecin et alchimiste suisse (1493-1541), de son vrai nom Theophrastus von Hohenheim. On lui doit cette idée : c'est la dose qui fait le poison. Jung lui a consacré plusieurs études.",
+  },
+  "Trinité": {
+    scene: "En visitant la chapelle, elle a remarqué le triangle peint au plafond, avec un œil au milieu. Le guide a expliqué : c'est un symbole de la Trinité.",
+    origine: "Du latin « trinitas », de « trini », trois à la fois. Le dogme de la Trinité affirme un seul Dieu en trois personnes. Jung s'est demandé ce que deviendrait ce symbole s'il avait quatre termes.",
+  },
+  "Hypnagogique": {
+    scene: "Juste avant de s'endormir, il voit parfois des visages, des paysages, des couleurs qui défilent. Son ami lui a appris le mot : des images hypnagogiques.",
+    origine: "Du grec « hupnos », le sommeil, et « agôgos », qui conduit : ce qui mène au sommeil. Le moment inverse, celui du réveil, s'appelle hypnopompique.",
+  },
+  "Anthropos": {
+    scene: "Dans le texte gnostique qu'il lisait, l'Anthropos est l'Homme de lumière tombé dans la matière. Il a pensé que c'était une belle image de chacun de nous.",
+    origine: "Mot grec qui veut dire homme, être humain. On le retrouve dans « anthropologie ». Chez les gnostiques et chez Jung, l'Anthropos est l'Homme primordial, image de l'être humain complet.",
+  },
+  "Adjoindre": {
+    scene: "Pour le déménagement, le chef d'équipe lui a adjoint deux costauds et un diable. Le piano est monté au cinquième en vingt minutes.",
+    origine: "Du latin « adjungere », joindre à. On le retrouve dans « adjoint », celui qu'on associe à un autre pour l'aider, comme l'adjoint au maire.",
+  },
+  "Ichtyologie": {
+    scene: "Passionné d'ichtyologie, son voisin a transformé son salon en aquarium géant. Il connaît le nom latin de chacun de ses quarante poissons.",
+    origine: "Du grec « ikhthus », poisson, et « logos », étude. Les premiers chrétiens dessinaient un poisson, « ikhthus », dont les lettres formaient en grec les initiales de Jésus-Christ, Fils de Dieu, Sauveur.",
+  },
+  "Ostentatoire": {
+    scene: "Il est venu au barbecue en voiture de sport, montre en or et lunettes de marque. Un luxe si ostentatoire que tout le monde a parlé de la voiture, et personne de lui.",
+    origine: "Du latin « ostentare », montrer avec insistance, faire étalage. Ce qui est ostentatoire est fait pour être vu.",
+  },
+  "Thériomorphe": {
+    scene: "Au musée égyptien, l'enfant comptait les dieux thériomorphes : Anubis à tête de chacal, Horus à tête de faucon, Sobek à tête de crocodile.",
+    origine: "Du grec « thêrion », bête sauvage, et « morphê », forme. Les dieux, les esprits ou les symboles de rêve prennent souvent une forme animale ; Jung y voyait la part instinctive de la psyché.",
+  },
+  "Eunuque": {
+    scene: "Dans la série historique, l'eunuque du palais en sait plus que tous les ministres : il écoute, se tait, et tire les fils dans l'ombre.",
+    origine: "Du grec « eunoukhos », de « eunê », le lit, et « ekhein », garder : le gardien de la chambre. Dans les cours anciennes, les eunuques servaient souvent de conseillers.",
+  },
+  "Aiôn": {
+    scene: "Sur la couverture du livre de Jung, un seul mot : Aiôn. Elle a cherché ce qu'il voulait dire, et s'est retrouvée à lire sur l'ère du Poisson et le symbole du Christ.",
+    origine: "Mot grec qui veut dire l'éternité, mais aussi la durée d'une vie, une ère. Il a donné « éon ». Jung en a fait le titre d'un livre en 1951.",
+  },
+  "Escompter": {
+    scene: "Il escomptait une augmentation après son excellent bilan. Il a reçu une plante verte et une carte de remerciements.",
+    origine: "De l'italien « scontare », décompter. En banque, escompter un effet, c'est avancer l'argent avant son échéance contre une retenue. Au sens courant, c'est compter sur quelque chose d'avance.",
+  },
+  "Flanqué de": {
+    scene: "Il est arrivé à la soirée flanqué de ses deux petits frères, que ses parents l'avaient obligé à emmener.",
+    origine: "De « flanc », le côté. Flanquer, c'était d'abord défendre les côtés d'une armée ou d'un château. Être flanqué de quelqu'un, c'est l'avoir à ses côtés, souvent malgré soi.",
+  },
+  "Bigrement": {
+    scene: "« C'est bigrement bon », a dit le grand-père en goûtant le gâteau de son petit-fils. C'était le plus beau compliment qu'il savait faire.",
+    origine: "De « bigre », juron adouci qui remplace « bougre ». C'est un mot familier mais pas grossier, un peu vieillot et plein de charme.",
+  },
+  "Borné": {
+    scene: "Il refusait de goûter quoi que ce soit de vert. Sa sœur le traitait de borné ; il répondait qu'il avait des principes.",
+    origine: "De « borne », la pierre qui marque une limite. Un esprit borné est enfermé dans des limites étroites, sans voir au-delà.",
+  },
+  "Se rebiffer": {
+    scene: "Après des années à tout accepter, elle s'est rebiffée le jour où son chef lui a demandé de travailler le jour de Noël.",
+    origine: "Mot d'origine incertaine, peut-être une onomatopée qui imite le mouvement brusque de quelqu'un qui se redresse. Se rebiffer, c'est refuser de se laisser faire.",
+  },
+  "Byzantinisme": {
+    scene: "La réunion du syndic a duré deux heures sur la couleur des boîtes aux lettres. Du pur byzantinisme, a soupiré sa voisine en partant.",
+    origine: "De Byzance, l'ancienne Constantinople. Selon une légende, ses théologiens discutaient du sexe des anges pendant que les Turcs assiégeaient la ville, en 1453. D'où les « querelles byzantines ».",
+  },
+  "Tathagata": {
+    scene: "En lisant le texte bouddhiste, elle s'est arrêtée sur ce titre étrange du Bouddha : le Tathagata. Le mot lui est resté dans la tête toute la journée.",
+    origine: "Mot du sanskrit et du pali, qui peut se lire « ainsi venu » ou « ainsi allé ». C'est le nom que le Bouddha se donne lui-même : celui qui est passé de l'autre côté.",
+  },
+  "Mysterium conjunctionis": {
+    scene: "Dans son carnet, il a recopié le titre du dernier grand livre de Jung, Mysterium conjunctionis, et dessous : le chaud et le froid, le jour et la nuit, le masculin et le féminin.",
+    origine: "Latin : le mystère de la conjonction. Pour les alchimistes, l'union des contraires, souvent représentée par le mariage du roi et de la reine. Jung y voyait le cœur de l'individuation.",
+  },
+  "Aere perennius": {
+    scene: "Sur la tombe du poète, une simple inscription : Aere perennius. Elle a compris plus tard : il disait que ses vers dureraient plus longtemps que le bronze.",
+    origine: "Latin : plus durable que l'airain. Le poète Horace l'écrit dans ses Odes : « J'ai achevé un monument plus durable que l'airain. » Il parlait de son œuvre.",
+  },
+  "Hurluberlu": {
+    scene: "Au marché, un hurluberlu en cape et chapeau haut de forme vendait des savons en récitant des poèmes. Il a tout vendu avant midi.",
+    origine: "Mot d'origine incertaine, attesté depuis le XVIᵉ siècle. Sa sonorité bondissante va bien avec ce qu'il désigne.",
+  },
+  "Libre arbitre": {
+    scene: "Devant le rayon des céréales, trente-sept boîtes. Il s'est demandé si c'était cela, le libre arbitre, et il a pris les mêmes que d'habitude.",
+    origine: "Du latin « liberum arbitrium », le libre jugement. Les philosophes et les théologiens se disputent depuis des siècles : choisissons-nous vraiment, ou sommes-nous déterminés ?",
+  },
+  "Hiatus": {
+    scene: "Entre les deux saisons de sa série préférée, il y a eu un hiatus de trois ans. Elle avait oublié le nom de la moitié des personnages.",
+    origine: "Du latin « hiatus », ouverture, bâillement. En grammaire, c'est la rencontre de deux voyelles, comme dans « il a été ». Au figuré, une coupure, un décalage.",
+  },
+  "Chtonien": {
+    scene: "En visitant la grotte, le guide a éteint les lampes. Dans le noir total, avec le bruit de l'eau, tout le monde a senti quelque chose de chtonien.",
+    origine: "Du grec « khthôn », la terre. Les dieux chtoniens sont ceux du monde souterrain, comme Hadès ou Perséphone. Jung parle de l'esprit chtonien : la part sombre, terrestre et instinctive.",
+  },
+  "Loggia": {
+    scene: "Leur appartement à Florence avait une petite loggia couverte. Ils y prenaient le petit déjeuner en regardant les toits de tuiles.",
+    origine: "Mot italien, de la même famille que « loge ». À Florence, la Loggia dei Lanzi, sur la place de la Seigneurie, abrite des statues sous ses arcades.",
+  },
+  "S'empêtrer": {
+    scene: "En voulant expliquer pourquoi il était en retard, il s'est empêtré dans trois excuses différentes. Elle a fini par rire et lui a dit : « Dis juste que tu as oublié. »",
+    origine: "Du latin populaire « impastoriare », entraver un animal au pâturage. S'empêtrer, c'est se prendre les pieds dans les liens, puis dans ses propres mots.",
+  },
+  "Hellénique": {
+    scene: "Sur le ferry vers les Cyclades, il a vu le drapeau bleu et blanc flotter avec l'inscription « République hellénique ». Il a enfin compris d'où venait le mot.",
+    origine: "Les Grecs s'appellent eux-mêmes les Hellènes, et leur pays l'Hellade. Le mot « Grecs » vient des Romains. L'époque hellénistique est celle qui suit Alexandre le Grand.",
+  },
+  "Psychagogue": {
+    scene: "Pour lui, son prof de philo de terminale avait été un vrai psychagogue : pas seulement un professeur, quelqu'un qui l'avait conduit vers lui-même.",
+    origine: "Du grec « psukhê », l'âme, et « agôgos », qui conduit. Dans l'Antiquité, Hermès guidait les âmes des morts. Le mot désigne celui qui guide les âmes, ou l'esprit de quelqu'un.",
+  },
+  "Méphistophélique": {
+    scene: "Il a annoncé la fin de la partie avec un sourire méphistophélique : il gardait depuis le début la carte qui faisait perdre tout le monde.",
+    origine: "De Méphistophélès, le diable à qui Faust vend son âme, dans la légende puis chez Goethe. Un sourire méphistophélique est malicieux, rusé, un peu inquiétant.",
+  },
+  "Anthroparion": {
+    scene: "En lisant Jung, elle découvre l'anthroparion : un petit homme de plomb qui apparaît en rêve à l'alchimiste Zosime. Elle en a fait un dessin dans son carnet.",
+    origine: "Du grec « anthrôpos », homme, avec un suffixe qui veut dire petit. Zosime de Panopolis, alchimiste grec, en parle dans ses visions. Jung y voyait des figures de transformation.",
+  },
+  "Homoncule": {
+    scene: "Dans le deuxième Faust de Goethe, l'assistant Wagner fabrique un homoncule dans une fiole de verre. Le petit être parle, brille, et veut vivre pour de bon.",
+    origine: "Du latin « homunculus », petit homme. Des alchimistes, dont on dit Paracelse, prétendaient pouvoir créer un petit être humain en laboratoire. En neurologie, l'homoncule est aussi une carte du corps dans le cerveau.",
+  },
+  "Dactyle": {
+    scene: "En cours de latin, le prof tapait le rythme du vers sur la table : une longue, deux brèves. « Ça, c'est un dactyle, comme les trois os de votre doigt. »",
+    origine: "Du grec « daktulos », doigt : une phalange longue, puis deux courtes. Dans la mythologie, les Dactyles étaient des génies forgerons du mont Ida, souvent comparés à des nains.",
+  },
+  "Gnome": {
+    scene: "Son voisin collectionne les gnomes de jardin. Il y en a quarante, dont un en tenue de plongée, au bord de la mare.",
+    origine: "Le mot a été popularisé par Paracelse au XVIᵉ siècle pour désigner les esprits de la terre, comme les ondines pour l'eau et les sylphes pour l'air.",
+  },
+  "Mercurius": {
+    scene: "Dans le livre de Jung, Mercurius est partout : métal, esprit, serpent, enfant, vieillard. Il a fini par noter : c'est tout ce qui change.",
+    origine: "Latin : Mercure, le dieu messager. Pour les alchimistes, c'était à la fois le métal liquide et l'esprit de la transformation. Jung lui a consacré un essai.",
+  },
+  "Instamment": {
+    scene: "Le message de sa mère disait : « Je te prie instamment de rappeler ta grand-mère pour son anniversaire. » Il a appelé dans la minute.",
+    origine: "De « instant », au sens ancien de pressant, du latin « instare », presser, insister. Demander instamment, c'est demander avec insistance.",
+  },
+  "À couper au couteau": {
+    scene: "Quand son ex est entrée dans la salle, l'ambiance est devenue à couper au couteau. Même le DJ a baissé le son.",
+    origine: "L'image est celle d'une matière si épaisse qu'il faudrait un couteau pour la trancher. On le dit d'un brouillard, d'un accent, ou d'une tension.",
+  },
+  "Cohorte": {
+    scene: "La star est sortie de l'hôtel suivie d'une cohorte d'assistants, de gardes du corps et de photographes. Elle a juste voulu un café.",
+    origine: "Du latin « cohors », unité de l'armée romaine ; une légion en comptait dix. Au figuré, c'est un groupe nombreux qui suit quelqu'un.",
+  },
+  "Avant-coureur": {
+    scene: "Les premières hirondelles, signes avant-coureurs du printemps, sont arrivées sur les fils électriques. Sa grand-mère a rangé les gros pulls le jour même.",
+    origine: "Littéralement, celui qui court devant. L'avant-coureur était l'éclaireur d'une armée ; au figuré, c'est ce qui annonce ce qui vient.",
+  },
+  "N'en déplaise à": {
+    scene: "N'en déplaise à son frère, elle met de l'ananas sur sa pizza. Et elle le revendique.",
+    origine: "Formule ancienne de politesse : même si cela ne plaît pas à. Elle sert aujourd'hui à affirmer quelque chose avec un sourire, malgré les critiques.",
+  },
+  "Détracteur": {
+    scene: "Ses détracteurs disaient qu'il n'y arriverait jamais. À l'ouverture de sa boulangerie, il en a invité deux, et leur a offert le pain.",
+    origine: "Du latin « detrahere », tirer vers le bas, rabaisser. Le détracteur cherche à diminuer la valeur de quelqu'un ou de quelque chose.",
+  },
+  "Prescription": {
+    scene: "Elle a montré sa prescription au pharmacien. Le soir, devant un film de procès, elle a appris l'autre sens du mot : passé un certain délai, on ne peut plus poursuivre.",
+    origine: "Du latin « praescribere », écrire en tête, ordonner. Le médecin prescrit un traitement ; en droit, la prescription est le délai au-delà duquel une action en justice n'est plus possible.",
+  },
+  "S'écharper": {
+    scene: "Au repas de famille, les oncles se sont écharpés sur la meilleure façon de faire une raclette. La tante a sorti le fromage, et la paix est revenue.",
+    origine: "De l'ancien verbe « charpir », déchirer, carder la laine. Écharper, c'est mettre en pièces ; s'écharper, c'est se disputer comme si on allait se déchiqueter.",
+  },
+  "Au gré de": {
+    scene: "Ils ont voyagé au gré de leurs envies : pas de réservation, un train quand l'endroit leur plaisait moins, une semaine de plus quand ils l'aimaient.",
+    origine: "Du latin « gratum », ce qui plaît. « Au gré de » veut dire selon la volonté ou le caprice de. Une feuille flotte au gré du vent.",
+  },
+  "S'insurger": {
+    scene: "Quand le gérant a voulu supprimer la pause café, toute l'équipe s'est insurgée. La machine est restée.",
+    origine: "Du latin « insurgere », se lever contre. On le retrouve dans « insurrection ». S'insurger, c'est protester vivement, se dresser contre.",
+  },
+  "Briller de mille feux": {
+    scene: "Sous les projecteurs, la bague brillait de mille feux. Il a pris sa main, et elle a dit oui avant même qu'il pose la question.",
+    origine: "Les « feux » d'un diamant sont les éclats de couleur que produit la lumière en le traversant. Mille, pour dire un nombre infini.",
+  },
 };
