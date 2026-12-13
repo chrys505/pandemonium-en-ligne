@@ -11457,4 +11457,357 @@ const fiches = {
     scene: "À trente ans, il est allé voir le village de ses grands-parents pour la première fois. « Pour savoir où l'on va, il faut savoir d'où l'on vient », lui a dit sa mère.",
     origine: "Proverbe très répandu, attribué à plusieurs auteurs sans source sûre. Il rappelle que connaître son histoire aide à choisir son chemin.",
   },
+  // Série 35 : note du 2026-12-13 (lectures de Jung ; Notre-Dame de Paris, Hugo ; argot ; expressions)
+  "Pallier": {
+    scene: "Il manquait deux serveurs ce soir-là. Le patron a pallié l'absence en passant lui-même les plats, tablier noué à la va-vite.",
+    origine: "Du latin pallium, « manteau » : pallier, c'était d'abord couvrir, cacher sous un manteau. Le verbe se construit sans « à » : on pallie un manque. Et le palier, avec un seul l, c'est celui de l'escalier.",
+  },
+  "Pesanteur": {
+    scene: "Après le repas de famille, une pesanteur s'est installée dans le salon : tout le monde somnolait, personne n'osait parler d'héritage.",
+    origine: "De peser. Nietzsche parlait de « l'esprit de pesanteur » : tout ce qui alourdit l'élan, le conformisme, la masse qui suit sans réfléchir.",
+  },
+  "Argutie": {
+    scene: "Pour ne pas rembourser, l'assurance s'est réfugiée dans des arguties sur la définition exacte du mot « inondation ».",
+    origine: "Du latin argutia, « finesse, subtilité ». Le mot a glissé vers la subtilité de trop, celle qui sert à noyer le poisson.",
+  },
+  "Clapotis": {
+    scene: "La nuit sur le bateau, il ne dormait pas : le clapotis contre la coque l'apaisait trop pour qu'il ait envie de fermer les yeux.",
+    origine: "De clapoter, mot qui imite le bruit de l'eau, comme clapper. Le clapotis est un bruit doux, celui des petites vagues qui se cognent.",
+  },
+  "Batelier": {
+    scene: "Sur le lac, le vieux batelier racontait les mêmes légendes à chaque traversée. Les touristes croyaient qu'il les inventait le matin même.",
+    origine: "De bateau. Le batelier conduit les bateaux sur les rivières ; dans la mythologie, Charon est le batelier qui fait passer les morts.",
+  },
+  "Strophe": {
+    scene: "Elle a récité la première strophe du poème sans hésiter, puis s'est arrêtée net à la deuxième. Toute la classe a retenu son souffle.",
+    origine: "Du grec strophê, « action de tourner » : dans le théâtre grec, le chœur dansait une strophe dans un sens, puis l'antistrophe dans l'autre.",
+  },
+  "Ciseler": {
+    scene: "Le bijoutier a passé deux jours à ciseler la bague de ses grands-parents pour y faire apparaître leurs initiales. Elle n'a jamais été aussi belle.",
+    origine: "De ciseau. Ciseler, c'est travailler au ciseau, très finement. Au figuré, on parle d'une phrase ciselée, travaillée jusqu'au moindre mot.",
+  },
+  "Cabire": {
+    scene: "Dans ses souvenirs, Jung raconte qu'il sculpta sur une pierre un petit personnage encapuchonné, sorte de cabire ou de Télesphore. Un dieu minuscule, mais tenace.",
+    origine: "Du grec Kabeiroi, nom de divinités mystérieuses honorées dans des cultes secrets, notamment dans l'île de Samothrace. On les représentait souvent sous forme de nains.",
+  },
+  "Télesphore": {
+    scene: "Sur la pierre qu'il fit graver près de sa maison au bord du lac, Jung représenta Télesphore, le petit dieu encapuchonné qui accompagne le dieu de la médecine.",
+    origine: "Du grec telesphoros, « qui mène à l'achèvement ». Compagnon d'Asclépios, on le représentait comme un enfant en capuchon ; il présidait à la convalescence.",
+  },
+  "Héraclite": {
+    scene: "Elle est revenue dans la ville de son enfance et n'a rien reconnu. Elle a pensé à Héraclite : on ne se baigne jamais deux fois dans le même fleuve.",
+    origine: "Philosophe grec du 6ᵉ siècle avant notre ère, né à Éphèse. Pour lui, tout est mouvement et changement. On ne connaît sa pensée que par des fragments cités par d'autres.",
+  },
+  "Présocratique": {
+    scene: "En cours de philo, il a découvert les présocratiques : des penseurs qui cherchaient de quoi est fait le monde, l'eau, le feu, l'air, bien avant Socrate.",
+    origine: "De pré-, « avant », et Socrate. Le mot regroupe les premiers philosophes grecs. Leurs livres sont perdus ; il ne reste que des fragments.",
+  },
+  "Disharmonie": {
+    scene: "Dans la salle d'attente, la disharmonie était parfaite : un bébé qui hurle, une radio qui grésille, et un monsieur qui sifflote faux.",
+    origine: "De dis-, qui marque le contraire, et harmonie, du grec harmonia, « assemblage, accord ».",
+  },
+  "Pâturage": {
+    scene: "Tout l'été, les vaches montent aux pâturages d'altitude. Le jour de la descente, le village entier sort pour les voir passer, fleuries.",
+    origine: "De pâture, du latin pastura, de pascere, « faire paître ». C'est la même famille que pasteur, le berger.",
+  },
+  "Ermite": {
+    scene: "Depuis qu'il télétravaille dans sa maison de campagne, ses amis l'appellent l'ermite. Il ne les dément pas.",
+    origine: "Du grec erêmitês, « qui vit dans le désert », de erêmos, « désert ». Les premiers ermites chrétiens se retiraient dans les déserts d'Égypte.",
+  },
+  "Mercenaire": {
+    scene: "Chez Jung, des files de mercenaires suisses partent se battre à la solde de l'étranger. Pendant des siècles, ce fut l'un des métiers du pays.",
+    origine: "Du latin mercenarius, de merces, « salaire ». Le mercenaire se bat pour qui le paie, pas pour son pays.",
+  },
+  "À la solde de": {
+    scene: "Sur les réseaux, on l'accusait d'être à la solde d'une marque. Il a fini par publier ses relevés de compte pour prouver le contraire.",
+    origine: "La solde est la paie du soldat, de l'italien soldo, une pièce de monnaie. Le mot soldat vient de la même racine : celui qui touche une solde.",
+  },
+  "Joyeuseté": {
+    scene: "Embouteillage, pluie battante et clim en panne : « encore une des joyeusetés du lundi matin », a soupiré la conductrice.",
+    origine: "De joyeux. Le mot désignait une plaisanterie ; aujourd'hui, on l'emploie souvent par ironie pour une chose pénible.",
+  },
+  "En bonne et due forme": {
+    scene: "Il voulait juste partir. Son patron a exigé une lettre de démission en bonne et due forme, datée, signée, envoyée en recommandé.",
+    origine: "Expression de juriste : un acte est en bonne forme quand il respecte les règles, et en due forme quand il est fait comme il se doit.",
+  },
+  "Salve": {
+    scene: "À la fin du concert, une salve d'applaudissements a éclaté. Le pianiste, timide, a salué trois fois en rougissant.",
+    origine: "Du latin salve, « salut ! » : la salve était d'abord une série de coups de canon tirés pour saluer quelqu'un.",
+  },
+  "Dextre": {
+    scene: "Chez Jung, le phénix est peint au plafond comme animal héraldique, placé à la dextre de l'écu. Le blason a son propre vocabulaire.",
+    origine: "Du latin dexter, « droit ». En héraldique, la dextre est la droite de celui qui porte le bouclier, donc la gauche pour celui qui le regarde. Son contraire est senestre.",
+  },
+  "Rosicrucien": {
+    scene: "Au marché aux livres, il a trouvé un vieux traité rosicrucien plein de symboles : une rose posée sur une croix, des cercles, des étoiles.",
+    origine: "Du latin rosa, « rose », et crux, « croix ». La Rose-Croix est un mouvement mystique né au 17ᵉ siècle de textes anonymes qui parlaient d'une fraternité secrète.",
+  },
+  "Dionysiaque": {
+    scene: "La fête a pris un tour dionysiaque vers deux heures du matin : tout le monde dansait sur les tables, même le cousin d'habitude si sage.",
+    origine: "De Dionysos, dieu grec du vin et de l'ivresse. Nietzsche opposait le dionysiaque, élan vital et démesure, à l'apollinien, l'ordre et la mesure.",
+  },
+  "Palatin": {
+    scene: "Chez Jung, un de ses ancêtres était médecin à la cour, au service d'un prince. Les titres palatins sentaient le château et la cour.",
+    origine: "Du latin palatium, le palais, du nom du mont Palatin à Rome, où vivaient les empereurs. Le palais de la bouche a reçu le même nom, par image.",
+  },
+  "Bisaïeul": {
+    scene: "Dans le grenier, elle a trouvé la montre de son bisaïeul, arrêtée à onze heures dix. Personne ne sait depuis quand.",
+    origine: "De bis, « deux fois », et aïeul, « grand-parent » : le grand-parent au second degré, l'arrière-grand-père.",
+  },
+  "Pharmacologie": {
+    scene: "En deuxième année de pharma, elle a découvert la pharmacologie : pourquoi un cachet agit, combien de temps, et ce qui se passe si on en prend trop.",
+    origine: "Du grec pharmakon, qui voulait dire à la fois remède et poison, et logos, « étude ». Tout est une question de dose.",
+  },
+  "Le cas échéant": {
+    scene: "« Prévenez-moi si vous êtes en retard et, le cas échéant, commencez sans moi. » Elle est arrivée la première.",
+    origine: "De échoir, « arriver par hasard, tomber » : si le cas échoit, s'il se présente.",
+  },
+  "Spectre politique": {
+    scene: "À table, toute la famille couvrait le spectre politique, de l'oncle très à gauche à la tante très à droite. Le dessert a mis tout le monde d'accord.",
+    origine: "Le spectre est d'abord la décomposition de la lumière en couleurs, de l'arc-en-ciel au prisme. Par image, on range les opinions comme des couleurs, d'un bout à l'autre.",
+  },
+  "Introspection": {
+    scene: "Après sa rupture, il a passé un mois d'introspection, avec un carnet : il voulait comprendre ce qu'il répétait sans s'en rendre compte.",
+    origine: "Du latin introspicere, « regarder à l'intérieur ». L'introspection, c'est observer ses propres pensées comme on regarderait par une fenêtre.",
+  },
+  "Prophétiser": {
+    scene: "Son grand-père prophétisait la fin du monde à chaque nouvelle technologie. Il a fini par adorer son téléphone.",
+    origine: "De prophète, du grec prophêtês, « celui qui parle à la place de », c'est-à-dire au nom d'un dieu.",
+  },
+  "Inflation": {
+    scene: "Au supermarché, elle a comparé son ticket à celui de l'an dernier : même panier, vingt euros de plus. L'inflation, en vrai.",
+    origine: "Du latin inflare, « gonfler ». Chez Jung, l'inflation du moi, c'est quand on se gonfle au point de se prendre pour plus grand que soi.",
+  },
+  "Négateur": {
+    scene: "Chez Goethe, Méphistophélès se présente comme l'esprit qui toujours nie. Jung voyait en lui l'ombre de Faust, sa part négatrice.",
+    origine: "Du latin negator, « celui qui nie », de negare, « dire non ».",
+  },
+  "Ancestral": {
+    scene: "Dans le village de sa mère, on fait encore le pain selon une recette ancestrale, au feu de bois, une fois par semaine.",
+    origine: "De ancêtre, du latin antecessor, « celui qui marche devant ». L'ancestral vient de ceux qui nous ont précédés.",
+  },
+  "Pénitence": {
+    scene: "Il avait oublié l'anniversaire de sa sœur. Pour pénitence, il a cuisiné tout le repas de Noël, vaisselle comprise.",
+    origine: "Du latin paenitentia, « regret, repentir ». Dans la religion, c'est la peine qu'on accomplit pour réparer une faute.",
+  },
+  "Tant bien que mal": {
+    scene: "Sans notice, ils ont monté l'armoire tant bien que mal. Il reste trois vis dans le sachet, mais elle tient debout.",
+    origine: "Expression ancienne qui associe les deux contraires : autant bien que mal, c'est-à-dire ni bien ni mal, avec difficulté.",
+  },
+  "Placidité": {
+    scene: "Le chien a regardé le chat lui voler sa gamelle avec une placidité totale. Ses maîtres hésitent entre la sagesse et la paresse.",
+    origine: "Du latin placidus, « paisible », de placere, « plaire ». Le placide ne se laisse pas troubler.",
+  },
+  "Apathie": {
+    scene: "Après des semaines de surmenage, elle est tombée dans une apathie étrange : même ses séries préférées ne lui faisaient plus rien.",
+    origine: "Du grec apatheia, « absence de passion ». Pour les stoïciens, c'était un idéal de calme ; aujourd'hui, c'est un manque d'énergie.",
+  },
+  "Mauresque": {
+    scene: "À Séville, il est resté une heure dans un patio mauresque, à regarder les mosaïques et à écouter la fontaine.",
+    origine: "De Maure, nom donné aux habitants musulmans d'Afrique du Nord et d'Espagne au Moyen Âge, du latin Maurus.",
+  },
+  "Martin-pêcheur": {
+    scene: "Au bord de la rivière, un éclair bleu a filé au ras de l'eau. « Un martin-pêcheur ! », a chuchoté sa fille. Ils sont restés immobiles dix minutes.",
+    origine: "Martin est un prénom, donné par jeu à plusieurs oiseaux. Celui-ci plonge comme une flèche pour attraper les petits poissons.",
+  },
+  "Punique": {
+    scene: "Au lycée, il a appris les guerres puniques : Rome contre Carthage, et Hannibal qui traverse les Alpes avec ses éléphants.",
+    origine: "Du latin punicus, « phénicien » : Carthage avait été fondée par des Phéniciens. Les Romains parlaient de « foi punique » pour dire trahison.",
+  },
+  "Drogman": {
+    scene: "Chez Jung, en Afrique du Nord, il voyage avec un drogman qui lui traduit ce que disent les gens. Il comprend vite que tout ne se traduit pas.",
+    origine: "De l'arabe tarjumān, « interprète ». Le mot truchement, celui qui traduit, vient de la même racine.",
+  },
+  "À rebours": {
+    scene: "Il a lu le livre à rebours, en commençant par la fin. Il dit que ça gâche tout, sauf le suspense de savoir comment on en arrive là.",
+    origine: "De l'ancien rebours, « contraire, revers ». C'est aussi le titre d'un roman de Huysmans, à propos d'un homme qui vit à contre-courant de son époque.",
+  },
+  "Discordant": {
+    scene: "Les témoignages étaient discordants : l'un voyait une voiture rouge, l'autre un scooter bleu. Le policier a soupiré.",
+    origine: "Du latin discordare, « être en désaccord », de cor, cordis, « cœur » : des cœurs qui ne battent pas ensemble.",
+  },
+  "Houe": {
+    scene: "Sa grand-mère retournait le potager à la houe chaque printemps. À quatre-vingts ans, elle refusait toujours le motoculteur.",
+    origine: "Mot d'origine germanique. La houe est l'un des plus vieux outils agricoles, avant même la charrue.",
+  },
+  "Muezzin": {
+    scene: "À l'aube, à Istanbul, l'appel du muezzin l'a réveillé. Il est resté à la fenêtre, à écouter les voix qui se répondaient d'un minaret à l'autre.",
+    origine: "De l'arabe mu'adhdhin, « celui qui appelle » à la prière. L'appel lui-même se dit adhan.",
+  },
+  "Fanatique": {
+    scene: "Supporter fanatique, il a refusé d'aller au mariage de son meilleur ami parce qu'il tombait un soir de match.",
+    origine: "Du latin fanaticus, « inspiré, en transe », de fanum, « temple » : celui que le dieu du temple a saisi au point de perdre la raison.",
+  },
+  "Calomel": {
+    scene: "Chez Jung, en Tunisie, il attrape une infection intestinale et se soigne en quelques jours avec de l'eau de riz et du calomel, comme on faisait à l'époque.",
+    origine: "Ancien médicament à base de chlorure de mercure, utilisé comme purgatif pendant des siècles. On l'a abandonné à cause de sa toxicité.",
+  },
+  "Casbah": {
+    scene: "Dans la casbah d'Alger, les ruelles montent, tournent et se perdent. Sans un gamin du quartier pour la guider, elle n'aurait jamais retrouvé son hôtel.",
+    origine: "De l'arabe qaṣaba, « citadelle ». Le mot désigne la forteresse d'une ville, puis le vieux quartier serré qui l'entoure.",
+  },
+  "Éphèbe": {
+    scene: "« Ton éphèbe est arrivé », a soufflé sa coloc en voyant entrer le nouveau voisin, grand, bronzé, un bouquet à la main.",
+    origine: "Du grec ephêbos, « qui arrive à la jeunesse ». À Athènes, les éphèbes étaient les jeunes gens qui faisaient leur service.",
+  },
+  "Burnous": {
+    scene: "Chez Jung, dans une oasis, un jeune homme en burnous blanc passe à cheval, presque royal. Le voyageur ne l'oublie pas.",
+    origine: "De l'arabe burnus. Ce grand manteau de laine à capuche, sans manches, protège aussi bien du froid des nuits que du soleil du désert.",
+  },
+  "Ouïghour": {
+    scene: "Chez Jung, il reconnaît une écriture qu'il a vue sur des fragments anciens retrouvés en Asie centrale. Il passe des heures à la contempler.",
+    origine: "Les Ouïghours sont un peuple turcophone d'Asie centrale. Leur ancienne écriture a donné naissance à l'écriture mongole traditionnelle.",
+  },
+  "Regimber": {
+    scene: "Quand on lui a demandé de travailler un dimanche de plus, elle a regimbé. Pour la première fois, son patron a cédé.",
+    origine: "Mot ancien, d'origine discutée. Il se disait d'abord d'un cheval qui rue au lieu d'avancer, puis de quelqu'un qui refuse d'obéir.",
+  },
+  "Diffus": {
+    scene: "Depuis le matin, il ressentait une angoisse diffuse, sans pouvoir dire de quoi. Le soir, il a compris : il avait oublié l'anniversaire de sa mère.",
+    origine: "Du latin diffusus, « répandu », de diffundere, « verser de tous côtés ». Ce qui est diffus n'a pas de contour net.",
+  },
+  "Horde": {
+    scene: "À la sortie de l'école, une horde d'enfants a envahi la boulangerie. La boulangère a sorti son plateau de bonbons en soupirant.",
+    origine: "Du turc et mongol ordu, « camp ». La Horde d'or était l'empire mongol qui domina la Russie pendant deux siècles.",
+  },
+  "Écusson": {
+    scene: "Sur la manche de son blouson, un écusson cousu par sa mère : celui de son premier club de foot. Il ne l'a jamais décousu.",
+    origine: "Diminutif de écu, le bouclier du chevalier. L'écusson est un petit écu portant des armoiries, puis tout badge cousu sur un vêtement.",
+  },
+  "Adobe": {
+    scene: "Au Nouveau-Mexique, elle a dormi dans une maison en adobe : murs épais, fraîche le jour, tiède la nuit.",
+    origine: "De l'espagnol adobe, venu de l'arabe at-tub, « la brique ». La brique de terre crue séchée au soleil est l'un des plus vieux matériaux de construction.",
+  },
+  "Équanimité": {
+    scene: "Son vol a été annulé, ses bagages perdus. Elle a tout accueilli avec une équanimité qui a sidéré l'agent de comptoir.",
+    origine: "Du latin aequanimitas, de aequus, « égal », et animus, « esprit » : garder l'esprit égal, quoi qu'il arrive.",
+  },
+  "À tâtons": {
+    scene: "Panne de courant en pleine nuit : il a cherché la lampe de poche à tâtons et s'est cogné trois fois dans la même table basse.",
+    origine: "De tâter, « toucher pour reconnaître ». Au figuré, on avance à tâtons quand on essaie sans être sûr.",
+  },
+  "Évasif": {
+    scene: "Quand elle lui a demandé où il était passé hier soir, sa réponse est restée évasive. Elle a compris qu'il préparait sa surprise.",
+    origine: "De évasion, du latin evadere, « sortir, s'échapper ». La réponse évasive s'échappe au lieu de répondre.",
+  },
+  "Aguerri": {
+    scene: "Après dix ans de service aux urgences, elle est aguerrie : plus rien ne la fait paniquer, sauf les araignées.",
+    origine: "De guerre : aguerrir, c'était d'abord habituer un soldat aux combats. Puis endurcir à toutes les difficultés.",
+  },
+  "Billevesée": {
+    scene: "« Trêve de billevesées ! » a lancé la prof quand la classe a commencé à débattre de l'existence des licornes. Le contrôle ne pouvait pas attendre.",
+    origine: "Mot ancien d'origine incertaine. Chez Hugo, on lance « trêve aux billevesées » pour couper court aux bavardages.",
+  },
+  "Estoc": {
+    scene: "Au cours d'escrime, le maître répète : « On frappe d'estoc et de taille », de la pointe et du tranchant. Les élèves miment, sans conviction.",
+    origine: "Mot d'origine germanique désignant la pointe de l'épée. Chez Hugo, un larron rôde « l'estoc au poing ».",
+  },
+  "Patenôtre": {
+    scene: "Sa grand-mère marmonnait des patenôtres en égrenant son chapelet pendant les orages. Les enfants trouvaient ça rassurant.",
+    origine: "Des premiers mots latins du Notre Père : Pater noster. À force d'être récitée, la prière a donné un mot pour tout marmonnement.",
+  },
+  "Soupe au lait": {
+    scene: "Son père est très soupe au lait : il s'emporte pour une place de parking, puis rit cinq minutes après comme si de rien n'était.",
+    origine: "Le lait qui chauffe monte d'un coup et déborde, puis retombe dès qu'on retire la casserole. Chez Hugo, une goutte d'eau froide suffit à faire retomber l'ébullition.",
+  },
+  "Taillade": {
+    scene: "Le pantalon s'est accroché à un barbelé. Résultat : une taillade de vingt centimètres et un retour à la maison très discret.",
+    origine: "De tailler. Chez Hugo, le capitaine propose de se découper « en taillades et boutonnières le pourpoint » : de se percer de coups d'épée.",
+  },
+  "Boutonnière": {
+    scene: "Le jour du mariage, le marié a refusé la cravate mais porté un brin de lavande à la boutonnière.",
+    origine: "De bouton. Chez Hugo, faire des boutonnières au pourpoint de quelqu'un, c'est le trouer à coups d'épée : de l'humour de soudard.",
+  },
+  "Savoir gré": {
+    scene: "« Je vous saurais gré de bien vouloir baisser la musique après vingt-deux heures. » Le mot du voisin était si poli qu'il en était menaçant.",
+    origine: "Du latin gratum, « ce qui est agréable ». Savoir gré, c'est garder une reconnaissance envers quelqu'un.",
+  },
+  "Escabelle": {
+    scene: "Chez Hugo, dans le bouge, un troupeau chancelant de tables et d'escabelles boiteuses. Personne ne s'assoit sans vérifier les pieds.",
+    origine: "Du latin scabellum, « petit banc ». Escabelle est la forme ancienne d'escabeau.",
+  },
+  "Bouge": {
+    scene: "L'appartement des annonces avait l'air charmant. En vrai, un bouge : moisissure au plafond, fenêtre qui ne ferme pas.",
+    origine: "Le mot désignait d'abord une petite pièce, un réduit. Il a pris le sens de logement misérable, puis de lieu mal famé.",
+  },
+  "Édredon": {
+    scene: "En hiver, chez sa grand-mère, on dormait sous un édredon si épais qu'on disparaissait dessous. Le matin, il fallait le chercher pour l'embrasser.",
+    origine: "De l'islandais æðardúnn, « duvet d'eider » : l'eider est un canard du Nord dont le duvet est très chaud.",
+  },
+  "Rapière": {
+    scene: "Au musée de l'Armée, il s'est arrêté devant une rapière du 16ᵉ siècle : une lame fine comme une aiguille, une garde dorée en spirales.",
+    origine: "Mot d'origine discutée. La rapière, longue et fine, servait aux coups de pointe dans les duels. Chez Hugo, le capitaine la dégaine en souriant.",
+  },
+  "Écarlate": {
+    scene: "Quand le prof a lu son poème d'amour à voix haute devant la classe, il est devenu écarlate jusqu'aux oreilles.",
+    origine: "Le mot désignait d'abord une étoffe de luxe, teinte d'un rouge éclatant. Chez Hugo, la jeune fille se redresse « écarlate comme une cerise ».",
+  },
+  "Conjoncture": {
+    scene: "« Ce n'est pas le moment, vu la conjoncture », a répondu le patron à sa demande d'augmentation. Elle a fini par démissionner.",
+    origine: "Du latin conjungere, « joindre ensemble » : la conjoncture, c'est l'ensemble des circonstances qui se rencontrent à un moment donné.",
+  },
+  "Polisson": {
+    scene: "Son neveu, un vrai polisson, avait caché le téléphone de tout le monde dans le congélateur. Il riait encore en le rendant.",
+    origine: "Mot d'origine discutée. Il désignait d'abord un vagabond, puis un enfant espiègle. Chez Hugo, « Jupiter n'est qu'un polisson ».",
+  },
+  "Sarrasin": {
+    scene: "En Bretagne, elle a commandé une galette de sarrasin. Le serveur lui a expliqué que ce « blé noir » n'est même pas un blé.",
+    origine: "Au Moyen Âge, les Sarrasins étaient les musulmans. On a donné leur nom à la céréale, peut-être pour la couleur sombre de son grain.",
+  },
+  "Se dépêtrer": {
+    scene: "Elle a promis à deux amis de passer la soirée avec chacun. Elle a mis une heure à se dépêtrer de ce double rendez-vous.",
+    origine: "Le contraire d'empêtrer, de l'ancien pastoire, l'entrave qu'on met aux pattes d'un cheval au pré. Se dépêtrer, c'est se libérer de l'entrave.",
+  },
+  "Voulgier": {
+    scene: "Chez Hugo, le capitaine énumère ses troupes à la bohémienne : voulgiers, cranequiniers, coulevriniers. Elle n'y comprend rien, mais elle écoute.",
+    origine: "De vouge, arme du Moyen Âge : une large lame tranchante fixée au bout d'une longue hampe. Le voulgier est le soldat qui la manie.",
+  },
+  "Cranequinier": {
+    scene: "Dans le jeu vidéo médiéval, il a recruté une troupe de cranequiniers. Ils mettaient un temps fou à recharger, mais ils ne rataient rien.",
+    origine: "De cranequin, une manivelle à engrenages qui servait à tendre la corde des arbalètes trop puissantes pour les bras.",
+  },
+  "Coulevrinier": {
+    scene: "Chez Hugo, parmi les soldats du roi, il y a des coulevriniers à main : les premiers soldats à porter une arme à feu.",
+    origine: "De coulevrine, ancienne arme à feu longue et fine, dont le nom vient de couleuvre, à cause de sa forme allongée.",
+  },
+  "Jaque": {
+    scene: "Au musée, une jaque du 15ᵉ siècle : des couches de toile cousues ensemble, épaisses comme un matelas. On imagine la chaleur en été.",
+    origine: "Mot ancien, d'origine discutée. Ce vêtement rembourré protégeait les soldats ; il a donné le mot jaquette.",
+  },
+  "Douve": {
+    scene: "Les enfants ont fait le tour du château en cherchant les crocodiles dans les douves. Ils n'ont trouvé que des canards.",
+    origine: "Du latin tardif doga, « récipient ». La douve est la planche courbe d'un tonneau ; le même mot désigne le fossé plein d'eau autour d'un château.",
+  },
+  "Poinçon": {
+    scene: "Avant d'acheter la bague d'occasion, elle a cherché le poinçon à la loupe : une petite tête d'aigle, la preuve que c'est de l'or.",
+    origine: "Du latin punctio, « piqûre ». L'outil pointu a donné son nom à la marque qu'on frappe sur l'or et l'argent. Chez Hugo, c'est aussi un ancien tonneau.",
+  },
+  "Effaroucher": {
+    scene: "Il voulait photographier le chevreuil, mais le déclic de l'appareil l'a effarouché. Il ne reste qu'une photo floue d'arrière-train.",
+    origine: "De farouche : rendre farouche, faire fuir. Au figuré, on effarouche quelqu'un de timide par des propos trop crus.",
+  },
+  "Sabouleux": {
+    scene: "Chez Hugo, à la Cour des miracles, on croise des sabouleux : de faux malades qui mâchent du savon pour écumer et attendrir les passants.",
+    origine: "Mot de l'argot ancien des mendiants, lié au savon qu'ils mâchaient pour faire mousser leur bouche et feindre une crise d'épilepsie.",
+  },
+  "Inexpugnable": {
+    scene: "Sa grand-mère avait une logique inexpugnable : « Si tu as froid, mets un pull. Si tu as chaud, enlève-le. » Impossible de discuter.",
+    origine: "Du latin inexpugnabilis, de expugnare, « prendre d'assaut ». Une forteresse inexpugnable résiste à tous les assauts ; chez Hugo, une pudeur aussi.",
+  },
+  "Becter": {
+    scene: "« On va becter où ce soir ? » Personne n'avait d'idée. Ils ont fini au kebab du coin, comme d'habitude.",
+    origine: "De bec, la bouche en argot. Becter, c'est manger, comme on dit aussi bouffer ou grailler.",
+  },
+  "Cachou": {
+    scene: "Son grand-père avait toujours une petite boîte de cachous dans la poche. Il en croquait un après le café, et en donnait un aux enfants en cachette.",
+    origine: "Du portugais cachu, venu d'une langue de l'Inde. C'est un extrait d'arbre au goût âpre, qu'on transforme en pastilles noires pour rafraîchir l'haleine.",
+  },
+  "Réflexe pavlovien": {
+    scene: "Dès que son téléphone vibre, il le sort de sa poche sans réfléchir. Réflexe pavlovien, dit sa copine en levant les yeux au ciel.",
+    origine: "Du savant russe Ivan Pavlov, qui montra qu'un chien habitué à recevoir à manger après un signal finissait par saliver au seul signal.",
+  },
+  "À la bonne heure": {
+    scene: "« J'ai rangé ma chambre sans qu'on me le demande. » Son père a levé les yeux de son journal : « À la bonne heure ! »",
+    origine: "D'abord « à la bonne heure », au bon moment, sous une bonne étoile. L'expression est devenue une façon d'approuver : voilà qui est bien.",
+  },
 };
