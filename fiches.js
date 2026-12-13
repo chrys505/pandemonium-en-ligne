@@ -11810,4 +11810,357 @@ const fiches = {
     scene: "« J'ai rangé ma chambre sans qu'on me le demande. » Son père a levé les yeux de son journal : « À la bonne heure ! »",
     origine: "D'abord « à la bonne heure », au bon moment, sous une bonne étoile. L'expression est devenue une façon d'approuver : voilà qui est bien.",
   },
+  // Série 36 : note du 2026-12-13, suite (Notre-Dame de Paris, Hugo ; expressions)
+  "Trublion": {
+    scene: "À chaque réunion de copropriété, c'est lui le trublion : il pose les questions qui fâchent, et tout le monde finit par lui donner raison.",
+    origine: "Mot inventé par Anatole France à la fin du 19ᵉ siècle, d'après troubler. Il visait des agitateurs politiques de son temps.",
+  },
+  "Tomber sous le sens": {
+    scene: "« Si tu pars trois semaines, tu coupes l'eau. — Ça tombe sous le sens ! » Il l'a oublié quand même.",
+    origine: "Ce qui tombe sous les sens se voit ou se touche directement. L'expression s'est mise au singulier : c'est si évident qu'il suffit d'un seul sens pour le saisir.",
+  },
+  "Psychomoteur": {
+    scene: "À trois ans, son fils avait du mal à tenir un crayon. La psychomotricienne lui a appris à jouer avec des pâtes à modeler ; six mois après, il dessinait des dinosaures.",
+    origine: "De psycho-, « l'esprit », et moteur, « le mouvement ». Le mot rappelle que bouger, c'est aussi penser : le cerveau et le corps apprennent ensemble.",
+  },
+  "Butin": {
+    scene: "Après trois heures de vide-grenier, maigre butin : une théière ébréchée et un vinyle sans pochette. Elle est rentrée ravie.",
+    origine: "Du moyen bas allemand bûte, « partage » : le butin, c'était d'abord ce que les soldats se partageaient après la victoire.",
+  },
+  "Déchaîner les passions": {
+    scene: "Il a juste demandé si l'ananas avait sa place sur une pizza. Le repas a été coupé en deux camps pendant une heure : la question déchaîne les passions.",
+    origine: "Les passions sont comparées à des bêtes enchaînées : il suffit d'un sujet sensible pour les libérer d'un coup.",
+  },
+  "À la régulière": {
+    scene: "« Je t'ai battu à la régulière, sans tricher ! » Son petit frère a quand même réclamé une revanche au baby-foot.",
+    origine: "De régulier, « conforme à la règle ». L'expression vient du langage familier des joueurs et des bagarreurs : un combat loyal, sans coup bas.",
+  },
+  "Ondoyant": {
+    scene: "Depuis le train, il regardait les champs de blé ondoyants sous le vent, comme une mer dorée.",
+    origine: "De onde, « vague ». Montaigne a écrit que l'homme est « un sujet merveilleusement vain, divers et ondoyant » : toujours changeant.",
+  },
+  "Pertuisane": {
+    scene: "Chez Hugo, au tribunal, des gardes armés de pertuisanes encadrent l'accusée. Au-dessus de la foule, on ne voit que les fers qui brillent.",
+    origine: "De l'italien partigiana, « arme de partisan ». Cette longue lance à fer large était portée par les gardes et les soldats à pied.",
+  },
+  "Lods": {
+    scene: "Chez Hugo, un témoin se dit honnête homme parce qu'il paie exactement « rentes, lods et censives ». Pour l'époque, c'était un brevet de bonne conduite.",
+    origine: "Du latin laus, « approbation » : le seigneur devait approuver toute vente d'une terre de son fief, et il faisait payer cette approbation.",
+  },
+  "Censive": {
+    scene: "Dans les archives du village, elle a retrouvé la censive de ses ancêtres : un champ, une maison, et ce qu'ils devaient chaque année au seigneur.",
+    origine: "De cens, la redevance due au seigneur. La censive est la terre qui la doit, et par extension le droit lui-même.",
+  },
+  "Rouet": {
+    scene: "Au musée des arts populaires, une dame en costume faisait tourner un rouet. En dix minutes, un nuage de laine était devenu un fil régulier.",
+    origine: "Diminutif de roue. Dans les contes, c'est en se piquant au fuseau d'un rouet que la Belle au bois dormant s'endort pour cent ans.",
+  },
+  "Quenouille": {
+    scene: "Chez Hugo, une vieille femme raconte qu'elle filait sa quenouille quand le diable est passé. Le diable, dit-on, aime peigner les quenouilles des vieilles.",
+    origine: "Du latin populaire conucula. Une famille qui « tombe en quenouille » n'a plus que des filles pour hériter : autrefois, on le voyait comme une fin.",
+  },
+  "Outrageusement": {
+    scene: "Pour la soirée déguisée, il s'était outrageusement maquillé : paillettes jusqu'aux sourcils, rouge à lèvres doré. Il a gagné le concours.",
+    origine: "De outrage, « offense grave », de outre, « au-delà » : ce qui est outrageux va au-delà de la mesure.",
+  },
+  "Lugubre": {
+    scene: "Le vent hurlait dans la cheminée de la maison de vacances. Ses enfants ont décrété que c'était le bruit le plus lugubre du monde et ont dormi dans sa chambre.",
+    origine: "Du latin lugubris, de lugere, « être en deuil ». Ce qui est lugubre a la couleur et le son du deuil.",
+  },
+  "S'accointer": {
+    scene: "Chez Hugo, on soupçonne la bohémienne de s'être accointée avec le diable. Dans la bouche des juges, le mot sonne comme une accusation.",
+    origine: "Du latin populaire accognitare, « faire connaître ». Une accointance est une relation ; le mot a pris un parfum louche.",
+  },
+  "Natté": {
+    scene: "Sa fille est revenue de chez sa tante les cheveux nattés en dizaines de petites tresses. Elle a refusé de les défaire pendant un mois.",
+    origine: "De natte, d'abord un tapis de paille tressée, du latin tardif matta. Les cheveux nattés sont tressés comme les brins d'une natte.",
+  },
+  "Sequin": {
+    scene: "Chez Hugo, les cheveux de la bohémienne étaient pailletés de sequins. Au tribunal, ils tombent en désordre, sans éclat.",
+    origine: "De l'italien zecchino, pièce d'or de Venise, de zecca, « l'atelier de monnaie ». Les petites pièces cousues sur les vêtements ont donné le sens de paillette.",
+  },
+  "Sellette": {
+    scene: "Après deux défaites, l'entraîneur est sur la sellette. Les journalistes ont déjà commencé à citer des remplaçants.",
+    origine: "Petite selle, petit siège bas : au tribunal, l'accusé s'asseyait sur la sellette pour son dernier interrogatoire. Chez Hugo, la bohémienne y retombe sans voix.",
+  },
+  "Démérite": {
+    scene: "Perdre en finale contre plus fort que soi, ce n'est pas un démérite, a dit le coach. Les joueurs pleuraient quand même.",
+    origine: "De dé- et mérite. Le démérite, c'est ce qui fait perdre l'estime, le contraire du mérite.",
+  },
+  "Cotret": {
+    scene: "Chez Hugo, parmi les preuves du procès, on cite des bourrées de cotrets pris sur le port. La justice compte tout, même les fagots.",
+    origine: "Mot ancien d'origine discutée. Comme le cotret servait aussi de bâton, on disait « huile de cotret » pour une volée de coups.",
+  },
+  "Capitulaire": {
+    scene: "En cours d'histoire, elle a découvert les capitulaires de Charlemagne : des lois sur tout, jusqu'à la façon de tenir les potagers de ses domaines.",
+    origine: "Du latin capitulum, « petit chapitre » : ces ordonnances étaient divisées en chapitres. Le chapitre des chanoines a donné l'autre sens.",
+  },
+  "Maléfice": {
+    scene: "Le jour où il a cassé un miroir, il a raté son bus, perdu ses clés et renversé son café. Sa grand-mère a parlé de maléfice ; lui, de lundi.",
+    origine: "Du latin maleficium, « méfait », de male, « mal », et facere, « faire ». Le maléfice est un mal fait par magie.",
+  },
+  "De concert": {
+    scene: "Les deux sœurs ont décidé de concert d'offrir un voyage à leurs parents. Pour une fois, elles n'ont pas eu besoin d'en débattre pendant des semaines.",
+    origine: "De concert, « accord », de l'italien concerto. Agir de concert, c'est être accordés comme les musiciens d'un même orchestre.",
+  },
+  "Drôlesse": {
+    scene: "Chez Hugo, un magistrat pressé traite l'accusée de « fâcheuse et déplaisante drôlesse » : par sa faute, il n'a pas encore soupé.",
+    origine: "Féminin de drôle, qui voulait dire autrefois coquin, vaurien. Le féminin est resté méprisant, alors que drôle est devenu gentil.",
+  },
+  "Camard": {
+    scene: "Au musée, une tête de mort sculptée sourit de son nez camard. « La Camarde », comme on surnommait la mort.",
+    origine: "De camus, « au nez court et plat ». Comme un crâne n'a plus de nez, la mort a été surnommée la Camarde.",
+  },
+  "Braies": {
+    scene: "Dans la bande dessinée, les Gaulois portent tous des braies rayées. C'est l'un des rares détails historiquement justes.",
+    origine: "Du latin bracae, lui-même emprunté au gaulois. Les Romains, qui portaient des tuniques, trouvaient ce pantalon très barbare.",
+  },
+  "Bénignité": {
+    scene: "Chez Hugo, le bourreau serre le brodequin « avec son imperturbable bénignité ». La douceur du geste rend la scène encore plus terrible.",
+    origine: "Du latin benignus, « bienveillant ». Une tumeur bénigne est sans gravité ; la bénignité est la douceur, ici employée par cruelle ironie.",
+  },
+  "Agapes": {
+    scene: "Pour les quarante ans de son frère, la famille a organisé des agapes dignes d'un mariage : trois entrées, deux plats, et un gâteau à étages.",
+    origine: "Du grec agapê, « amour ». Les premiers chrétiens partageaient un repas fraternel appelé agape. Le mot désigne aujourd'hui un festin joyeux.",
+  },
+  "Acolyte": {
+    scene: "Le chef du gang est arrivé avec ses deux acolytes, toujours un pas derrière lui, comme dans les films.",
+    origine: "Du grec akolouthos, « qui suit ». À l'église, l'acolyte aide le prêtre à l'autel ; dans la vie, c'est le complice qui suit son chef.",
+  },
+  "Entracte": {
+    scene: "À l'entracte, elle a couru acheter une glace. Elle est revenue au moment où le rideau se levait, la glace à moitié fondue.",
+    origine: "De entre et acte. Chez Hugo, la foule attend la condamnation comme on attend la fin du dernier entracte au théâtre.",
+  },
+  "Réquisitions": {
+    scene: "Au procès, le procureur a pris ses réquisitions : cinq ans de prison. La salle a retenu son souffle en attendant la réponse de la défense.",
+    origine: "Du latin requisitio, « recherche, demande », de requirere, « réclamer ». Le procureur requiert, c'est-à-dire réclame une peine au nom de la société.",
+  },
+  "Pantomime": {
+    scene: "Au restaurant en Corée, sans un mot de coréen, il a commandé par pantomime : il a mimé une poule, puis un piment. Le plat était parfait.",
+    origine: "Du grec pantomimos, « qui imite tout ». À Rome, le pantomime était un acteur qui racontait toute une histoire par la danse et le geste.",
+  },
+  "Défenderesse": {
+    scene: "Dans le procès contre son ancien propriétaire, c'est elle qui était défenderesse. Elle a appris le mot le jour de l'audience.",
+    origine: "Féminin de défendeur, celui qui se défend dans un procès. Chez Hugo, l'avocat de la bohémienne l'appelle ainsi pour plaider.",
+  },
+  "Loi salique": {
+    scene: "Dans la série historique, deux princesses se disputent le trône. Un vieux conseiller brandit la loi salique : aucune femme ne régnera.",
+    origine: "Ancienne loi des Francs saliens. Bien plus tard, au 14ᵉ siècle, on l'a invoquée pour justifier qu'aucune femme ne monte sur le trône de France.",
+  },
+  "Opiner du bonnet": {
+    scene: "Pendant tout le discours du directeur, les cadres ont opiné du bonnet. À la sortie, ils critiquaient chaque mot.",
+    origine: "Opiner, c'est donner son avis. Les docteurs et les juges, coiffés de bonnets, se contentaient parfois d'un signe de tête : ils opinaient du bonnet.",
+  },
+  "Chaperon": {
+    scene: "À dix-sept ans, elle a pu aller au concert, à condition que son oncle serve de chaperon. Il a dansé plus que tout le monde.",
+    origine: "De chape, le grand manteau. Le chaperon était un capuchon, comme celui du Petit Chaperon rouge ; puis la personne qui veille sur une jeune fille, comme une protection.",
+  },
+  "Luxure": {
+    scene: "Sur les chapiteaux des églises romanes, la luxure est sculptée sous forme de femmes entourées de serpents. Les guides passent vite devant.",
+    origine: "Du latin luxuria, « excès, surabondance ». C'est l'un des sept péchés capitaux, avec l'orgueil, l'avarice, l'envie, la gourmandise, la colère et la paresse.",
+  },
+  "Échelonner": {
+    scene: "Pour payer la réparation de la voiture, le garagiste lui a proposé d'échelonner en quatre fois. Elle a accepté avec soulagement.",
+    origine: "De échelon, le barreau d'une échelle. Échelonner, c'est répartir comme les barreaux : un à un, à intervalles.",
+  },
+  "Cul-de-basse-fosse": {
+    scene: "Chez Hugo, la bohémienne est jetée au cul-de-basse-fosse, si profond qu'elle n'entend plus que le bruit d'une goutte d'eau.",
+    origine: "La basse-fosse est le cachot souterrain ; le cul, le fond. C'est le cachot le plus profond, celui dont on ne revient pas.",
+  },
+  "Bastille": {
+    scene: "Place de la Bastille, il a cherché la prison. Il ne reste qu'une ligne de pavés au sol qui dessine ses anciennes tours.",
+    origine: "De l'ancien provençal bastida, « construction », de bâtir. Une bastille était une forteresse ; celle de Paris est tombée le 14 juillet 1789.",
+  },
+  "Suintement": {
+    scene: "Au fond de la cave, un suintement noircissait le mur depuis des années. Le plombier a trouvé la fuite en dix minutes.",
+    origine: "De suinter, de suint, la graisse qui imprègne la laine des moutons. Ce qui suinte s'écoule lentement, goutte à goutte.",
+  },
+  "Cloaque": {
+    scene: "Après le festival, le champ était devenu un cloaque : boue, gobelets, tentes abandonnées. Les bénévoles ont mis trois jours à tout nettoyer.",
+    origine: "Du latin cloaca, « égout ». À Rome, la Cloaca Maxima, le grand égout, existe encore. Chez Hugo, le cachot est un cloaque de fange et de ténèbres.",
+  },
+  "Guichetier": {
+    scene: "Chez Hugo, la seule visite de la prisonnière est celle du guichetier, qui lui apporte son pain et sa cruche. Elle ne voit jamais son visage.",
+    origine: "De guichet, la petite ouverture pratiquée dans une porte. Le guichetier ouvre et ferme les guichets de la prison.",
+  },
+  "Suaire": {
+    scene: "Chez Hugo, l'homme qui descend dans le cachot est vêtu de noir de la tête aux pieds : on dirait un long suaire noir qui se tient debout.",
+    origine: "Du latin sudarium, « linge pour essuyer la sueur ». Le Saint-Suaire de Turin est le tissu qui aurait enveloppé le corps du Christ.",
+  },
+  "Moire": {
+    scene: "Chez Hugo, la lumière de la lanterne tremble sur l'eau du cachot en moires concentriques, au rythme de la goutte qui tombe.",
+    origine: "Mot venu de l'anglais mohair, un tissu en poil de chèvre. Le tissu moiré a des reflets ondulés, comme l'eau qui bouge.",
+  },
+  "Encre sympathique": {
+    scene: "Enfants, ils écrivaient des messages secrets au jus de citron. Il suffisait d'approcher la feuille d'une ampoule pour que les mots apparaissent.",
+    origine: "Sympathique au sens ancien de « qui réagit à autre chose » : l'encre réagit à la chaleur ou à un produit. Hugo compare les souvenirs ravivés à ces lettres invisibles.",
+  },
+  "Milan": {
+    scene: "En randonnée dans le Massif central, un milan tournait au-dessus du pré, sa queue en fourche découpée sur le ciel.",
+    origine: "Du latin miluus. Chez Hugo, le prêtre regarde la prisonnière comme un milan qui a longtemps tourné autour d'une alouette avant de fondre sur elle.",
+  },
+  "Tapi": {
+    scene: "Le chat est resté tapi sous la voiture toute la matinée, à guetter un pigeon qui ne s'est jamais posé.",
+    origine: "De se tapir, peut-être d'origine germanique. Tapi, c'est collé au sol, immobile, prêt à bondir ou à disparaître.",
+  },
+  "Furtivement": {
+    scene: "Pendant la réunion, elle a jeté furtivement un coup d'œil à son téléphone. Le chef l'a vue quand même.",
+    origine: "Du latin furtivus, de furtum, « vol ». Ce qui est furtif se fait comme un voleur : vite et sans être vu.",
+  },
+  "Macération": {
+    scene: "Pour son sirop de gingembre, il laisse le tout en macération une semaine dans un bocal. La cuisine sent bon jusque dans l'escalier.",
+    origine: "Du latin macerare, « faire tremper, amollir ». Au sens religieux, chez Hugo, les macérations du cloître sont les privations qu'on inflige à son corps.",
+  },
+  "Descellé": {
+    scene: "Une pierre descellée du vieux mur est tombée dans le jardin pendant la nuit. Le chien a aboyé jusqu'au matin.",
+    origine: "De dé- et sceller, « fixer solidement ». Chez Hugo, le prêtre s'effondre, plus raide et plus faible qu'une statue descellée.",
+  },
+  "Capuce": {
+    scene: "Chez Hugo, sous l'un des capuces des prêtres assis au tribunal, se cachent les contorsions d'un damné.",
+    origine: "De l'italien cappuccio, « capuchon ». Les capucins, moines à long capuchon, doivent leur nom au même mot, comme le cappuccino, couleur de leur robe.",
+  },
+  "Étancher": {
+    scene: "Après le match sous le soleil, il a étanché sa soif d'un litre d'eau d'un coup. Puis il s'est allongé sur la pelouse.",
+    origine: "Mot ancien d'origine discutée. Étancher, c'est arrêter un écoulement : on étanche le sang d'une plaie, et sa soif, en arrêtant le manque.",
+  },
+  "Intarissable": {
+    scene: "Sur les dinosaures, son neveu de six ans est intarissable. Il connaît des noms que même les adultes n'arrivent pas à prononcer.",
+    origine: "De tarir, « mettre à sec ». Une source intarissable ne s'épuise jamais, comme certains bavards.",
+  },
+  "S'ébattre": {
+    scene: "Les chiots s'ébattaient dans le jardin, se roulant dans l'herbe et se mordillant les oreilles. Personne n'avait envie de rentrer.",
+    origine: "De battre, au sens ancien de « se donner du mouvement ». Les ébats sont des jeux joyeux, parfois amoureux.",
+  },
+  "À l'envi": {
+    scene: "Les invités vantaient à l'envi le gâteau de la grand-mère, chacun voulant faire le compliment le plus beau.",
+    origine: "De l'ancien envi, « défi lancé au jeu ». À l'envi veut dire en rivalisant ; rien à voir avec l'envie, et donc pas de e final.",
+  },
+  "Follet": {
+    scene: "Au marais, la nuit, elle a vu de petites flammes bleues danser. Son grand-père a parlé de feux follets, ces lumières qu'on croyait autrefois magiques.",
+    origine: "Diminutif de fou. Le follet est un petit lutin farceur ; chez Hugo, le soleil joue dans les « boucles follettes » d'un enfant.",
+  },
+  "Nonobstant": {
+    scene: "Nonobstant la pluie annoncée, ils ont maintenu le pique-nique. Ils ont mangé sous un abribus, très contents d'eux.",
+    origine: "Du latin non obstante, « ne faisant pas obstacle ». Mot de juriste, il reste chic et un peu solennel.",
+  },
+  "À la barbe de": {
+    scene: "Le chat a volé le poulet du comptoir à la barbe de toute la famille, réunie dans la cuisine.",
+    origine: "Autrefois, la barbe était un symbole d'honneur. Faire quelque chose à la barbe de quelqu'un, c'est le faire devant lui, en le narguant.",
+  },
+  "Risée": {
+    scene: "Il a glissé sur le parquet ciré en entrant au mariage. Pendant tout le repas, il a été la risée de la table.",
+    origine: "De rire. La risée, c'est le rire de tout un groupe tourné contre une seule personne.",
+  },
+  "Ébruiter": {
+    scene: "Elle voulait garder sa grossesse secrète jusqu'à Noël. Sa mère l'a ébruitée dès le lendemain, au marché.",
+    origine: "De bruit, au sens ancien de « rumeur ». Ébruiter, c'est faire courir le bruit, la nouvelle.",
+  },
+  "Thémis": {
+    scene: "Devant le palais de justice, une statue de femme tient une balance et un glaive. C'est Thémis, la justice en personne.",
+    origine: "Déesse grecque de la loi et de l'ordre. On parle encore des « serviteurs de Thémis » pour les juges et les avocats.",
+  },
+  "Braisière": {
+    scene: "Sa grand-mère faisait le bœuf bourguignon dans une vieille braisière en fonte, posée toute la journée au coin du feu.",
+    origine: "De braise. La braisière est un récipient fermé où l'on cuit lentement les viandes à l'étouffée, sur les braises.",
+  },
+  "Maréchal-ferrant": {
+    scene: "Au centre équestre, le maréchal-ferrant posait les fers un à un. L'odeur de corne brûlée a surpris tous les enfants.",
+    origine: "Du francique marhskalk, « serviteur chargé des chevaux ». Le même mot a donné le maréchal des armées, devenu un haut grade.",
+  },
+  "Gercé": {
+    scene: "Après une semaine au ski, elle avait les lèvres si gercées qu'elle n'osait plus sourire en photo.",
+    origine: "De gercer, mot ancien d'origine discutée. La peau gercée se fend en petites crevasses.",
+  },
+  "Chaumière": {
+    scene: "En Normandie, ils ont loué une chaumière au toit épais comme un manteau. Le soir, on entendait les oiseaux nicher dans le chaume.",
+    origine: "De chaume, la paille des céréales. On dit encore « faire pleurer dans les chaumières » pour une histoire qui émeut tout le monde.",
+  },
+  "Ourler": {
+    scene: "Son jean neuf était trop long. Sa voisine, couturière à la retraite, l'a ourlé en dix minutes, sans même prendre de mesures.",
+    origine: "Du latin populaire orulare, de ora, « bord ». Chez Hugo, une file de masures ourle la grande route, comme un ourlet borde un tissu.",
+  },
+  "Lieue": {
+    scene: "« Tu es à cent lieues de la vérité ! » lui a lancé sa sœur. Il ne savait pas combien de kilomètres ça faisait, mais il a compris.",
+    origine: "Du latin leuca, lui-même emprunté au gaulois. La lieue valait environ quatre kilomètres ; Jules Verne a fait voyager son sous-marin vingt mille lieues sous les mers.",
+  },
+  "Piaffer": {
+    scene: "Dans la file d'attente du concert, les ados piaffaient d'impatience, debout depuis six heures du matin.",
+    origine: "Mot qui imite peut-être le bruit des sabots. Le cheval qui piaffe lève les pattes sur place, impatient de partir.",
+  },
+  "Roucouler": {
+    scene: "Sur le banc du parc, les deux amoureux roucoulaient depuis une heure. Les pigeons autour d'eux ne faisaient pas mieux.",
+    origine: "Mot qui imite le cri du pigeon. Chez Hugo, les reproches de la fiancée expirent en tendres roucoulements.",
+  },
+  "Chercher noise": {
+    scene: "Depuis qu'il a gagné la dernière partie de cartes, son oncle lui cherche noise pour un rien.",
+    origine: "Du latin nausea, « mal de mer », qui a donné en ancien français le sens de bruit, puis de querelle. L'anglais noise a gardé le sens de bruit.",
+  },
+  "Oriflamme": {
+    scene: "Pour la fête médiévale, les rues étaient pavoisées d'oriflammes rouges et or. Les enfants couraient dessous avec des épées en bois.",
+    origine: "Du latin aurea flamma, « flamme d'or ». L'oriflamme était la bannière rouge des rois de France, gardée à l'abbaye de Saint-Denis.",
+  },
+  "Manger son blé en herbe": {
+    scene: "Il a dépensé sa prime avant de la recevoir, en vacances et en chaussures. Sa mère lui a dit qu'il mangeait son blé en herbe.",
+    origine: "Le blé encore vert ne donne pas de grain : le manger trop tôt, c'est se priver de la récolte. Chez Hugo, le capitaine l'emploie avec moins d'innocence.",
+  },
+  "Adjacent": {
+    scene: "La fête a lieu dans la salle adjacente au gymnase. Il a quand même réussi à se perdre dans les couloirs.",
+    origine: "Du latin adjacere, « être couché à côté ». Deux angles adjacents, en géométrie, ont un côté en commun.",
+  },
+  "Pignon": {
+    scene: "Sur le pignon de l'immeuble, un artiste a peint une baleine géante. Le quartier entier vient la photographier.",
+    origine: "Du latin pinna, « créneau ». Avoir pignon sur rue, c'était avoir sa maison donnant sur la rue, donc un commerce établi et une bonne réputation.",
+  },
+  "Immonde": {
+    scene: "Le frigo de la colocation, après les vacances, était immonde : un yaourt vert, une salade liquide. Personne ne voulait l'ouvrir.",
+    origine: "Du latin immundus, « impur », de mundus, « propre ». L'immonde est ce qui souille, au propre comme au figuré.",
+  },
+  "Laïc": {
+    scene: "À l'école publique, pas de prière à la cantine : c'est une école laïque. Les enfants de toutes les religions mangent à la même table.",
+    origine: "Du grec laikos, « du peuple », de laos. Le laïc était d'abord le fidèle qui n'appartient pas au clergé.",
+  },
+  "Moutonner": {
+    scene: "Le vent s'est levé et la mer s'est mise à moutonner. Le capitaine du bateau a décidé de rentrer au port.",
+    origine: "De mouton : les petites vagues écumantes ressemblent à un troupeau de moutons blancs. Chez Hugo, ce sont les têtes de la foule qui moutonnent.",
+  },
+  "Tombereau": {
+    scene: "Il a reçu des tombereaux de messages pour son anniversaire. Il a mis trois jours à répondre à tout le monde.",
+    origine: "De tomber : le tombereau est une charrette qui se décharge en basculant. Chez Hugo, c'est dans un tombereau qu'on conduit la condamnée devant Notre-Dame.",
+  },
+  "Limonier": {
+    scene: "Chez Hugo, un fort limonier normand tire le tombereau de la condamnée à travers la foule.",
+    origine: "De limon, chacune des deux longues pièces de bois entre lesquelles on attelle le cheval. Le limonier est le cheval placé là, le plus solide.",
+  },
+  "Se frayer un chemin": {
+    scene: "Au concert, elle s'est frayé un chemin jusqu'au premier rang, en s'excusant toutes les deux secondes.",
+    origine: "Du latin fricare, « frotter » : on fraie un chemin en frottant contre les obstacles pour passer. Les poissons fraient aussi, en frottant le fond pour pondre.",
+  },
+  "Cavalcade": {
+    scene: "Une cavalcade dans l'escalier, des portes qui claquent : les enfants venaient d'apprendre que la neige était tombée.",
+    origine: "De l'italien cavalcata, « chevauchée ». Le mot désigne d'abord un défilé de cavaliers, puis toute course bruyante.",
+  },
+  "Offertoire": {
+    scene: "Chez Hugo, au moment où la grande porte s'ouvre, un chœur entonne l'offertoire. Les voix tombent sur la condamnée comme des fragments de psaumes.",
+    origine: "Du latin offertorium, de offerre, « offrir ». C'est le moment de la messe où l'on présente le pain et le vin, et le chant qui l'accompagne.",
+  },
+  "Chasuble": {
+    scene: "Pour la rentrée, sa fille a voulu une robe chasuble en velours, comme celle de sa maîtresse. Elle a dû en acheter deux.",
+    origine: "Du latin tardif casula, « petite maison », puis « manteau ». La chasuble du prêtre est un grand vêtement sans manches, qui a donné son nom à la robe.",
+  },
+  "Dalmatique": {
+    scene: "Chez Hugo, une longue procession de prêtres en chasuble et de diacres en dalmatique sort de Notre-Dame en psalmodiant.",
+    origine: "Du latin dalmatica, « tunique de Dalmatie », région de l'actuelle Croatie. Les rois de France la portaient aussi le jour de leur sacre.",
+  },
+  "Greffier": {
+    scene: "Pendant tout le procès, la greffière tapait sans lever les yeux. À la fin, c'est elle qui savait le mieux ce qui s'était dit.",
+    origine: "Du grec grapheion, « stylet », de graphein, « écrire ». Le greffier écrit et garde les actes de la justice.",
+  },
+  "Teneur": {
+    scene: "Elle a relu trois fois la teneur du contrat avant de signer. Il y avait bien une clause cachée en bas de page.",
+    origine: "Du latin tenor, « contenu, continuité », de tenere, « tenir ». La teneur, c'est ce que contient un texte, ou un aliment (« teneur en sucre »).",
+  },
+  "Garnison": {
+    scene: "Son grand-père a fait son service en garnison à Verdun. Il racontait toujours les mêmes histoires de caserne, et toujours en riant.",
+    origine: "De garnir, « équiper, fortifier ». La garnison, ce sont les soldats qui garnissent une place pour la défendre.",
+  },
 };
