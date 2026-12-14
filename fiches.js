@@ -12416,4 +12416,265 @@ const fiches = {
     scene: "Approche-toi d'une colonne corinthienne : entre les feuilles d'acanthe, de petites tiges s'enroulent en volutes. Ce sont les caulicoles.",
     origine: "Du latin « cauliculus », la petite tige, de « caulis », le chou ou la tige, comme dans « chou-fleur ».",
   },
+  // Série 38 : note du 2026-12-14 (L'Avare, Molière ; Notre-Dame de Paris, Hugo ; langue ; expressions)
+  "Vocalisation copulatoire": {
+    scene: "Dans le documentaire animalier, le narrateur explique sans rire que ces cris étranges sont des vocalisations copulatoires. Le salon entier a éclaté de rire.",
+    origine: "De vocalisation, « production de sons par la voix », et copulatoire, de copulation, du latin copulare, « unir ». Les biologistes étudient ces cris pour comprendre comment les animaux se choisissent.",
+  },
+  "Apocope": {
+    scene: "« On se fait un ciné, puis un resto ? » Sans le savoir, il venait d'enchaîner deux apocopes.",
+    origine: "Du grec apokopê, « action de couper ». L'apocope coupe la fin du mot ; quand on coupe le début, comme « bus » pour autobus, c'est une aphérèse.",
+  },
+  "Strigidés": {
+    scene: "Au centre de soins pour oiseaux, la soigneuse a présenté ses pensionnaires : une chouette hulotte, un hibou moyen-duc, tous de la famille des strigidés.",
+    origine: "Du latin strix, « oiseau de nuit », comme la stryge des légendes. Les effraies, au visage en cœur, forment une famille à part.",
+  },
+  "S'en tamponner le coquillard": {
+    scene: "« Ce que pensent les voisins de mes nains de jardin ? Je m'en tamponne le coquillard ! » Sa grand-mère en a ajouté trois.",
+    origine: "Coquillard est un vieux mot d'argot pour l'œil. Se tamponner l'œil, c'est faire un geste qui ne sert à rien : ça ne compte pas plus que ça.",
+  },
+  "Orge mondé": {
+    scene: "Dans le livre de recettes de son arrière-grand-mère, une soupe à l'orge mondé, aux poireaux et au lard. Elle l'a refaite pour tout l'immeuble.",
+    origine: "De monder, « nettoyer, débarrasser de l'enveloppe », du latin mundare. On monde aussi les amandes ou les tomates en enlevant leur peau.",
+  },
+  "Dot": {
+    scene: "Dans le roman, le jeune noble refuse d'épouser la fille qu'il aime : elle n'a pas de dot. Les lecteurs ont envie de le secouer.",
+    origine: "Du latin dos, dotis, « don ». La dot était ce que la famille de la mariée donnait au mari. Chez Molière, l'avare se réjouit d'une épouse « sans dot ».",
+  },
+  "Inadvertance": {
+    scene: "Par inadvertance, il a envoyé au groupe de travail la photo de son chat déguisé en père Noël. Trois collègues ont demandé à adopter le chat.",
+    origine: "Du latin advertere, « tourner son attention vers », avec in-, qui marque le contraire. L'inadvertance, c'est l'attention qui s'est détournée un instant.",
+  },
+  "Édition princeps": {
+    scene: "À la vente aux enchères, une édition princeps d'un texte grec s'est vendue plus cher qu'un appartement. Le commissaire-priseur en tremblait.",
+    origine: "Du latin princeps, « premier ». Pour les textes anciens copiés à la main pendant des siècles, l'édition princeps est la première version imprimée.",
+  },
+  "Cocuage": {
+    scene: "Dans les farces du Moyen Âge, le cocuage est un sujet comique inépuisable : le mari trompé est toujours le dernier à savoir.",
+    origine: "De cocu, venu de coucou : la femelle du coucou pond ses œufs dans le nid d'autres oiseaux, qui élèvent les petits sans se douter de rien.",
+  },
+  "Godelureau": {
+    scene: "La tante a toisé le nouveau copain de sa nièce, avec sa chemise ouverte et sa grosse montre : « Encore un godelureau. » Il n'a pas compris le mot, mais le ton.",
+    origine: "Mot ancien d'origine discutée, peut-être formé sur galer, « s'amuser ». Il désigne le jeune homme qui fait le joli cœur auprès des femmes.",
+  },
+  "Filasse": {
+    scene: "Après un été de soleil et de chlore, ses cheveux étaient devenus filasse. Le coiffeur a soupiré en les touchant.",
+    origine: "Du latin populaire filacea, de filum, « fil ». La filasse est la fibre brute du chanvre, d'un blond terne, qu'on n'a pas encore filée.",
+  },
+  "Ladre": {
+    scene: "Il a partagé l'addition au centime près, en comptant qui avait pris une carafe d'eau. Depuis, ses amis le surnomment le ladre.",
+    origine: "De Lazare, le pauvre couvert de plaies de l'Évangile : ladre a d'abord voulu dire lépreux. Puis, on ne sait trop pourquoi, avare. Chez Molière, Harpagon en est le modèle.",
+  },
+  "Factotum": {
+    scene: "Dans la petite association, c'est elle le factotum : elle tient la caisse, répare la photocopieuse et fait les crêpes à la fête.",
+    origine: "Du latin fac totum, « fais tout ». Chez Molière, dans L'Avare, maître Jacques est à la fois cuisinier et cocher : le factotum de la maison.",
+  },
+  "Mitonner": {
+    scene: "Tout le dimanche, il a mitonné une blanquette à feu doux. Quand ses amis sont arrivés, l'immeuble entier sentait bon.",
+    origine: "De mitonner, « faire tremper le pain dans la soupe », de miton, mie de pain. On mitonne un plat, et au figuré, une surprise ou un projet.",
+  },
+  "Manger pour vivre": {
+    scene: "Dans L'Avare, Valère lance : « Il faut manger pour vivre et non pas vivre pour manger. » Harpagon, ravi, veut faire graver la phrase en lettres d'or.",
+    origine: "Maxime très ancienne, attribuée à Socrate. Chez Molière, elle devient comique : l'avare ne l'aime pas par sagesse, mais parce qu'elle lui fait économiser le repas.",
+  },
+  "Efflanqué": {
+    scene: "Le chien errant était si efflanqué qu'on voyait ses côtes. Trois mois plus tard, il dormait sur le canapé, bien rond.",
+    origine: "De flanc, avec é- : dont les flancs sont creusés. Chez Molière, les chevaux de l'avare sont si efflanqués qu'ils tiennent à peine debout.",
+  },
+  "Traînasser": {
+    scene: "Le dimanche, il traînasse en pyjama jusqu'à midi, un café à la main, sans aucune culpabilité.",
+    origine: "De traîner, avec le suffixe -asser, qui ajoute une nuance de laisser-aller, comme dans rêvasser.",
+  },
+  "Apprêter": {
+    scene: "Chez Molière, l'avare demande à son cuisinier d'apprêter un souper pour dix personnes, avec le moins d'argent possible. Le cuisinier croit à une blague.",
+    origine: "De prêt, au sens de « prêt, préparé ». Apprêter, c'est rendre prêt ; s'apprêter à, se préparer à faire quelque chose.",
+  },
+  "Ellipse": {
+    scene: "Dans le film, une ellipse fait passer dix ans en un seul plan : un enfant ferme les yeux, un adulte les rouvre.",
+    origine: "Du grec elleipsis, « manque ». L'ellipse laisse de côté ce que le lecteur ou le spectateur peut deviner. En géométrie, c'est un cercle aplati.",
+  },
+  "Lésine": {
+    scene: "Chez Molière, on reproche à Harpagon sa lésine : il fait doubler les jours de jeûne pour économiser la nourriture de ses domestiques.",
+    origine: "De l'italien lesina, « alêne », l'outil du cordonnier. Une satire italienne racontait une confrérie d'avares qui réparaient eux-mêmes leurs souliers pour ne pas payer.",
+  },
+  "Almanach": {
+    scene: "Son grand-père consultait l'almanach chaque matin : la lune, la météo, le saint du jour, et une blague qu'il lisait à voix haute.",
+    origine: "Mot d'origine discutée, passé par le latin du Moyen Âge. Les almanachs étaient les livres les plus lus dans les campagnes, avec la Bible.",
+  },
+  "Quatre-temps": {
+    scene: "Chez Molière, on accuse l'avare de faire doubler les quatre-temps : plus de jours de jeûne, moins de repas à payer.",
+    origine: "Du latin quattuor tempora, « quatre saisons ». L'Église demandait trois jours de jeûne au début de chaque saison.",
+  },
+  "Vigile": {
+    scene: "Le vigile du supermarché connaît tous les habitués par leur prénom. Il garde des croquettes pour le chien d'une vieille dame.",
+    origine: "Du latin vigilia, « veille ». La vigile était la veille d'une fête, passée à prier ; le vigile est celui qui veille sur un lieu.",
+  },
+  "D'importance": {
+    scene: "Chez Molière, un valet menace : « Si je prends un bâton, je vous rosserai d'importance. » La menace est claire, même trois siècles plus tard.",
+    origine: "Employé comme adverbe, d'importance voulait dire « fortement, comme il faut ». L'expression est restée dans les vieilles menaces de théâtre.",
+  },
+  "Pour tout potage": {
+    scene: "Après la fête, il restait pour tout potage trois chips et une bouteille de jus d'orange tiède.",
+    origine: "Le potage était autrefois le repas entier, ce qu'on mettait au pot. N'avoir que ça pour tout potage, c'est n'avoir rien d'autre.",
+  },
+  "Peste soit de": {
+    scene: "« Peste soit de l'imprimante ! » a crié le prof, coincé avec ses copies. Les élèves ont adoré l'expression et l'ont adoptée.",
+    origine: "Que la peste tombe sur… : une malédiction très fréquente chez Molière. La peste, fléau terrible, servait de juron.",
+  },
+  "Blondin": {
+    scene: "Chez Molière, une jeune femme remarque que tous ces blondins sont agréables et parlent bien. On ajoute aussitôt qu'ils n'ont pas le sou.",
+    origine: "De blond. Au 17ᵉ siècle, le blondin était un jeune élégant, perruque blonde et belles manières, qui courtisait les dames.",
+  },
+  "Dédommager": {
+    scene: "Le vol annulé, la compagnie a dû dédommager chaque passager. Avec l'argent, elle s'est offert un week-end à la mer.",
+    origine: "De dommage, avec dé- : effacer le dommage. Dédommager, c'est réparer le tort qu'on a causé.",
+  },
+  "Hampe": {
+    scene: "Au défilé, le porte-drapeau tenait la hampe à deux mains contre le vent. Le drapeau claquait au-dessus des têtes.",
+    origine: "Mot ancien d'origine discutée. La hampe est le long manche d'un drapeau, d'une lance ou d'une hallebarde ; c'est aussi la barre verticale du p ou du b.",
+  },
+  "Entrecolonnement": {
+    scene: "Chez Hugo, le bruit des hallebardes résonne entre les entrecolonnements de la nef, comme le tic-tac d'une horloge.",
+    origine: "De entre et colonne. Les architectes calculent l'entrecolonnement avec précision : trop large, le bâtiment paraît vide ; trop serré, il étouffe.",
+  },
+  "S'acheminer": {
+    scene: "Après le concert, la foule s'est acheminée lentement vers le métro, encore en train de chanter le refrain.",
+    origine: "De chemin. S'acheminer, c'est se mettre en chemin. On peut aussi s'acheminer vers un accord, une solution.",
+  },
+  "Infime": {
+    scene: "La différence entre les deux photos était infime : un seul pixel. Il a quand même passé une heure à la chercher.",
+    origine: "Du latin infimus, « le plus bas ». Ce qui est infime est au plus bas de l'échelle, presque rien.",
+  },
+  "Sbire": {
+    scene: "Dans le film, le méchant n'apparaît jamais lui-même : il envoie ses sbires en costume noir faire le sale travail.",
+    origine: "De l'italien sbirro, « policier », peut-être lié à la couleur rouge de leur uniforme. Le mot a pris un sens méprisant : l'homme de main.",
+  },
+  "Frénésie": {
+    scene: "Le premier jour des soldes, une frénésie s'est emparée du magasin : des gens se disputaient le dernier pull en 38.",
+    origine: "Du grec phrenitis, « inflammation de l'esprit », de phrên, « l'esprit ». La frénésie était d'abord une maladie, un délire.",
+  },
+  "Sacristie": {
+    scene: "Enfant de chœur, il se cachait dans la sacristie avant la messe pour finir son paquet de bonbons.",
+    origine: "Du latin sacristia, de sacer, « sacré ». La sacristie garde les objets sacrés ; chez Hugo, l'archidiacre y arrache ses habits de cérémonie.",
+  },
+  "Profaner": {
+    scene: "Des vandales ont profané le vieux cimetière du village. Le lendemain, tout le monde est venu, sans un mot, remettre les croix debout.",
+    origine: "Du latin profanus, « devant le temple » : ce qui reste dehors, hors du sacré. Profaner, c'est faire sortir le sacré de son respect.",
+  },
+  "Gamelle": {
+    scene: "Sur le verglas, il s'est pris une gamelle magistrale devant l'arrêt de bus. Il s'est relevé, a salué, et tout le monde a applaudi.",
+    origine: "De l'italien gamella, le récipient des soldats. Chez Hugo, la condamnée devient une « gamelle publique » où la foule vient boire un plaisir impur.",
+  },
+  "Coteau": {
+    scene: "Du coteau planté de vignes, on voyait toute la vallée et la rivière qui brillait. Ils ont pique-niqué là jusqu'au coucher du soleil.",
+    origine: "De côte, au sens de pente. Le coteau est une petite colline ou son flanc, souvent exposé au soleil, idéal pour la vigne.",
+  },
+  "Qui-vive": {
+    scene: "Depuis le cambriolage de l'appartement voisin, elle est sur le qui-vive au moindre bruit dans l'escalier.",
+    origine: "Cri de la sentinelle : « Qui vive ? », c'est-à-dire « pour qui es-tu, de quel camp ? ». Être sur le qui-vive, c'est rester prêt à répondre au danger.",
+  },
+  "Circonvallation": {
+    scene: "Chez Hugo, l'archidiacre en fuite entend le qui-vive des hommes d'armes postés autour de la circonvallation crénelée de l'abbaye.",
+    origine: "Du latin circumvallare, « entourer d'un retranchement », de vallum, « palissade ». César en fit construire une immense autour d'Alésia.",
+  },
+  "Maladrerie": {
+    scene: "En randonnée, ils sont passés devant une petite chapelle isolée. Le panneau expliquait que c'était l'ancienne maladrerie du village, loin des maisons.",
+    origine: "De malade, avec l'influence de ladre, « lépreux ». Au Moyen Âge, on isolait les lépreux hors des villes, dans ces hospices.",
+  },
+  "Lisière": {
+    scene: "Ils ont planté la tente à la lisière de la forêt, pour avoir l'ombre des arbres le matin et le soleil le soir.",
+    origine: "Mot d'origine discutée. La lisière est le bord d'un tissu, puis le bord d'un bois. Autrefois, on tenait les jeunes enfants par des lisières, des bandes d'étoffe, pour leur apprendre à marcher.",
+  },
+  "Passeur": {
+    scene: "Au bord du fleuve, le passeur attendait qu'il y ait six personnes pour lancer sa barque. Personne n'était pressé.",
+    origine: "De passer. Le passeur fait traverser une rivière ; le mot désigne aussi, aujourd'hui, celui qui fait passer des frontières, souvent contre de l'argent.",
+  },
+  "Chassieux": {
+    scene: "Le chaton trouvé dans la rue avait les yeux chassieux. Le vétérinaire a donné un collyre, et une semaine après il était méconnaissable.",
+    origine: "De chassie, la sécrétion qui colle les paupières, d'origine discutée. Chez Hugo, une chanson sinistre parle d'un gibet chassieux.",
+  },
+  "Corbœuf": {
+    scene: "Chez Hugo, un étudiant ivre casse une bouteille vide en criant : « Déjà vide, corbœuf ! » La taverne entière éclate de rire.",
+    origine: "Forme adoucie de « corps de Dieu » : on remplaçait sans doute Dieu par bœuf pour ne pas blasphémer, comme dans morbleu (mort de Dieu) ou parbleu.",
+  },
+  "Spatule": {
+    scene: "Pour retourner les crêpes, son père refuse la spatule : il les fait sauter, et la moitié finit sur le carrelage.",
+    origine: "Du latin spatula, diminutif de spatha, « épée large ». Chez Hugo, les colonnes de l'église semblent battre le sol de leur large spatule de pierre.",
+  },
+  "Sacrilège": {
+    scene: "Mettre de la crème dans une carbonara ? Pour son ami italien, c'est un sacrilège. Il a quitté la table.",
+    origine: "Du latin sacrilegus, « voleur d'objets sacrés », de sacer, « sacré », et legere, « ramasser ». Chez Hugo, l'archidiacre prend la lampe du bréviaire : un sacrilège.",
+  },
+  "Meurtrière": {
+    scene: "Les enfants se sont postés derrière les meurtrières du château fort avec des arcs en plastique. Les parents ont servi de cible.",
+    origine: "De meurtrier : la fente sert à tuer sans être vu. Étroite à l'extérieur, elle s'élargit vers l'intérieur pour que le tireur puisse viser.",
+  },
+  "Impunité": {
+    scene: "Ce qui la révoltait le plus, ce n'était pas le vol, c'était l'impunité : le voleur se promenait tranquillement dans le quartier.",
+    origine: "Du latin impunitas, de poena, « peine », avec in-, qui marque le contraire. Chez Hugo, les lieux d'asile créent l'impunité à côté des supplices.",
+  },
+  "Estrapade": {
+    scene: "À Paris, près du Panthéon, une petite place s'appelle place de l'Estrapade. Peu de promeneurs savent qu'on y torturait autrefois.",
+    origine: "De l'italien strappata, « secousse ». On hissait le condamné par une corde attachée aux poignets liés dans le dos, puis on le laissait retomber d'un coup.",
+  },
+  "Simarre": {
+    scene: "Chez Hugo, quand le parlement et l'évêque s'opposent, la simarre des juges a rarement le dessus sur la soutane des prêtres.",
+    origine: "De l'italien zimarra, longue robe. La simarre était la robe d'apparat des magistrats ; chez Hugo, elle désigne la justice elle-même.",
+  },
+  "Énormité": {
+    scene: "En direct à la télé, le candidat a affirmé que Paris était la capitale de l'Italie. L'énormité a fait le tour des réseaux en une heure.",
+    origine: "Du latin enormis, « hors de la norme ». L'énormité est ce qui dépasse la mesure : une taille, un crime, ou une bêtise.",
+  },
+  "Sémiramis": {
+    scene: "Chez Hugo, la concierge des tours a fait un petit jardin sur les toits de Notre-Dame. Il est au jardin de Sémiramis ce qu'une laitue est à un palmier.",
+    origine: "Reine légendaire d'Assyrie, à qui les Grecs attribuaient la fondation de Babylone et ses jardins suspendus, l'une des sept merveilles du monde.",
+  },
+  "Effréné": {
+    scene: "Après une course effrénée dans la gare, elle a attrapé son train à la dernière seconde. Elle a mis dix minutes à reprendre son souffle.",
+    origine: "Du latin effrenatus, « débridé », de frenum, « frein, mors du cheval ». Ce qui est effréné a perdu son frein.",
+  },
+  "Marqueté": {
+    scene: "Chez Hugo, la bohémienne voit Paris marqueté de mille toits d'ardoise et de tuile, comme une mosaïque rouge et bleue.",
+    origine: "De marqueter, « couvrir de marques », de marque. La marqueterie assemble des bois de couleurs différentes pour former des dessins.",
+  },
+  "Brèche-dent": {
+    scene: "Sur la photo de classe de CP, la moitié des enfants étaient brèche-dents. Ils souriaient tous de toutes leurs forces.",
+    origine: "De brèche, « ouverture », et dent. Chez Hugo, la bohémienne revoit en fermant les yeux le masque de gnome et brèche-dent de Quasimodo.",
+  },
+  "Verdoyer": {
+    scene: "Trois semaines après les premières pluies, toute la colline s'est mise à verdoyer. Elle n'en revenait pas, elle qui l'avait vue jaune tout l'été.",
+    origine: "De vert. Chez Hugo, l'amour pousse de lui-même et continue souvent de verdoyer sur un cœur en ruine.",
+  },
+  "Chanfrein": {
+    scene: "Chez Hugo, Quasimodo saisit la bride du cheval de Phœbus. « Que veut ce drôle qui se pend au chanfrein de mon destrier ? » s'exclame le capitaine.",
+    origine: "Mot ancien, peut-être de chant, « bord, angle », et fraindre, « briser ». Le chanfrein est le devant de la tête du cheval ; en menuiserie, c'est un angle abattu.",
+  },
+  "Destrier": {
+    scene: "Dans le film de chevaliers, le héros arrive sur un immense destrier noir. Dans la vraie vie, le cheval avait la peur des pigeons.",
+    origine: "De l'ancien dextre, « main droite » : l'écuyer menait le cheval de bataille de la main droite, pour que le chevalier le trouve frais au combat.",
+  },
+  "Déhanché": {
+    scene: "Le chanteur est entré sur scène d'un pas déhanché. La salle a hurlé avant même la première note.",
+    origine: "De hanche, avec dé- : qui fait bouger ses hanches, ou dont les hanches semblent déboîtées. Chez Hugo, Quasimodo accourt, figure déhanchée dans l'ombre.",
+  },
+  "Cahoter": {
+    scene: "Le vieux bus cahotait sur la piste de terre. À chaque trou, les poules du panier d'à côté protestaient.",
+    origine: "Mot d'origine discutée, peut-être germanique. Le cahot est le choc d'une voiture sur une route inégale ; chez Hugo, Quasimodo court en cahotant.",
+  },
+  "Abat-vent": {
+    scene: "Chez Hugo, le soir, une voix cachée sous les abat-vents du clocher chante pour endormir la bohémienne. C'est Quasimodo.",
+    origine: "De abattre et vent. Ces lames inclinées aux baies des clochers protègent les cloches de la pluie et du vent, et renvoient le son vers le sol. On dit aussi abat-son.",
+  },
+  "Vermeil": {
+    scene: "Après sa course dans le froid, elle est arrivée les joues vermeilles. Sa mère a cru qu'elle avait de la fièvre.",
+    origine: "Du latin vermiculus, « petit ver » : on tirait une teinture rouge d'un petit insecte, la cochenille. Le vermeil est aussi l'argent doré.",
+  },
+  "Émietter": {
+    scene: "Chaque matin, la vieille dame du troisième émiette son pain pour les moineaux. Ils l'attendent en rang sur la gouttière.",
+    origine: "De miette, petit morceau de mie. Chez Hugo, la bohémienne passe ses journées à émietter son pain aux hirondelles.",
+  },
+  "Crêpe": {
+    scene: "Dans le village, le jour de l'enterrement, les hommes portaient un crêpe noir au bras. Les enfants ne posaient pas de questions.",
+    origine: "Du latin crispus, « frisé, ondulé » : le tissu est légèrement gaufré. La crêpe qu'on mange, ondulée aussi, vient du même mot.",
+  },
 };
