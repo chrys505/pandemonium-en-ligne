@@ -12163,4 +12163,257 @@ const fiches = {
     scene: "Son grand-père a fait son service en garnison à Verdun. Il racontait toujours les mêmes histoires de caserne, et toujours en riant.",
     origine: "De garnir, « équiper, fortifier ». La garnison, ce sont les soldats qui garnissent une place pour la défendre.",
   },
+  // Série 37 : rattrapage du 2026-12-14 (relecture de toutes les notes depuis novembre)
+  "Niveler par le bas": {
+    scene: "Plutôt que d'aider les élèves en difficulté à monter, on a supprimé les options difficiles pour tout le monde : on a nivelé par le bas.",
+    origine: "Le niveau est l'outil du maçon pour vérifier qu'une surface est plate. On peut aplanir en remblayant les creux… ou en rabotant les sommets.",
+  },
+  "Monter sur ses ergots": {
+    scene: "À la moindre remarque sur sa façon de conduire, il monte sur ses ergots : « Moi ? Mal garé ? Jamais ! »",
+    origine: "Les ergots sont les petits éperons du coq. Quand il se dresse dessus, gonflé et menaçant, c'est qu'il va se battre.",
+  },
+  "À l'aune de": {
+    scene: "À l'aune de son premier salaire, cette paire de chaussures coûtait une fortune ; aujourd'hui, elle lui paraît presque raisonnable.",
+    origine: "L'aune était une ancienne mesure de longueur pour les tissus, un peu plus d'un mètre. Mesurer une chose à l'aune d'une autre, c'est la juger avec sa règle.",
+  },
+  "Matois": {
+    scene: "Le vieux marchand matois fait semblant d'hésiter, soupire, parle de ses enfants… et vous vend le tapis deux fois son prix.",
+    origine: "De l'argot ancien « mate », la place où se réunissaient les filous. Un matois, c'est un enfant de la mate : un rusé de la rue.",
+  },
+  "Recto tono": {
+    scene: "Le moine lit les psaumes recto tono, sur une seule note, comme une pluie régulière qui berce toute la chapelle.",
+    origine: "Latin : « sur un ton droit ». C'est une façon de chanter les textes sacrés sans mélodie, d'une voix égale.",
+  },
+  "Fusil de Tchekhov": {
+    scene: "Au premier épisode, la caméra s'attarde sur une vieille clé dans un tiroir. Au dernier, elle ouvre la porte qui sauve tout le monde : un fusil de Tchekhov.",
+    origine: "L'écrivain russe Anton Tchekhov disait : si l'on montre un fusil accroché au mur au premier acte, il doit avoir tiré avant la fin de la pièce.",
+  },
+  "Âne de Buridan": {
+    scene: "Deux desserts, une seule part possible : il hésite si longtemps entre la tarte et le fondant que le serveur repart avec les deux. L'âne de Buridan a encore frappé.",
+    origine: "On prête au philosophe Jean Buridan l'histoire d'un âne affamé placé entre deux bottes de foin identiques : incapable de choisir, il meurt de faim.",
+  },
+  "Système de Ponzi": {
+    scene: "« Placez 100 euros, je vous en rends 150 le mois prochain ! » Tant que de nouveaux clients arrivent, tout va bien. Le jour où ils s'arrêtent, tout s'écroule : c'était un système de Ponzi.",
+    origine: "Du nom de Charles Ponzi, escroc italien installé aux États-Unis, qui ruina des milliers d'épargnants dans les années 1920.",
+  },
+  "Paradoxe du menteur": {
+    scene: "Un Crétois affirme : « Tous les Crétois sont des menteurs. » S'il dit vrai, il ment ; s'il ment, il dit vrai. Le cerveau fait des nœuds.",
+    origine: "Un casse-tête vieux de plus de deux mille ans, attribué au Crétois Épiménide, qui tourmente encore les logiciens.",
+  },
+  "Chroniciser": {
+    scene: "Un petit mal de dos négligé, des mois à porter des cartons, et la douleur a fini par se chroniciser.",
+    origine: "Du grec « khronos », le temps. Ce qui se chronicise s'installe dans le temps et ne repart plus.",
+  },
+  "Dysenterie": {
+    scene: "Dans les armées d'autrefois, la dysenterie tuait souvent plus de soldats que les batailles.",
+    origine: "Du grec « dus », mauvais, et « entera », les intestins : le mauvais ventre.",
+  },
+  "Syllabus": {
+    scene: "Le premier jour, le professeur distribue le syllabus : douze séances, trois lectures obligatoires, un examen en mai.",
+    origine: "Du latin tardif « syllabus », liste, peut-être né d'une faute de copiste sur un mot grec qui désignait une étiquette de livre.",
+  },
+  "Chasse-marée": {
+    scene: "Toute la nuit, le chasse-marée roulait vers Paris pour que le poisson pêché la veille soit sur les étals au matin.",
+    origine: "Celui qui « chasse » la marée, c'est-à-dire le poisson frais, appelé autrefois la marée. Le mot désigne aussi un petit voilier breton.",
+  },
+  "Queue-de-pie": {
+    scene: "Au bal de l'Opéra, les messieurs en queue-de-pie font tourner les danseuses, les pans de leur veste volant derrière eux.",
+    origine: "Les deux longues pointes de la veste rappellent la queue noire et fourchue de la pie.",
+  },
+  "Brisis": {
+    scene: "Sous les toits de Paris, les chambres de bonne sont nichées dans le brisis, ce pan de toit presque droit percé de lucarnes.",
+    origine: "De « briser » : le toit se brise en deux pentes, une raide en bas (le brisis), une douce en haut (le terrasson). C'est le toit à la Mansart.",
+  },
+  "Plan d'immanence": {
+    scene: "Pour Deleuze, penser, ce n'est pas regarder les idées d'en haut : c'est tracer un plan d'immanence, un terrain où les concepts naissent et se rencontrent.",
+    origine: "Du latin « immanere », demeurer dans. Rien n'est au-dessus ou au-delà : tout se passe à l'intérieur.",
+  },
+  "Deus sive natura": {
+    scene: "Pour Spinoza, Dieu n'est pas un vieillard dans les nuages : Deus sive natura, Dieu, c'est la nature tout entière.",
+    origine: "Formule latine de Spinoza, au XVIIᵉ siècle. Elle lui valut d'être chassé de sa communauté et soupçonné d'athéisme.",
+  },
+  "Cistercien": {
+    scene: "Pas de dorures, pas de statues, juste la pierre nue et la lumière : une abbaye cistercienne parle par son silence.",
+    origine: "De Cîteaux, en Bourgogne, où l'ordre est né en 1098. Saint Bernard en fit un modèle de pauvreté et de rigueur.",
+  },
+  "Déserteur": {
+    scene: "Le soldat a jeté son fusil dans le fossé et s'est enfui dans la forêt : un déserteur, que la guerre poursuivra toute sa vie.",
+    origine: "Du latin « deserere », abandonner, comme le désert : un lieu abandonné de tous.",
+  },
+  "À l'encan": {
+    scene: "Après la faillite, tout le mobilier du château fut vendu à l'encan, jusqu'aux chandeliers.",
+    origine: "Du latin « in quantum », pour combien ? La question que lance le crieur aux enchères.",
+  },
+  "Sciatique": {
+    scene: "Il s'est penché pour ramasser une chaussette, et une décharge électrique lui a traversé la jambe : la sciatique.",
+    origine: "Du grec « iskhion », la hanche. Le nerf sciatique, le plus long du corps, part du bas du dos jusqu'au pied.",
+  },
+  "Modiste": {
+    scene: "Dans sa boutique, la modiste épingle une plume sur un feutre, recule, plisse les yeux, et ajoute un ruban.",
+    origine: "De « mode ». Au XIXᵉ siècle, les modistes faisaient les chapeaux de toutes les élégantes de Paris.",
+  },
+  "Parjure": {
+    scene: "Il avait juré sur l'honneur de ne jamais trahir son ami. Le lendemain, il vendait son secret : un parjure.",
+    origine: "Du latin « perjurium », de « per », de travers, et « jus », le droit, le serment : jurer de travers.",
+  },
+  "Sans coup férir": {
+    scene: "L'équipe adverse ne s'est pas présentée : nous avons gagné le tournoi sans coup férir.",
+    origine: "« Férir », vieux verbe pour frapper, ne survit plus que dans cette expression : gagner sans avoir porté un seul coup.",
+  },
+  "À la hussarde": {
+    scene: "Il a annoncé la nouvelle à la hussarde, entre deux bouchées, sans se soucier de la tête des invités.",
+    origine: "Les hussards étaient des cavaliers légers, réputés pour leurs charges brutales et leurs manières expéditives.",
+  },
+  "Fakir": {
+    scene: "Allongé sur sa planche à clous, le fakir sourit pendant qu'on pose une pastèque sur son ventre.",
+    origine: "De l'arabe « faqīr », le pauvre : un ascète qui renonce à tout, devenu en Europe l'homme qui dort sur des clous.",
+  },
+  "Soporifique": {
+    scene: "Une réunion de deux heures sur les nouvelles procédures : soporifique. Même le chef bâillait.",
+    origine: "Du latin « sopor », le sommeil profond. Un soporifique endort, au sens propre comme au figuré.",
+  },
+  "Criard": {
+    scene: "Une chemise orange fluo et un pantalon vert pomme : une tenue criarde qu'on entend arriver.",
+    origine: "De « crier ». Une couleur criarde crie si fort qu'elle agresse les yeux.",
+  },
+  "Enhardir": {
+    scene: "Son premier sourire l'enhardit ; au troisième, il osa lui demander son prénom.",
+    origine: "De « hardi » : rendre hardi, donner du courage à petites doses.",
+  },
+  "Abbatial": {
+    scene: "Au centre du monastère, l'église abbatiale dresse sa nef immense au-dessus des toits du cloître.",
+    origine: "Du latin « abbas », l'abbé, venu de l'araméen « abba », le père.",
+  },
+  "Canonial": {
+    scene: "Les chanoines se lèvent avant l'aube pour chanter les heures canoniales.",
+    origine: "Du grec « kanôn », la règle. Le chanoine vit selon la règle, et l'heure canoniale est l'heure fixée pour la prière.",
+  },
+  "Pagode": {
+    scene: "Au sommet de la colline, la pagode aux sept toits recourbés domine les rizières.",
+    origine: "Mot venu par les Portugais, d'origine discutée : peut-être du persan ou du tamoul, pour désigner un temple ou une idole.",
+  },
+  "Plautinien": {
+    scene: "Un valet qui ment à son maître, un vieil avare berné, des jumeaux qu'on confond : une intrigue toute plautinienne.",
+    origine: "De Plaute, auteur comique de la Rome antique. Molière lui a emprunté L'Avare, inspiré de son Aululaire.",
+  },
+  "Consensus omnium": {
+    scene: "« Tout le monde le pense, donc c'est vrai » : le consensus omnium n'a jamais été une preuve, mais il a souvent fait taire les gens.",
+    origine: "Latin : l'accord de tous. Les anciens s'en servaient comme argument, par exemple pour dire que les dieux existent puisque tous les peuples y croient.",
+  },
+  "Targe": {
+    scene: "Le chevalier pare le coup d'épée avec sa targe, ronde et cloutée, accrochée à son bras gauche.",
+    origine: "Du francique « targa », le bouclier. Le mot a donné « target » en anglais : à force de viser le bouclier, il est devenu la cible.",
+  },
+  "Étuve": {
+    scene: "Pas un souffle d'air, trente-huit degrés dans le bureau : une véritable étuve.",
+    origine: "Au Moyen Âge, les étuves étaient des bains publics chauffés, où l'on se lavait et bavardait dans la vapeur.",
+  },
+  "Membrure": {
+    scene: "Sous le chantier naval, on voit la membrure du bateau, comme le squelette d'une baleine couchée.",
+    origine: "De « membre ». Les membres d'un navire sont ses côtes de bois ; ensemble, ils forment sa membrure.",
+  },
+  "Gaufré": {
+    scene: "Le faire-part est imprimé sur un papier gaufré : sous le doigt, on sent les fleurs en relief.",
+    origine: "De « gaufre », la pâtisserie : on presse le papier ou le cuir dans un moule, comme la pâte dans le gaufrier.",
+  },
+  "Hymnique": {
+    scene: "Le stade entier reprend le refrain d'une seule voix : un moment hymnique, qui donne des frissons.",
+    origine: "De « hymne », du grec « humnos », le chant en l'honneur des dieux ou des héros.",
+  },
+  "Commissaire-priseur": {
+    scene: "« Adjugé ! » Le marteau du commissaire-priseur s'abat : le tableau part pour trois millions.",
+    origine: "Le « priseur » est celui qui met un prix. Il estime les objets, puis conduit leur vente aux enchères.",
+  },
+  "Gent": {
+    scene: "La gent féline règne sur le canapé, et la gent canine n'a qu'à bien se tenir.",
+    origine: "Du latin « gens », la famille, le peuple. La Fontaine l'aimait : « la gent trotte-menu », pour les souris.",
+  },
+  "Typhoïde": {
+    scene: "Au XIXᵉ siècle, une simple gorgée d'eau d'un puits souillé suffisait à attraper la typhoïde.",
+    origine: "Du grec « tuphos », la fumée, la stupeur : la fièvre plonge le malade dans un état d'hébétude.",
+  },
+  "Épitaphe": {
+    scene: "Sur sa tombe, il avait fait graver : « Je vous l'avais bien dit que j'étais malade. » Son épitaphe fait encore rire les promeneurs.",
+    origine: "Du grec « epi », sur, et « taphos », le tombeau : ce qu'on écrit sur la tombe.",
+  },
+  "Libre penseur": {
+    scene: "Au XIXᵉ siècle, les libres penseurs organisaient des banquets le Vendredi saint, en mangeant gras pour défier l'Église.",
+    origine: "Traduction de l'anglais « freethinker », né au XVIIᵉ siècle : celui qui ne pense que par sa propre raison.",
+  },
+  "Amnésie": {
+    scene: "Dans les films, un coup sur la tête, et le héros oublie qui il est. Dans la vraie vie, l'amnésie est plus rare… et beaucoup moins romanesque.",
+    origine: "Du grec « a », privatif, et « mnêsis », la mémoire, comme Mnémosyne, déesse de la Mémoire et mère des Muses.",
+  },
+  "Traumatique": {
+    scene: "Après l'accident, il ne pouvait plus monter en voiture : un souvenir traumatique, qui revenait au moindre coup de frein.",
+    origine: "Du grec « trauma », la blessure. D'abord une blessure du corps, puis, avec Freud, une blessure de l'âme.",
+  },
+  "Larronnesse": {
+    scene: "« Larronnesse ! » hurle la recluse en voyant la bohémienne, persuadée qu'elle lui a volé son enfant.",
+    origine: "Féminin de « larron », le voleur, du latin « latro », le brigand. Hugo l'a ressorti du vieux français dans Notre-Dame de Paris.",
+  },
+  "Primitivité": {
+    scene: "Jung admirait la primitivité de certaines peintures d'enfants : une force brute, sans calcul, qui touche droit au cœur.",
+    origine: "Du latin « primitivus », le premier-né. Le primitif, c'est ce qui vient en premier, avant les couches de la civilisation.",
+  },
+  "Hiérophante": {
+    scene: "À Éleusis, dans l'obscurité, le hiérophante dévoilait aux initiés les objets sacrés, qu'ils devaient taire jusqu'à leur mort.",
+    origine: "Du grec « hieros », sacré, et « phainein », montrer : celui qui montre les choses sacrées.",
+  },
+  "Concrétisme": {
+    scene: "Rêver de mourir et croire qu'on va mourir, c'est, disait Jung, tomber dans le concrétisme : prendre le symbole pour la réalité.",
+    origine: "De « concret », du latin « concretus », épais, solidifié. Une pensée qui solidifie les images au lieu de les lire.",
+  },
+  "Clavicule": {
+    scene: "Une chute de vélo, l'épaule qui heurte le trottoir : la clavicule a cassé net, comme une brindille.",
+    origine: "Du latin « clavicula », la petite clé : l'os aurait la forme d'une ancienne clé, ou d'un petit verrou de l'épaule.",
+  },
+  "Chaldéen": {
+    scene: "Les mages chaldéens lisaient l'avenir dans les étoiles, du haut des tours de Babylone.",
+    origine: "De la Chaldée, ancienne région de Mésopotamie. Ses astronomes étaient si réputés que « chaldéen » a fini par vouloir dire astrologue.",
+  },
+  "Mire": {
+    scene: "Au Moyen Âge, le maître mire examinait l'urine du malade à la lumière, et rendait son verdict d'un air grave.",
+    origine: "Du latin « medicus », le médecin, devenu « mire » en ancien français. L'autre « mire », le point de visée, vient de « mirer », regarder.",
+  },
+  "Pasquedieu": {
+    scene: "« Pasquedieu ! » jure le roi Louis XI dans Notre-Dame de Paris, en comptant ses sous d'un œil méfiant.",
+    origine: "Contraction de « par la Pâque de Dieu ». C'était le juron favori de Louis XI, roi pieux et rusé.",
+  },
+  "Rapinier": {
+    scene: "Hugo décrit des sergents rapiniers, qui saisissent les biens des pauvres et s'en remplissent les poches.",
+    origine: "De « rapine », le pillage, du latin « rapere », ravir, arracher, comme « rapace ».",
+  },
+  "Présidial": {
+    scene: "L'affaire, trop importante pour le petit bailliage, fut renvoyée devant le présidial de la ville.",
+    origine: "Créés par Henri II en 1552, les présidiaux étaient des tribunaux intermédiaires, présidés par des magistrats royaux.",
+  },
+  "Sachette": {
+    scene: "Dans sa cellule murée, la sachette ne voit le monde que par une lucarne, et n'en reçoit que du pain et de l'eau.",
+    origine: "Les sachettes étaient des religieuses vêtues d'un sac en signe de pénitence. Hugo en a fait un personnage déchirant de Notre-Dame de Paris.",
+  },
+  "Houssure": {
+    scene: "Lors de l'entrée du roi, les chevaux défilent sous de lourdes houssures de velours brodées d'or.",
+    origine: "De « housse », la couverture qu'on jetait sur la croupe des chevaux.",
+  },
+  "Campane": {
+    scene: "Aux franges du baldaquin pendent de petites campanes dorées qui tintent au moindre courant d'air.",
+    origine: "Du latin « campana », la cloche, qui a aussi donné « campanile », le clocher isolé des églises italiennes.",
+  },
+  "Maître-autel": {
+    scene: "Au fond de la cathédrale, éclairé par les vitraux, le maître-autel brille de toutes ses dorures.",
+    origine: "« Maître » au sens de principal : c'est l'autel le plus important, celui du chœur, face aux fidèles.",
+  },
+  "Alexandrin": {
+    scene: "« Je suis maître de moi comme de l'univers » : compte sur tes doigts, il y a douze syllabes. Un alexandrin parfait.",
+    origine: "Du Roman d'Alexandre, un poème du XIIᵉ siècle sur Alexandre le Grand, écrit dans ce vers de douze syllabes.",
+  },
+  "Part du lion": {
+    scene: "Trois associés, une seule grosse commande : devine qui a pris la part du lion ? Celui qui signait les chèques.",
+    origine: "D'une fable d'Ésope, reprise par La Fontaine : le lion chasse avec la génisse, la chèvre et la brebis, puis garde tout pour lui.",
+  },
+  "Caulicole": {
+    scene: "Approche-toi d'une colonne corinthienne : entre les feuilles d'acanthe, de petites tiges s'enroulent en volutes. Ce sont les caulicoles.",
+    origine: "Du latin « cauliculus », la petite tige, de « caulis », le chou ou la tige, comme dans « chou-fleur ».",
+  },
 };
