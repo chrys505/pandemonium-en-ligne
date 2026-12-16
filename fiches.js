@@ -12677,4 +12677,317 @@ const fiches = {
     scene: "Dans le village, le jour de l'enterrement, les hommes portaient un crêpe noir au bras. Les enfants ne posaient pas de questions.",
     origine: "Du latin crispus, « frisé, ondulé » : le tissu est légèrement gaufré. La crêpe qu'on mange, ondulée aussi, vient du même mot.",
   },
+  // Série 39 : note du 2026-12-16 (Notre-Dame de Paris, Hugo ; L'Avare, Molière ; expressions)
+  "Adouber": {
+    scene: "Le petit rappeur du quartier attendait une seule chose : que la star du coin le cite en interview. Le jour où c'est arrivé, il s'est senti adoubé.",
+    origine: "D'un mot francique qui voulait dire « frapper ». Pour faire un chevalier, on lui donnait un coup du plat de l'épée sur l'épaule : c'était l'adoubement.",
+  },
+  "Neurotoxine": {
+    scene: "Au restaurant à Tokyo, le cuisinier du fugu a montré son diplôme. Le poisson-globe contient une neurotoxine mortelle ; un seul faux geste suffit.",
+    origine: "De neuro-, « nerf », et toxine, du grec toxikon, le poison dont on enduisait les flèches. Une neurotoxine bloque les messages des nerfs.",
+  },
+  "Modique": {
+    scene: "« Pour la modique somme de deux mille euros, vous aurez la vue sur mer », a dit l'agent immobilier. Elle a ri, puis elle a compris qu'il était sérieux.",
+    origine: "Du latin modicus, « mesuré », de modus, « mesure ». Ce qui est modique reste dans la mesure ; souvent employé avec ironie.",
+  },
+  "Exécrable": {
+    scene: "Il était d'une humeur exécrable ce matin-là : le café renversé, le bus raté, la pluie. Ses collègues ont attendu midi pour lui parler.",
+    origine: "Du latin exsecrabilis, de exsecrari, « maudire ». L'exécrable est ce qu'on maudit, ce qu'on a en horreur.",
+  },
+  "Gangrène": {
+    scene: "Dans le roman de guerre, le médecin doit amputer la jambe du soldat pour arrêter la gangrène. Le soldat écrit à sa mère le soir même.",
+    origine: "Du grec gangraina, « ce qui ronge ». On écrit gangrène, avec un a et un è. Au figuré, la corruption est une gangrène qui ronge un pays.",
+  },
+  "Imbibé": {
+    scene: "Après l'orage, ses chaussures étaient si imbibées qu'elle a marché pieds nus jusqu'à chez elle.",
+    origine: "Du latin imbibere, « boire, absorber ». Chez Hugo : quand l'éponge est imbibée, la mer peut passer dessus sans y faire entrer une larme de plus.",
+  },
+  "Las": {
+    scene: "« Je suis las de répéter la même chose tous les matins », a soupiré le père en ramassant les chaussettes. Les enfants n'ont rien entendu.",
+    origine: "Du latin lassus, « fatigué », qui a aussi donné lassitude. L'exclamation hélas en vient : « ah, las ! ».",
+  },
+  "Se défier de": {
+    scene: "Après deux arnaques sur internet, elle se défie de toutes les offres trop belles. Même des vraies.",
+    origine: "De dé- et fier, « confier » : se défier, c'est retirer sa confiance. À ne pas confondre avec défier quelqu'un, le provoquer.",
+  },
+  "Singularité": {
+    scene: "Sa singularité, c'était de porter un nœud papillon tous les jours, même pour faire ses courses. Tout le quartier le connaissait pour ça.",
+    origine: "Du latin singularis, « seul, unique ». En physique, une singularité est un point où les lois connues ne s'appliquent plus, comme au cœur d'un trou noir.",
+  },
+  "Sur son séant": {
+    scene: "Un bruit de verre brisé, et elle s'est retrouvée sur son séant, le cœur battant. Ce n'était que le chat et un vase.",
+    origine: "Séant est l'ancien participe de seoir, « être assis ». Se dresser sur son séant, c'est passer d'un coup de couché à assis.",
+  },
+  "À la discrétion de": {
+    scene: "Les plats sont servis à volonté, les desserts à la discrétion du chef. Ce soir-là, le chef était généreux.",
+    origine: "De discrétion, au sens ancien de « jugement, liberté de décider ». Être à la discrétion de quelqu'un, c'est dépendre entièrement de sa décision.",
+  },
+  "Coutelas": {
+    scene: "Chez Hugo, dans l'ombre de la cellule, brille soudain la large lame d'un coutelas. Quasimodo veille.",
+    origine: "De l'italien coltellaccio, « grand couteau ». L'anglais cutlass, le sabre des pirates, vient du même mot.",
+  },
+  "Pégase": {
+    scene: "Chez Hugo, le poète Gringoire chevauche dans les régions imaginaires, entre les deux ailes de Pégase. Pendant ce temps, la vraie vie continue sans lui.",
+    origine: "Dans la mythologie grecque, Pégase naît du sang de Méduse. D'un coup de sabot, il fait jaillir une source dont l'eau inspire les poètes.",
+  },
+  "Mignardise": {
+    scene: "Avec le café, le restaurant a servi une assiette de mignardises : macarons, truffes, minuscules tartelettes. Personne n'avait plus faim, tout le monde a mangé.",
+    origine: "De mignard, « gracieux, délicat », de mignon. Le mot désignait d'abord une grâce un peu affectée ; puis les petites douceurs sucrées.",
+  },
+  "Chapiteau": {
+    scene: "Le cirque a monté son chapiteau rouge et jaune sur la place du village. Les enfants ont regardé toute la journée, le nez collé aux barrières.",
+    origine: "Du latin capitellum, « petite tête » : le chapiteau est la tête de la colonne. La tente du cirque a pris ce nom pour son sommet en pointe.",
+  },
+  "Ronde-bosse": {
+    scene: "Au musée, elle a fait le tour de la statue en ronde-bosse trois fois. De chaque côté, le visage semblait changer d'expression.",
+    origine: "De rond et bosse, « relief » : une sculpture en ronde-bosse est en relief de tous côtés. Le bas-relief, lui, reste collé à son fond.",
+  },
+  "Touffu": {
+    scene: "La forêt était si touffue qu'en plein midi il faisait presque nuit sous les arbres. Ils ont suivi les marques rouges sans les quitter des yeux.",
+    origine: "De touffe. Chez Hugo, une sculpture trop chargée est « touffue comme un cœur de chou ».",
+  },
+  "Giron": {
+    scene: "Après dix ans à l'étranger, le joueur est revenu dans le giron de son club formateur. Les supporters l'ont accueilli comme un fils.",
+    origine: "Du francique gêro, « pan de vêtement ». Le giron est l'espace entre la taille et les genoux, où l'on tient un enfant. En architecture, c'est aussi la partie plate d'une marche.",
+  },
+  "Ascendant": {
+    scene: "Sa grand-mère avait un tel ascendant sur la famille qu'un seul de ses regards suffisait à arrêter une dispute.",
+    origine: "Du latin ascendere, « monter ». En astrologie, l'ascendant est le signe qui monte à l'horizon à la naissance, censé dominer le caractère. D'où l'idée d'influence.",
+  },
+  "Plutôt tête de souris que queue de lion": {
+    scene: "On lui proposait un poste obscur dans une grande entreprise ou la direction d'une petite boutique. Il a choisi la boutique : plutôt tête de souris que queue de lion.",
+    origine: "Vieux proverbe, connu aussi en espagnol. Chez Hugo, le poète Gringoire le transforme à sa façon : il aime mieux être tête de mouche que queue de lion.",
+  },
+  "Mal emmanché": {
+    scene: "La soirée était mal emmanchée : le four en panne, les invités en avance, et le chien qui avait mangé le fromage.",
+    origine: "De manche : un outil mal emmanché ne tient pas bien dans la main. Une affaire mal emmanchée part de travers dès le début.",
+  },
+  "Sursis": {
+    scene: "Le propriétaire voulait le chantier fini vendredi. L'architecte a obtenu un sursis d'une semaine en apportant des croissants.",
+    origine: "Participe de surseoir, « remettre à plus tard ». Chez Hugo, Gringoire cherche comment obtenir un sursis pour la condamnée.",
+  },
+  "Faire des gorges chaudes": {
+    scene: "Quand il est tombé dans la piscine en costume, ses collègues en ont fait des gorges chaudes pendant toute l'année.",
+    origine: "Mot de fauconnerie : la gorge chaude était la proie encore tiède qu'on donnait au faucon pour le récompenser. Faire des gorges chaudes, c'est se régaler, ici d'une moquerie.",
+  },
+  "Ni chair ni poisson": {
+    scene: "Son avis sur la question ? Ni chair ni poisson : il était un peu pour, un peu contre, et surtout pressé de changer de sujet.",
+    origine: "Pendant le carême, on mangeait du poisson et non de la viande. Ce qui n'est ni l'un ni l'autre n'a pas de place claire. Chez Hugo, Gringoire rêve d'une mort ni chair ni poisson.",
+  },
+  "Prédestiné": {
+    scene: "Fils et petit-fils de boulanger, il semblait prédestiné au pétrin. Il est devenu danseur, et sa mère lui fait toujours son pain.",
+    origine: "Du latin praedestinare, « destiner d'avance ». Le mot vient de la théologie : certains seraient destinés au salut dès leur naissance.",
+  },
+  "Exaltation": {
+    scene: "En apprenant qu'elle était admise, elle a couru dans tout l'appartement dans un état d'exaltation totale. Les voisins ont frappé au plafond.",
+    origine: "Du latin exaltare, « élever ». L'exaltation élève l'esprit au-dessus de lui-même, jusqu'à l'enthousiasme ou la fièvre.",
+  },
+  "Nœud coulant": {
+    scene: "Au camp scout, ils ont appris le nœud coulant pour accrocher les tentes. L'animateur a bien précisé : jamais autour du cou.",
+    origine: "De couler, « glisser » : la corde glisse dans la boucle et la resserre quand on tire. Chez Hugo, Gringoire préférerait éviter le moindre nœud coulant.",
+  },
+  "Contre-mine": {
+    scene: "Sa sœur avait prévu une farce pour son anniversaire. Il l'a devinée et préparé une contre-mine : c'est elle qui a fini couverte de farine.",
+    origine: "Dans les sièges, l'assaillant creusait une mine sous les murs ; les assiégés creusaient une contre-mine pour la faire s'effondrer. Chez Hugo, Gringoire trouve la sienne gaillarde.",
+  },
+  "Hochequeue": {
+    scene: "Sur le parking du supermarché, un hochequeue trottinait entre les voitures en balançant la queue, comme s'il connaissait le chemin.",
+    origine: "De hocher, « secouer », et queue : l'oiseau agite sans cesse sa longue queue. On l'appelle aussi bergeronnette, parce qu'il suit les troupeaux.",
+  },
+  "Fauvette": {
+    scene: "Au printemps, une fauvette chantait chaque matin dans la haie. Il a fini par enregistrer son chant pour se réveiller avec.",
+    origine: "De fauve, au sens ancien de « roux, brun clair », la couleur de son plumage. Chez Hugo, Gringoire s'encourage : même les fauvettes traversent l'océan.",
+  },
+  "Traquet": {
+    scene: "En randonnée, un petit traquet les a suivis de piquet en piquet, en agitant les ailes à chaque fois qu'il se posait.",
+    origine: "Mot d'origine discutée, qui imite peut-être un bruit sec. Le traquet était la pièce qui claque sur la meule du moulin ; l'oiseau, toujours en mouvement, a pris le même nom.",
+  },
+  "Rasséréner": {
+    scene: "Après l'opération, un seul sourire du chirurgien a suffi à rasséréner toute la famille dans la salle d'attente.",
+    origine: "De serein, « clair, calme » : rasséréner, c'est rendre le ciel serein après l'orage. Chez Hugo, la gaieté du jeune frère rassérénait autrefois l'archidiacre.",
+  },
+  "Stagnant": {
+    scene: "Les moustiques adorent l'eau stagnante de la soucoupe sous le pot de fleurs. Depuis qu'il la vide, il dort mieux.",
+    origine: "Du latin stagnare, de stagnum, « étang ». L'eau stagnante ne coule pas ; au figuré, une économie ou une âme stagnante n'avance plus.",
+  },
+  "Pernocter": {
+    scene: "Chez Hugo, l'archidiacre rappelle les règles à son frère étudiant : ne pas pernocter hors du collège sans raison. Le frère n'en a jamais tenu compte.",
+    origine: "Du latin pernoctare, de nox, noctis, « nuit » : passer la nuit dehors. L'espagnol a gardé le mot dans l'usage courant.",
+  },
+  "Antienne": {
+    scene: "« Range ta chambre, range ta chambre » : toujours la même antienne. Il a fini par la ranger, juste pour entendre autre chose.",
+    origine: "Du latin ecclésiastique antiphona, du grec, « chant qui répond ». L'antienne se répète avant et après chaque psaume ; d'où le sens de refrain lassant.",
+  },
+  "Contrition": {
+    scene: "Il est arrivé avec des fleurs et un air de contrition si sincère qu'elle n'a pas pu rester fâchée plus de cinq minutes.",
+    origine: "Du latin contritio, « broiement », de conterere, « broyer » : le cœur est comme broyé par le regret de sa faute.",
+  },
+  "Bourrelé de remords": {
+    scene: "Bourrelé de remords, il a rapporté au magasin le chocolat qu'il avait oublié de payer. Le caissier n'en revenait pas.",
+    origine: "De bourreler, « torturer », de bourreau. Le remords agit comme un bourreau intérieur. Chez Hugo, l'étudiant ruiné se dit bourrelé de remords et de créanciers.",
+  },
+  "Lapider": {
+    scene: "Sur les réseaux, la chanteuse a été lapidée pour une simple phrase maladroite. Elle a coupé son téléphone une semaine.",
+    origine: "Du latin lapidare, de lapis, « pierre ». La lapidation est un supplice très ancien ; au figuré, on lapide quelqu'un de critiques.",
+  },
+  "Lézardé": {
+    scene: "Le vieux mur du jardin était lézardé de partout. Des fleurs sauvages avaient poussé dans chaque fissure.",
+    origine: "De lézard : les fissures qui courent en zigzag sur un mur ressemblent à des lézards. Chez Hugo, la lumière s'échappe des murs lézardés de la taverne.",
+  },
+  "Barbouillage": {
+    scene: "Son fils de trois ans a fait un grand barbouillage sur le mur du salon. Elle l'a pris en photo avant de nettoyer.",
+    origine: "De barbouiller, mot d'origine discutée. Chez Hugo, l'enseigne de la taverne des truands est un merveilleux barbouillage.",
+  },
+  "Couvre-feu": {
+    scene: "Pendant le couvre-feu, les rues vides de la ville avaient quelque chose d'irréel. Seuls les chats se promenaient.",
+    origine: "Au Moyen Âge, une cloche sonnait le soir pour qu'on couvre les feux, afin d'éviter les incendies. Le mot a pris le sens d'interdiction de sortir.",
+  },
+  "Serpe": {
+    scene: "Son grand-père taillait la haie à la serpe, d'un geste sec et précis. Il disait que le taille-haie électrique ne comprenait rien aux arbres.",
+    origine: "Du latin populaire sarpa, de sarpere, « tailler la vigne ». Un visage taillé à la serpe a des traits durs et anguleux.",
+  },
+  "Estramaçon": {
+    scene: "Chez Hugo, avant l'assaut, les truands sortent leurs armes de sous les tables : une serpe, une cognée, un gros estramaçon.",
+    origine: "De l'italien stramazzone, coup donné du tranchant. L'estramaçon était une épée longue et lourde, faite pour frapper de taille.",
+  },
+  "Luminaire": {
+    scene: "Dans la boutique de design, un luminaire en forme de nuage coûtait plus cher que son loyer. Il l'a photographié et il est reparti.",
+    origine: "Du latin luminare, « astre, lumière ». Chez Hugo, le vrai luminaire de la taverne n'est pas la chandelle, c'est le grand feu de la cheminée.",
+  },
+  "Tourbe": {
+    scene: "En Irlande, dans le pub du village, un feu de tourbe brûlait doucement. L'odeur fumée imprégnait les pulls de tout le monde.",
+    origine: "Mot d'origine germanique. La tourbe se forme lentement dans les marais, à partir de plantes mortes ; séchée, elle brûle comme du bois.",
+  },
+  "Bassinet": {
+    scene: "Après des semaines à négocier, son colocataire a fini par cracher au bassinet pour la nouvelle machine à laver.",
+    origine: "Petit bassin : c'était un casque arrondi et le plateau de la quête à l'église. Cracher au bassinet, c'est y déposer son argent, de mauvaise grâce.",
+  },
+  "Cotte de mailles": {
+    scene: "À la fête médiévale, il a essayé une cotte de mailles. Quinze kilos : il a compris pourquoi les chevaliers avaient besoin d'aide pour monter à cheval.",
+    origine: "Cotte vient du francique et désignait une tunique ; la maille est chacun des petits anneaux de fer. Chez Hugo, les truands s'en arment pour l'assaut.",
+  },
+  "Vireton": {
+    scene: "Au musée de l'Armée, une vitrine montre des viretons : de courtes flèches d'arbalète aux ailettes posées en biais.",
+    origine: "De virer, « tourner » : les ailettes inclinées faisaient tourner le trait sur lui-même en vol, ce qui le rendait plus précis.",
+  },
+  "Sagette": {
+    scene: "Dans la vieille ballade, l'amoureux se dit blessé par la sagette de Cupidon. Les élèves ont dû chercher le mot.",
+    origine: "Du latin sagitta, « flèche », qui a aussi donné Sagittaire, l'archer du zodiaque.",
+  },
+  "Miséricorde": {
+    scene: "Au musée, sous la vitrine des épées, un poignard très fin portait une étiquette : miséricorde. Le guide a expliqué son usage, et la classe s'est tue.",
+    origine: "Du latin misericordia, « cœur sensible au malheur ». Le poignard portait ce nom parce qu'il servait à achever l'adversaire, ou à le forcer à demander grâce.",
+  },
+  "Cul-de-jatte": {
+    scene: "Chez Hugo, à la Cour des miracles, même les culs-de-jatte s'arment pour l'assaut et passent entre les jambes des buveurs.",
+    origine: "La jatte est un bol large. On appelait ainsi les personnes privées de jambes qui se déplaçaient assises dans une sorte de jatte en bois.",
+  },
+  "Panoplie": {
+    scene: "Pour son premier jour de randonnée, il avait toute la panoplie : bâtons, gourde, casquette, guêtres. Il a eu une ampoule au bout d'un kilomètre.",
+    origine: "Du grec panoplia, « armure complète », de pan, « tout », et hoplon, « arme ». Aujourd'hui, une panoplie de pompier est un déguisement d'enfant.",
+  },
+  "Lèchefrite": {
+    scene: "Pour le poulet du dimanche, sa grand-mère glissait une lèchefrite dessous et arrosait la viande avec le jus toutes les dix minutes.",
+    origine: "Mot ancien d'origine discutée. Chez Hugo, dans la taverne, la lèchefrite où pétille la graisse fait un glapissement continu.",
+  },
+  "Tison": {
+    scene: "À la fin de la veillée, il ne restait que quelques tisons rouges. Ils sont restés là à les regarder, sans parler, jusqu'à minuit.",
+    origine: "Du latin titio, « tison ». Chez Hugo, un étudiant philosophe regarde les étincelles du feu et y voit des mondes.",
+  },
+  "Mistigri": {
+    scene: "Personne ne voulait annoncer la mauvaise nouvelle au patron. Chacun a essayé de refiler le mistigri, et c'est le stagiaire qui y est allé.",
+    origine: "Dans un jeu de cartes ancien, le mistigri est le valet de trèfle : celui qui le garde à la fin a perdu. On cherche donc à le refiler au voisin.",
+  },
+  "Nasillard": {
+    scene: "Au téléphone, la voix nasillarde de l'annonce automatique répétait la même phrase. Il a fini par raccrocher.",
+    origine: "De nasiller, « parler du nez », du latin nasus, « nez ». Chez Hugo, un truand à l'accent nasillard lance ses plaisanteries.",
+  },
+  "De pied en cap": {
+    scene: "Pour son premier mariage en tant que témoin, il s'était habillé de pied en cap chez le tailleur. Même ses chaussettes étaient assorties.",
+    origine: "Cap vient du latin caput, « tête ». Chez Hugo, le jeune étudiant est armé de pied en cap, si bien qu'on ne voit plus que son nez.",
+  },
+  "Brouhaha": {
+    scene: "Dans le brouhaha de la cantine, elle n'a pas entendu son prénom. Il a fallu que son amie lui tape sur l'épaule.",
+    origine: "Mot d'origine discutée, peut-être venu d'une formule hébraïque déformée dans les farces du Moyen Âge. Il imite en tout cas le bruit confus des voix.",
+  },
+  "Se gargariser de": {
+    scene: "Depuis son unique but de la saison, il s'en gargarise à chaque repas de famille. Tout le monde connaît l'action par cœur.",
+    origine: "Du grec gargarizein, mot qui imite le bruit de l'eau dans la gorge. Se gargariser de ses mots, c'est les faire rouler longuement, avec plaisir.",
+  },
+  "Glabre": {
+    scene: "Après deux ans de barbe, il s'est rasé. Avec son visage glabre, ses propres enfants ne l'ont pas reconnu.",
+    origine: "Du latin glaber, « sans poils, lisse ». Chez Hugo, un truand ivre se moque de la mine glabre de son voisin.",
+  },
+  "Mégissier": {
+    scene: "À Millau, la ville du gant, un vieux mégissier lui a montré comment il assouplissait les peaux d'agneau. On aurait dit de la soie.",
+    origine: "De mégis, un bain à base d'alun qui sert à préparer les peaux fines. Chez Hugo, les mégissiers font partie des cinq métiers de la vieille Paris.",
+  },
+  "Baudroyeur": {
+    scene: "Chez Hugo, un étudiant ivre récite les cinq métiers de Paris : tanneurs, mégissiers, baudroyeurs, boursiers et sueurs. Personne ne l'écoute.",
+    origine: "De baudroi, ancien nom du cuir apprêté pour les baudriers. Le baudroyeur préparait les cuirs des ceintures et des courroies.",
+  },
+  "Fougueux": {
+    scene: "Le cheval était si fougueux que personne n'osait le monter. Une petite fille de douze ans a fini par l'apprivoiser.",
+    origine: "De fougue, de l'italien foga, « ardeur, élan ». Ce qui est fougueux est emporté par sa propre énergie.",
+  },
+  "Aux aguets": {
+    scene: "Le chat est resté aux aguets devant le trou de la plinthe toute la soirée. La souris, elle, avait déménagé depuis longtemps.",
+    origine: "De l'ancien agait, « guet », de guetter. Chez Hugo, Quasimodo veille aux aguets du haut de la tour, l'œil tour à tour sur la cellule et sur Paris.",
+  },
+  "Acculé": {
+    scene: "Acculé par les questions des journalistes, le ministre a fini par reconnaître qu'il n'avait pas lu le rapport.",
+    origine: "De cul, au sens de « fond » : être acculé, c'est être poussé jusqu'au fond, dos au mur. Chez Hugo, Notre-Dame est acculée à la Seine, sans issue.",
+  },
+  "Mauvaise herbe croît toujours": {
+    scene: "« Il a encore grandi, celui-là ! — Mauvaise herbe croît toujours », a répondu sa mère en lui ébouriffant les cheveux.",
+    origine: "Proverbe ancien : la mauvaise herbe pousse partout et sans soin. Chez Molière, dans L'Avare, il sert à se moquer gentiment d'un grand enfant.",
+  },
+  "Répugnance": {
+    scene: "Elle avait une telle répugnance pour les araignées qu'elle a dormi sur le canapé plutôt que d'en déloger une de sa chambre.",
+    origine: "Du latin repugnare, « combattre contre », de pugna, « combat ». La répugnance, c'est tout le corps qui résiste.",
+  },
+  "Traverses": {
+    scene: "Après bien des traverses, un dossier perdu, une grève, un déménagement, ils ont enfin pu se marier.",
+    origine: "De traverser : la traverse est ce qui se met en travers du chemin. Chez Molière, on parle des déplaisirs que causent de pareilles traverses en amour.",
+  },
+  "Bienséance": {
+    scene: "Par bienséance, il a goûté au plat de la belle-mère, qu'il détestait. Il en a même repris, par excès de politesse.",
+    origine: "De bien et séant, « qui convient », de seoir. La bienséance est ce qui sied, ce qui convient en société.",
+  },
+  "Scrupuleux": {
+    scene: "Comptable scrupuleux, il a recompté trois fois une erreur de deux centimes. Il l'a trouvée à minuit.",
+    origine: "Du latin scrupulus, « petit caillou pointu » : le caillou dans la sandale qui gêne à chaque pas. Le scrupule est une petite gêne de conscience.",
+  },
+  "Éconduire": {
+    scene: "Il a tenté sa chance avec une rose et un poème. Elle l'a éconduit poliment, mais elle a gardé le poème.",
+    origine: "De conduire, avec é- : reconduire hors de chez soi. Éconduire, c'est renvoyer quelqu'un, surtout un prétendant.",
+  },
+  "Désabuser": {
+    scene: "Après vingt ans de politique locale, il était désabusé : plus aucune promesse ne lui faisait d'effet.",
+    origine: "De abuser, au sens ancien de « tromper ». Désabuser, c'est détromper ; le désabusé a perdu ses illusions.",
+  },
+  "Coquette": {
+    scene: "À quatre-vingt-dix ans, sa grand-mère était toujours coquette : rouge à lèvres et collier de perles, même pour aller à la pharmacie.",
+    origine: "De coq : la coquette se pavane comme un coq dans la basse-cour. Chez Molière, le mot désigne la femme qui cherche à plaire.",
+  },
+  "Aller sur les brisées de": {
+    scene: "Chez Molière, Harpagon s'emporte contre son fils : « Tu as l'audace d'aller sur mes brisées ? » Ils aiment la même jeune femme.",
+    origine: "Mot de chasse : les brisées sont les branches cassées qui marquent le passage d'une bête. Aller sur les brisées de quelqu'un, c'est chasser sur sa piste.",
+  },
+  "Déférer": {
+    scene: "Par respect pour son grand-père, il a déféré à son avis et vendu la vieille voiture. Il le regrette encore chaque été.",
+    origine: "Du latin deferre, « porter vers ». Déférer, c'est céder par respect ; en droit, c'est porter une affaire devant un juge.",
+  },
+  "En tout bien tout honneur": {
+    scene: "« Je t'invite à dîner, en tout bien tout honneur ! » a-t-il précisé en rougissant. Elle a souri et accepté.",
+    origine: "Formule ancienne qui garantit des intentions honnêtes. Chez Molière, on l'emploie pour des gens qui s'aiment honnêtement, en vue du mariage.",
+  },
+  "Jeter son dévolu sur": {
+    scene: "Au refuge, elle hésitait entre dix chats. Elle a jeté son dévolu sur le plus vieux, celui que personne ne regardait.",
+    origine: "Mot de droit de l'Église : un bénéfice dévolu était une charge vacante qu'on pouvait réclamer. Jeter son dévolu, c'était la revendiquer.",
+  },
+  "Advenir": {
+    scene: "Ils ont réservé le voyage sans savoir si la grève serait finie. Advienne que pourra, a dit sa mère en fermant la valise.",
+    origine: "Du latin advenire, « arriver ». Le mot reste dans des formules solennelles : advienne que pourra, quoi qu'il advienne.",
+  },
 };
