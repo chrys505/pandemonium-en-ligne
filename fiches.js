@@ -13003,4 +13003,229 @@ const fiches = {
     scene: "Chez Hugo, le jour de l'amende honorable, une haie de sergents et de hacquebutiers tient la foule à distance du parvis de Notre-Dame.",
     origine: "De hacquebute, avec le suffixe -ier des métiers. Le hacquebutier est l'ancêtre de l'arquebusier, puis du mousquetaire.",
   },
+  // Série 41 : oubliés retrouvés en relisant les notes (Hugo, Molière, Jung)
+  "Aberrance": {
+    scene: "Payer trois euros pour une bouteille d'eau au cinéma, pour lui c'était une aberrance. Il a quand même acheté du pop-corn.",
+    origine: "Du latin aberrare, « s'écarter du chemin ». L'aberrance, comme l'aberration, s'éloigne de la route normale.",
+  },
+  "Amulette": {
+    scene: "Chez Hugo, l'Égyptienne porte toujours sur elle une petite amulette. Elle croit qu'elle l'aidera un jour à retrouver sa mère.",
+    origine: "Du latin amuletum, objet qu'on porte pour écarter le mal. On en trouve dans toutes les civilisations, des scarabées égyptiens aux mains de Fatma.",
+  },
+  "Arceau": {
+    scene: "Dans le jardin de sa grand-mère, des roses grimpaient sur des arceaux de fer. En juin, on passait dessous comme dans un tunnel parfumé.",
+    origine: "Du latin arcus, « arc ». Chez Hugo, la messe résonne sous les arceaux brumeux de la cathédrale.",
+  },
+  "Archegaye": {
+    scene: "Chez Hugo, la nuit de l'assaut, les truands brandissent des fourches, des faux et des archegayes sous les tours de Notre-Dame.",
+    origine: "Variante ancienne de zagaie, la lance légère, mot venu de l'arabe par l'espagnol. Hugo aime ressortir ces vieux noms d'armes.",
+  },
+  "Attouchement": {
+    scene: "Chez Hugo, dans la nuit, l'Égyptienne croit sentir sur ses lèvres un attouchement de feu. Elle se réveille en sursaut.",
+    origine: "De toucher. Le mot désigne un contact léger ; il prend souvent un sens intime, ou médical pour les gestes de guérison des anciens rois.",
+  },
+  "Bigaille": {
+    scene: "Chez Hugo, les lanières du fouet sont garnies de pointes acérées, comme des pattes de bigailles. La foule regarde sans pitié.",
+    origine: "Mot ancien, employé surtout aux Antilles, pour les moucherons et petits insectes qui piquent. Hugo s'en sert pour une image cruelle.",
+  },
+  "Ciselure": {
+    scene: "Sur la vieille montre de son grand-père, la ciselure du couvercle représentait un cerf. Elle passait des heures à la regarder.",
+    origine: "De ciseler, de ciseau. Le ciseleur creuse le métal avec un petit outil tranchant pour y faire naître des motifs.",
+  },
+  "Cordeau": {
+    scene: "Son voisin tond sa pelouse si droit qu'on la dirait tirée au cordeau. Il recommence quand une ligne dévie d'un centimètre.",
+    origine: "Petite corde : les jardiniers et les maçons tendent un cordeau entre deux piquets pour tracer droit. D'où « tiré au cordeau », parfaitement aligné.",
+  },
+  "Cordelier": {
+    scene: "Chez Hugo, un étudiant parle d'un cordelier, un moine franciscain reconnaissable à la corde nouée autour de sa taille.",
+    origine: "De corde : les franciscains portent une corde à trois nœuds. Pendant la Révolution, le club des Cordeliers se réunissait dans leur ancien couvent.",
+  },
+  "Défrayer": {
+    scene: "Le festival les a défrayés : train, hôtel et repas payés. Ils ont joué gratuitement, mais avec le sourire.",
+    origine: "De l'ancien frait, « frais ». Défrayer, c'est prendre les frais en charge ; défrayer la chronique, c'est fournir aux journaux de quoi parler.",
+  },
+  "Dorloterie": {
+    scene: "Chez Hugo, le capitaine est mis fort galamment, avec des touffes de dorloterie, la grande élégance d'alors.",
+    origine: "Vieux mot de mercerie : la dorloterie regroupait les petits ornements, rubans et franges. Il est de la famille de dorloter, choyer.",
+  },
+  "Exutoire": {
+    scene: "Après ses journées au bureau, la boxe était son exutoire. Elle tapait dans le sac et rentrait apaisée.",
+    origine: "Du latin exuere, « dépouiller, ôter ». En médecine ancienne, un exutoire était une plaie entretenue pour évacuer les humeurs ; au figuré, une soupape.",
+  },
+  "Feurre": {
+    scene: "Dans le vieux Paris, des marchands vendaient le feurre, la paille, pour garnir les lits et nourrir les bêtes.",
+    origine: "Mot ancien, d'origine germanique, pour la paille des céréales. Le mot fourrage est de la même famille.",
+  },
+  "Fredon": {
+    scene: "Toute la matinée, un fredon lui trottait dans la tête. Elle ne retrouvait ni le titre ni le chanteur.",
+    origine: "Vieux mot qui a donné fredonner, chanter à mi-voix, bouche presque fermée.",
+  },
+  "Galamment": {
+    scene: "Il a galamment cédé sa place dans le bus à une dame âgée, qui l'a remercié en lui donnant un bonbon.",
+    origine: "De galant, de l'ancien galer, « s'amuser ». Chez Hugo, le capitaine se croit galant ; il est surtout libertin.",
+  },
+  "Géhenne": {
+    scene: "Pour lui, les embouteillages du lundi matin étaient une véritable géhenne. Il a fini par acheter un vélo.",
+    origine: "De l'hébreu Gê-Hinnom, « vallée de Hinnom », près de Jérusalem, où l'on brûlait les ordures. Le nom est devenu celui de l'enfer.",
+  },
+  "Glaire": {
+    scene: "Pour dorer la pâte, la recette disait d'utiliser la glaire de l'œuf. Elle a dû chercher le mot : c'était simplement le blanc.",
+    origine: "Du latin populaire claria, de clarus, « clair ». La glaire est le blanc de l'œuf, puis tout liquide visqueux du corps.",
+  },
+  "Gonnelle": {
+    scene: "Chez Hugo, Gringoire préfère sa gonnelle jaune et rouge aux armures des cavaliers. Elle fait moins de bruit en marchant.",
+    origine: "De l'ancien gonne, « robe », qui a aussi donné l'anglais gown. La gonnelle était une longue tunique.",
+  },
+  "Gorrin": {
+    scene: "Chez Hugo, Gringoire se console de son costume ridicule : le dieu Apollon lui-même a bien gardé les gorrines chez le roi Admète.",
+    origine: "De l'ancien gorre, « truie ». Le gorrin, ou la gorrine, est le jeune cochon. Dans le mythe, Apollon fut berger chez Admète, et Hugo s'amuse à lui donner des cochons.",
+  },
+  "Gosier": {
+    scene: "Après trois heures de concert, il avait le gosier sec. Il a vidé une bouteille d'eau d'un trait.",
+    origine: "Mot ancien d'origine gauloise. Chanter à plein gosier, c'est chanter de toute sa voix.",
+  },
+  "Hardiment": {
+    scene: "Le petit garçon s'est hardiment avancé vers le chien du voisin. Le chien s'est couché sur le dos pour avoir des caresses.",
+    origine: "De hardi, du francique hardjan, « rendre dur ». Hardiment, c'est avec un cœur endurci contre la peur.",
+  },
+  "Lapis-lazuli": {
+    scene: "Au Louvre, elle a vu un petit scarabée égyptien en lapis-lazuli. Le bleu était si profond qu'on aurait dit une nuit étoilée.",
+    origine: "Du latin lapis, « pierre », et lazuli, d'un mot persan pour le bleu, qui a aussi donné azur. Les peintres en tiraient le bleu outremer.",
+  },
+  "Lestement": {
+    scene: "Le chat a sauté lestement sur le rebord de la fenêtre, puis il a regardé tout le monde de haut.",
+    origine: "De leste, de l'italien lesto, « agile ». Le mot peut aussi vouloir dire « avec trop de légèreté » : une affaire menée lestement.",
+  },
+  "Logette": {
+    scene: "Chez Hugo, l'Égyptienne vit cachée dans une logette en haut de Notre-Dame. Elle s'habille dans un coin, de peur d'être vue.",
+    origine: "Petite loge. Le mot désigne une pièce minuscule, une cellule ou un petit balcon couvert.",
+  },
+  "Mahomerie": {
+    scene: "Dans un vieux récit des croisades, le chroniqueur parle d'une mahomerie pour désigner une mosquée. Le mot surprend aujourd'hui.",
+    origine: "Mot du Moyen Âge, formé sur le nom de Mahomet. Il est sorti de l'usage ; on dit mosquée.",
+  },
+  "Matrulle": {
+    scene: "Chez Hugo, le capitaine n'a pas un sou pour payer la chambre, et la matrulle exige d'être payée d'avance.",
+    origine: "Mot d'argot ancien, que Hugo reprend. La matrulle tient un bouge où l'on loue des chambres pour des rendez-vous.",
+  },
+  "Messire": {
+    scene: "Dans le film de chevaliers, l'écuyer s'incline : « Messire, votre cheval est prêt. » Les enfants l'ont répété toute la soirée.",
+    origine: "De mes, « mon », et sire. On le donnait aux seigneurs et aux personnes de rang ; il est resté dans les romans de chevalerie.",
+  },
+  "Monceau": {
+    scene: "Sur son bureau, un monceau de copies attendait d'être corrigé. Il a décidé de commencer par un café.",
+    origine: "Du latin populaire monticellus, « petite montagne ». Le parc Monceau, à Paris, garde ce vieux mot.",
+  },
+  "Nénie": {
+    scene: "Dans l'Antiquité romaine, des pleureuses chantaient des nénies derrière le cortège funèbre.",
+    origine: "Du latin nenia, chant de deuil. En latin, le mot voulait aussi dire chanson enfantine, bagatelle.",
+  },
+  "Oratoire": {
+    scene: "Au concours d'éloquence, son talent oratoire a fait lever toute la salle. Pourtant, une heure avant, il tremblait dans les toilettes.",
+    origine: "Du latin orare, « parler, prier ». D'où les deux sens : l'art de l'orateur, et la petite chapelle où l'on prie.",
+  },
+  "Pandare": {
+    scene: "Dans une vieille comédie, le valet joue les pandares : il porte les billets doux et arrange les rendez-vous secrets.",
+    origine: "De Pandaros, personnage de la légende de Troie qui favorise les amours de sa nièce. À ne pas confondre avec pendard, l'injure de Molière, qu'on entend presque pareil.",
+  },
+  "Papiste": {
+    scene: "Dans le roman sur les guerres de Religion, les protestants traitent leurs voisins de papistes, et les catholiques répondent par huguenots.",
+    origine: "De pape. Le mot a été lancé par les protestants au XVIe siècle pour se moquer des catholiques, fidèles au pape.",
+  },
+  "Peinard": {
+    scene: "Dimanche, il est resté peinard sur son canapé, téléphone éteint, avec une série et un plaid.",
+    origine: "Mot d'argot du XIXe siècle, sans doute formé sur peine : celui qui évite la peine. On écrit peinard ou pénard.",
+  },
+  "Pentamètre": {
+    scene: "En cours de latin, le professeur a scandé un pentamètre en tapant sur la table. Toute la classe a tapé avec lui.",
+    origine: "Du grec pente, « cinq », et metron, « mesure ». Chez les Grecs et les Latins, il allait souvent par deux avec l'hexamètre.",
+  },
+  "Hexamètre": {
+    scene: "Elle a appris que l'Odyssée était écrite en hexamètres, et s'est amusée à compter les pieds sur la première phrase. Elle s'est perdue au troisième.",
+    origine: "Du grec hex, « six », et metron, « mesure ». C'est le grand vers de l'épopée antique, chez Homère comme chez Virgile.",
+  },
+  "Piteusement": {
+    scene: "Après avoir promis une victoire facile, l'équipe a piteusement perdu cinq à zéro. Personne n'a osé parler dans le vestiaire.",
+    origine: "De piteux, de pitié : qui fait pitié. Chez Hugo, Gringoire avoue piteusement que son costume est un prodigieux accoutrement.",
+  },
+  "Prévôtal": {
+    scene: "Dans le roman historique, le voleur est jugé par la cour prévôtale, une justice rapide et sans appel.",
+    origine: "De prévôt, du latin praepositus, « placé devant ». Le prévôt était un officier de justice ; une cour prévôtale jugeait sans délai.",
+  },
+  "Promulguer": {
+    scene: "Le président a promulgué la loi un vendredi soir. Dès lundi, tout le monde en parlait au café.",
+    origine: "Du latin promulgare, « afficher, faire connaître ». Une loi votée n'entre en vigueur qu'une fois promulguée. Jung parle du pape qui promulgua un dogme.",
+  },
+  "Pugnalade": {
+    scene: "Chez Hugo, l'étudiant Jehan minimise ses bagarres : quelques méchantes gifles et pugnalades distribuées en bonne guerre.",
+    origine: "De l'italien pugnalata, « coup de poignard », de pugnale, « poignard ». Le mot a vécu en français au XVIe siècle, puis il a disparu.",
+  },
+  "Quenaille": {
+    scene: "Chez Hugo, le capitaine se soucie bien peu de cet amas de quenailles massé sur la place. Il ne regarde que sa fiancée.",
+    origine: "Forme ancienne et populaire de canaille, de l'italien canaglia, « troupe de chiens ».",
+  },
+  "Radotage": {
+    scene: "« Encore tes radotages sur la guerre d'Algérie, papy ! » Puis tout le monde s'est tu pour écouter la suite.",
+    origine: "De radoter, mot d'origine discutée : parler sans suite, comme quelqu'un qui retombe en enfance.",
+  },
+  "Rouage": {
+    scene: "Après dix ans au ministère, elle connaissait tous les rouages de l'administration. Elle savait à quelle porte frapper.",
+    origine: "De roue : un rouage est une roue dentée d'un mécanisme. Au figuré, chaque personne ou service qui fait tourner une organisation.",
+  },
+  "Sépulcral": {
+    scene: "Dans la vieille maison, une voix sépulcrale a répondu « entrez ». C'était le grand-père, enrhumé.",
+    origine: "De sépulcre, du latin sepulcrum, « tombeau ». Chez Hugo, les évêques de marbre sont agenouillés sur les pierres sépulcrales du chœur.",
+  },
+  "Suif": {
+    scene: "Dans la maison de ses arrière-grands-parents, on s'éclairait avec des chandelles de suif. L'odeur, disait-on, était terrible.",
+    origine: "Du latin sebum, « graisse », qui a aussi donné sébum. Maupassant a appelé l'héroïne d'une célèbre nouvelle Boule de suif.",
+  },
+  "Taillis": {
+    scene: "Le lièvre a disparu dans le taillis. Le chien a aboyé, mais n'a pas osé y entrer.",
+    origine: "De tailler : on coupe les arbres, et les rejets repoussent en buissons serrés. Chez Hugo, une haie de soldats forme un taillis de piques.",
+  },
+  "Torchis": {
+    scene: "Ils ont acheté une vieille maison normande à colombages. Pour réparer les murs en torchis, le maçon a mélangé de la terre, de la paille et de l'eau.",
+    origine: "De torche, au sens ancien de « poignée de paille tordue ». On garnissait les murs de ces torches enduites de terre.",
+  },
+  "Truage": {
+    scene: "Chez Hugo, le capitaine fouille ses poches : il n'a pas un sou pour acquitter le truage du galetas.",
+    origine: "De l'ancien treu, « tribut », du latin tributum : un droit, une redevance à payer. Hugo l'emploie pour le prix de la chambre.",
+  },
+  "Unicorne": {
+    scene: "Chez Hugo, l'étudiant ivre jure qu'il est plus cornu qu'un unicorne. Il ne sait plus très bien ce qu'il dit.",
+    origine: "Du latin unicornis, « à une seule corne ». L'anglais a gardé unicorn ; le français a préféré licorne.",
+  },
+  "Onzain": {
+    scene: "Chez Hugo, l'étudiant Jehan supplie son frère : il voudrait de quoi aller boire, quelques onzains, et un laquais pour se promener.",
+    origine: "D'onze : une pièce valant onze deniers. En poésie, un onzain est une strophe de onze vers.",
+  },
+  "Ventru": {
+    scene: "Le notaire ventru de la vieille photo était son arrière-grand-père. Personne dans la famille n'avait hérité de son appétit.",
+    origine: "De ventre. Chez Hugo, quelqu'un veut être ventru comme un pape.",
+  },
+  "Vrille": {
+    scene: "Quand son équipe a perdu en finale, son oncle est parti en vrille : il a juré qu'il ne regarderait plus jamais de football. Il était devant le match suivant.",
+    origine: "Du latin viticula, « petite vigne » : la vrille est la tige en spirale par laquelle la vigne s'accroche. L'outil et l'avion en vrille tournent pareil.",
+  },
+  "Égrugeoir": {
+    scene: "Dans la cuisine de sa grand-mère, un petit égrugeoir en bois servait à écraser le gros sel. Elle le lui a donné en souvenir.",
+    origine: "D'égruger, « réduire en grains », de gruger, « broyer ». Gruger quelqu'un, c'est à l'origine le croquer, le dépouiller.",
+  },
+  "Vilotière": {
+    scene: "Chez Hugo, l'étudiant ivre lève son verre à la vilotière du pont. Le mot est vieux, le sens assez clair.",
+    origine: "Vieux mot, sans doute de la famille de ville : la femme qui court la ville. Hugo puise dans le vocabulaire du Moyen Âge.",
+  },
+  "Végéter": {
+    scene: "Il végétait depuis deux ans dans un poste sans avenir. Un matin, il a posé sa démission et s'est inscrit en cuisine.",
+    origine: "Du latin vegetare, « animer, faire croître ». Végéter, c'est vivre comme une plante : on pousse, mais on ne bouge pas.",
+  },
+  "Voracité": {
+    scene: "Le chiot a englouti sa gamelle avec une telle voracité qu'il a fini avec la tête dedans.",
+    origine: "Du latin vorax, de vorare, « dévorer ». La voracité, c'est l'appétit sans limite, pour la nourriture ou pour le pouvoir.",
+  },
+  "Boullaye": {
+    scene: "Chez Hugo, les sergents du guet frayent un passage dans la foule à grands coups de boullayes.",
+    origine: "Mot ancien que Hugo emploie pour une verge ou un bâton, peut-être de la même famille que bouleau, dont on faisait les verges.",
+  },
 };
