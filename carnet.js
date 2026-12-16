@@ -2606,4 +2606,7 @@ const carnet = {
   "En tout bien tout honneur": "16 décembre 2026",
   "Jeter son dévolu sur": "16 décembre 2026",
   "Advenir": "16 décembre 2026",
+  "Ais": "16 décembre 2026",
+  "Hacquebute": "16 décembre 2026",
+  "Hacquebutier": "16 décembre 2026",
 };

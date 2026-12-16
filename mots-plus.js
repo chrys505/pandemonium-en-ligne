@@ -3464,5 +3464,9 @@ const motsPlus = [
   ["Déférer", "Céder par respect à l'avis de quelqu'un ; en droit, traduire devant un tribunal.", "to defer ; to refer to court", "deferir ; llevar ante el tribunal"],
   ["En tout bien tout honneur", "Sans mauvaise intention, de façon honnête.", "with honourable intentions", "con buenas intenciones"],
   ["Jeter son dévolu sur", "Choisir, fixer son choix sur quelque chose ou quelqu'un.", "to set one's sights on", "echar el ojo a"],
-  ["Advenir", "Arriver, se produire (« advienne que pourra »).", "to happen", "acontecer, suceder"]
+  ["Advenir", "Arriver, se produire (« advienne que pourra »).", "to happen", "acontecer, suceder"],
+  // Note du 2026-12-16 (oubliés de Notre-Dame de Paris, Hugo)
+  ["Ais", "Vieux mot : planche de bois (« les ais de l'escalier »).", "plank, board", "tabla, tablón"],
+  ["Hacquebute", "Ancienne arme à feu portative, ancêtre de l'arquebuse.", "hackbut (early firearm)", "arcabuz primitivo"],
+  ["Hacquebutier", "Soldat armé d'une hacquebute.", "hackbutter", "arcabucero"]
 ];

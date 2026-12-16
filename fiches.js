@@ -12990,4 +12990,17 @@ const fiches = {
     scene: "Ils ont réservé le voyage sans savoir si la grève serait finie. Advienne que pourra, a dit sa mère en fermant la valise.",
     origine: "Du latin advenire, « arriver ». Le mot reste dans des formules solennelles : advienne que pourra, quoi qu'il advienne.",
   },
+  // Série 40 : oubliés de Notre-Dame de Paris (Hugo)
+  "Ais": {
+    scene: "Chez Hugo, dans la taverne des truands, l'archidiacre entend craquer les ais de l'escalier de bois. Quelqu'un monte, et il retient son souffle.",
+    origine: "Du latin axis, « planche ». Le mot ne s'emploie presque plus, sauf chez les relieurs : les ais sont les planchettes qui servent à presser les livres. Il se prononce « è ».",
+  },
+  "Hacquebute": {
+    scene: "Au musée de l'Armée, une hacquebute de plus d'un mètre repose sur son support. Le guide explique qu'il fallait l'appuyer sur un mur pour tirer, tant elle reculait.",
+    origine: "Du néerlandais hakebus, « canon à crochet » : un croc sous le canon permettait de l'accrocher à un rempart. Le mot, transformé, a donné arquebuse.",
+  },
+  "Hacquebutier": {
+    scene: "Chez Hugo, le jour de l'amende honorable, une haie de sergents et de hacquebutiers tient la foule à distance du parvis de Notre-Dame.",
+    origine: "De hacquebute, avec le suffixe -ier des métiers. Le hacquebutier est l'ancêtre de l'arquebusier, puis du mousquetaire.",
+  },
 };
