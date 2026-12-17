@@ -13228,4 +13228,321 @@ const fiches = {
     scene: "Chez Hugo, les sergents du guet frayent un passage dans la foule à grands coups de boullayes.",
     origine: "Mot ancien que Hugo emploie pour une verge ou un bâton, peut-être de la même famille que bouleau, dont on faisait les verges.",
   },
+  // Série 42 : note du 2026-12-17 (Notre-Dame de Paris, Hugo ; 1984, Orwell ; expressions)
+  "Palindrome": {
+    scene: "Sa fille a découvert que « kayak » se lit dans les deux sens. Toute la soirée, la famille a cherché des palindromes. Le grand-père a gagné avec « Ésope reste ici et se repose ».",
+    origine: "Du grec palin, « en arrière », et dromos, « course » : le mot fait la course à reculons et arrive au même endroit.",
+  },
+  "À dessein": {
+    scene: "Elle avait laissé à dessein le livre ouvert sur la table, à la page de la bague de fiançailles. Il n'a rien remarqué pendant trois semaines.",
+    origine: "De dessein, « projet, intention », de la même famille que dessin : on trace d'abord ce qu'on veut faire.",
+  },
+  "Chefaillon": {
+    scene: "Promu responsable d'équipe depuis une semaine, il chronométrait déjà les pauses café. Tout le service l'avait surnommé le chefaillon.",
+    origine: "De chef, avec le suffixe -aillon qui rapetisse et rabaisse, comme dans moinillon ou écrivaillon.",
+  },
+  "Prospect": {
+    scene: "Le commercial avait trois prospects à rappeler avant midi. Le premier lui a raccroché au nez, le deuxième a signé.",
+    origine: "De l'anglais prospect, « perspective, espoir », lui-même du latin prospectus, « vue en avant ». Le prospect est un client qu'on a en vue.",
+  },
+  "Alambiqué": {
+    scene: "Pour expliquer son retard, il a raconté une histoire si alambiquée, avec un chien, un voisin et une panne de clés, que tout le monde a compris qu'il avait dormi.",
+    origine: "De l'alambic, l'appareil à distiller aux tuyaux tordus. Une pensée alambiquée passe par trop de détours.",
+  },
+  "Suzerain": {
+    scene: "En cours d'histoire, le professeur a dessiné la pyramide féodale : le roi tout en haut, le suzerain de ses vassaux, qui étaient eux-mêmes suzerains d'autres seigneurs.",
+    origine: "De l'ancien sus, « au-dessus », formé comme souverain. Chez Hugo, les seigneurs de Paris ne reconnaissent que de nom l'autorité suzeraine du roi.",
+  },
+  "Coësre": {
+    scene: "Chez Hugo, le roi des truands monte sur le parapet et se proclame grand coësre, prince de l'argot, avant de sommer l'évêque de rendre la fille.",
+    origine: "Mot de l'argot ancien, que Hugo reprend des vieux livres sur les gueux. Le grand Coësre était le roi de la Cour des miracles.",
+  },
+  "Hutin": {
+    scene: "Chez Hugo, le roi des truands lance ses hommes contre la porte de Notre-Dame : « À la besogne, les hutins ! »",
+    origine: "Vieux mot pour querelleur, batailleur. Le roi Louis X a gardé ce surnom dans l'histoire : Louis le Hutin.",
+  },
+  "Voussure": {
+    scene: "Au portail de la cathédrale, chaque voussure était peuplée de petits anges et de saints. Le guide a passé un quart d'heure sur une seule.",
+    origine: "De vousser, « courber en voûte », du latin volvere, « rouler ». Chez Hugo, les truands s'abritent sous les profondes voussures du portail.",
+  },
+  "Circonvoisin": {
+    scene: "La fête du village a attiré toutes les communes circonvoisines. Il y avait plus de monde que d'habitants.",
+    origine: "Du latin circum, « autour », et vicinus, « voisin ». Chez Hugo, l'assaut réveille les paisibles habitants des maisons circonvoisines.",
+  },
+  "Argotier": {
+    scene: "Chez Hugo, les argotiers se lancent à l'assaut de Notre-Dame, puis regardent la poutre tombée du ciel sans comprendre.",
+    origine: "D'argot, qui désignait d'abord la corporation des gueux et des voleurs, avant de désigner leur langue. L'argotier est le membre de ce royaume.",
+  },
+  "Ébranler": {
+    scene: "Le témoignage de la vieille dame a ébranlé les certitudes du jury. Pour la première fois, ils ont douté.",
+    origine: "De branler, « remuer, osciller ». Chez Hugo, les truands frappent la porte de Notre-Dame pour l'ébranler, et elle résonne comme un tambour.",
+  },
+  "Tocsin": {
+    scene: "Dans le roman, le tocsin sonne au clocher du village : la guerre est déclarée. Les paysans laissent leurs faux au milieu des champs.",
+    origine: "De l'ancien provençal tocasenh, « frappe la cloche ». Chez Hugo, Quasimodo veut sonner le tocsin, mais n'en a pas le temps.",
+  },
+  "Chevrotine": {
+    scene: "Dans le western, le shérif charge son fusil de chevrotines. Le bandit comprend qu'il vaut mieux se rendre.",
+    origine: "De chevrotin, « petit chevreuil » : ce gros plomb servait à chasser le chevreuil.",
+  },
+  "Éborgner": {
+    scene: "En taillant la haie sans lunettes, il a failli s'éborgner avec une branche. Depuis, il porte des lunettes de protection.",
+    origine: "De borgne. Chez Hugo, les truands éborgnent les saints de pierre du portail à coups de flèches.",
+  },
+  "Bauge": {
+    scene: "En forêt, le guide leur a montré une bauge : une cuvette de boue où un sanglier venait de se rouler. L'odeur était encore forte.",
+    origine: "Mot ancien, qui désigne aussi un mélange de terre et de paille pour bâtir. Chez Hugo, les bandits s'acharnent comme une meute qui force un sanglier dans sa bauge.",
+  },
+  "Ciboire": {
+    scene: "Au musée d'art sacré, un ciboire en or ciselé brillait sous sa vitrine. Le gardien a dit qu'il datait du XIIIe siècle.",
+    origine: "Du grec kibôrion, le fruit d'un nénuphar d'Égypte, dont on faisait des coupes. Comme tabernacle, c'est aussi un juron au Québec.",
+  },
+  "Tabernacle": {
+    scene: "Son cousin de Montréal s'est cogné le pied contre la table et a crié « Tabarnak ! ». Il a fallu lui expliquer que c'était un juron très fort.",
+    origine: "Du latin tabernaculum, « tente ». Dans la Bible, c'est la tente qui abritait l'Arche d'alliance ; dans l'église, la petite armoire de l'autel.",
+  },
+  "Bosseler": {
+    scene: "La grêle a bosselé toute la carrosserie de sa voiture neuve. On aurait dit une balle de golf.",
+    origine: "De bosse. Chez Hugo, les châsses, ciboires et reliquaires bosselaient les autels d'une croûte d'or.",
+  },
+  "Cagou": {
+    scene: "Chez Hugo, au moment du pillage, cagoux, malingreux et archisuppôts pensent bien plus aux trésors de Notre-Dame qu'à délivrer l'Égyptienne.",
+    origine: "Mot de l'argot ancien des gueux, repris par Hugo dans sa liste des grades de la Cour des miracles. Le cagou était un des grades de cette hiérarchie.",
+  },
+  "Archisuppôt": {
+    scene: "Chez Hugo, les archisuppôts du royaume d'argot marchent avec les autres truands vers Notre-Dame, la torche à la main.",
+    origine: "D'archi-, « au-dessus », et suppôt, « partisan, serviteur ». Dans l'argot ancien, les archisuppôts étaient des dignitaires savants parmi les gueux.",
+  },
+  "Gargouille": {
+    scene: "Sous l'orage, les gargouilles de la cathédrale crachaient l'eau à plusieurs mètres du mur. Les touristes couraient pour ne pas être douchés.",
+    origine: "De gargouiller, mot qui imite le bruit de l'eau dans la gorge. Chez Hugo, les gargouilles déversent sur les truands du plomb fondu.",
+  },
+  "Poterne": {
+    scene: "Pendant la visite du château, le guide a montré la poterne : une petite porte cachée par où l'on faisait sortir les messagers pendant les sièges.",
+    origine: "Du bas latin posterula, « porte de derrière ». Chez Hugo, l'étudiant Jehan court vers une poterne qu'il croit sans défense.",
+  },
+  "Cimier": {
+    scene: "Chez Hugo, l'étudiant Jehan, enferraillé de la tête aux pieds, porte un cimier hérissé de dix becs de fer. On ne voit plus que son nez.",
+    origine: "De cime : le cimier est l'ornement à la cime du casque. Les chevaliers s'y faisaient reconnaître de loin.",
+  },
+  "Empenné": {
+    scene: "Au stand de tir à l'arc, l'enfant a choisi une flèche empennée de plumes rouges. Elle a planté sa flèche à côté de la cible.",
+    origine: "De penne, « plume ». L'empennage d'une flèche, comme celui d'un avion, la stabilise en vol.",
+  },
+  "Novlangue": {
+    scene: "Quand l'entreprise a annoncé un « plan de sauvegarde de l'emploi » pour licencier deux cents personnes, un syndicaliste a dénoncé une novlangue digne d'Orwell.",
+    origine: "Inventé par George Orwell dans 1984 (1949) : une langue où l'on supprime des mots pour supprimer les idées. Dans la traduction de 2018, on dit néoparler.",
+  },
+  "Big Brother": {
+    scene: "Avec une caméra à chaque coin de rue, son grand-père disait que Big Brother était arrivé. Puis il a sorti son téléphone pour filmer les pigeons.",
+    origine: "Dans 1984 d'Orwell, des affiches partout proclament que Big Brother vous regarde. L'expression désigne toute surveillance de masse, et a donné son nom à une émission de téléréalité.",
+  },
+  "Télécran": {
+    scene: "Dans 1984 d'Orwell, Winston se place dans le seul coin de sa chambre que le télécran ne voit pas, pour écrire son journal en cachette.",
+    origine: "De télé- et écran. L'appareil imaginé par Orwell montre la propagande et regarde en même temps celui qui le regarde.",
+  },
+  "Doublepensée": {
+    scene: "Dans 1984 d'Orwell, le Parti affirme que la guerre, c'est la paix. Grâce à la doublepensée, les citoyens le croient sans voir la contradiction.",
+    origine: "Traduction de doublethink, inventé par Orwell : tenir pour vraies deux idées contraires, et oublier qu'on les a choisies.",
+  },
+  "Crimepensée": {
+    scene: "Dans 1984 d'Orwell, il suffit d'un regard de travers pour être accusé de crimepensée. Winston le sait, et il écrit quand même.",
+    origine: "Traduction de thoughtcrime, inventé par Orwell. La nouvelle traduction de 1984 dit mentocrime, et la police qui le traque devient la Mentopolice.",
+  },
+  "Sous-fifre": {
+    scene: "Il a passé dix ans comme sous-fifre dans un grand cabinet. Aujourd'hui, il dirige le sien, et il apporte lui-même les cafés.",
+    origine: "De sous- et fifre, petite flûte des fanfares militaires, ou celui qui en joue. Le sous-fifre est tout en bas de l'échelle.",
+  },
+  "Délictueux": {
+    scene: "L'avocat a rappelé qu'écrire un message méchant n'est pas forcément délictueux. Le menacer de mort, si.",
+    origine: "Du latin delictum, « faute », de delinquere, « manquer à son devoir », qui a aussi donné délinquant.",
+  },
+  "Déflagration": {
+    scene: "La déflagration a soufflé toutes les vitres de la rue. Par chance, l'usine était vide ce dimanche-là.",
+    origine: "Du latin deflagrare, « être détruit par le feu », de flagrare, « brûler », comme flagrant, « brûlant, évident ».",
+  },
+  "Rectitude": {
+    scene: "Juge pendant quarante ans, il était connu pour sa rectitude : même son meilleur ami n'a jamais obtenu de faveur.",
+    origine: "Du latin rectus, « droit ». La rectitude, c'est la ligne droite, en géométrie comme en morale.",
+  },
+  "Philologue": {
+    scene: "Le philologue a passé dix ans sur un seul manuscrit médiéval, pour retrouver le texte d'origine sous les erreurs des copistes.",
+    origine: "Du grec philos, « qui aime », et logos, « parole ». Le philologue aime les mots au point d'étudier leur histoire dans les textes.",
+  },
+  "Kyrielle": {
+    scene: "À peine rentré de vacances, il a trouvé une kyrielle de mails urgents. Il a fermé l'ordinateur et ouvert sa valise.",
+    origine: "Du grec Kyrie eleison, « Seigneur, prends pitié », la prière qu'on répète dans les litanies. Une kyrielle est donc une longue suite répétée.",
+  },
+  "Perdurer": {
+    scene: "La tradition de la galette des rois perdure dans sa famille depuis cinq générations. Le grand-père triche toujours pour la fève.",
+    origine: "Du latin perdurare, « durer jusqu'au bout ». Le mot était vieilli, puis il est revenu à la mode.",
+  },
+  "Logorrhée": {
+    scene: "Après trois cafés, son collègue entrait dans une logorrhée sans fin. Elle mettait ses écouteurs, même sans musique.",
+    origine: "Du grec logos, « parole », et rhein, « couler ». Le mot vient de la médecine, pour un flot de paroles qu'on ne peut pas arrêter.",
+  },
+  "Dégoiser": {
+    scene: "Son oncle a dégoisé toute la soirée sur la politique, sans laisser personne placer un mot.",
+    origine: "De gosier : dégoiser, c'était d'abord pour les oiseaux chanter à plein gosier. Pour les humains, c'est parler trop, et souvent mal.",
+  },
+  "Sans vergogne": {
+    scene: "Il a doublé toute la file d'attente sans vergogne, puis il a demandé un ticket. La guichetière l'a renvoyé au bout.",
+    origine: "Du latin verecundia, « pudeur, retenue ». Le mot vergogne ne s'emploie presque plus que dans cette expression.",
+  },
+  "Bécasse": {
+    scene: "En forêt, une bécasse s'est envolée sous leurs pieds. Le chien est resté figé de surprise.",
+    origine: "De bec : l'oiseau a un bec très long. Son vol maladroit lui a valu un sens moqueur, injuste pour l'oiseau.",
+  },
+  "Déviance": {
+    scene: "Dans 1984 d'Orwell, on ne peut reprocher à Syme la moindre déviance : il hait les hérétiques avec un zèle de tous les instants. Cela ne le sauvera pas.",
+    origine: "De dévier, du latin deviare, « sortir du chemin », de via, « route ». Le mot vient de la sociologie américaine (deviance).",
+  },
+  "Imbécillité": {
+    scene: "Dans 1984 d'Orwell, Winston pense que la seule protection, c'est une forme d'imbécillité salvatrice : ne pas comprendre, pour ne pas douter.",
+    origine: "Du latin imbecillus, « faible, sans appui », peut-être de baculum, « bâton ». Attention : imbécile prend un l, imbécillité deux.",
+  },
+  "S'empâter": {
+    scene: "Depuis qu'il travaillait à la pâtisserie, il commençait à s'empâter. Il a pris un abonnement à la piscine.",
+    origine: "De pâte : le visage ou la silhouette perdent leurs lignes nettes, comme une pâte qui s'étale.",
+  },
+  "Bouffarde": {
+    scene: "Dans 1984 d'Orwell, un vieux tire de sa poche une bouffarde infecte. Le tabac est aussi mauvais que tout le reste.",
+    origine: "De bouffer, au sens ancien de « souffler, gonfler les joues ». La bouffarde crache de grosses bouffées.",
+  },
+  "Catéchiser": {
+    scene: "À chaque repas de famille, son beau-frère essayait de le catéchiser sur les vertus du jeûne. Il reprenait du dessert pour toute réponse.",
+    origine: "Du grec katêkhein, « faire résonner aux oreilles », puis « instruire de vive voix ». Chez Orwell, on écoute avec l'ennui solennel du catéchisé.",
+  },
+  "Mirobolant": {
+    scene: "L'annonce promettait un salaire mirobolant pour deux heures de travail par semaine. Elle a tout de suite senti l'arnaque.",
+    origine: "Formé par plaisanterie sur myrobolan, un fruit exotique qu'on vendait autrefois comme remède miracle.",
+  },
+  "Rancœur": {
+    scene: "Vingt ans après, il gardait encore de la rancœur contre le professeur qui l'avait humilié devant la classe.",
+    origine: "Du latin rancor, « goût rance », qui a donné rancune. La rancœur, c'est un souvenir qui a tourné, comme un beurre rance.",
+  },
+  "Flouer": {
+    scene: "Après avoir acheté une montre de luxe sur un marché, il a compris qu'il avait été floué : elle s'est arrêtée le lendemain.",
+    origine: "Mot d'argot du XIXe siècle, d'origine discutée. Chez Orwell, on a le sentiment d'avoir été floué d'un droit.",
+  },
+  "Contrefait": {
+    scene: "Les douaniers ont saisi un camion entier de sacs contrefaits. Les logos étaient presque parfaits, sauf une lettre.",
+    origine: "Du latin contrafacere, « imiter ». Le mot a aussi pris le sens de difforme : un corps contrefait semble une mauvaise copie.",
+  },
+  "Cloporte": {
+    scene: "En soulevant le pot de fleurs, elle a découvert une colonie de cloportes qui se sont enfuis dans tous les sens.",
+    origine: "D'origine discutée : peut-être clos et porte, parce qu'on le trouve sous les portes. Chez Orwell, le genre cloporte prolifère dans les ministères.",
+  },
+  "Sous l'égide de": {
+    scene: "Le festival se déroule sous l'égide de l'Unesco. Le maire l'a répété trois fois dans son discours.",
+    origine: "Du grec aigis, le bouclier de Zeus et d'Athéna, couvert d'une peau de chèvre. Être sous l'égide de quelqu'un, c'est être sous son bouclier.",
+  },
+  "Chenapan": {
+    scene: "« Quel chenapan ! » a dit la voisine en voyant son fils grimpé dans le cerisier, la bouche pleine de cerises volées.",
+    origine: "De l'allemand Schnapphahn, « voleur de grand chemin ». Dans 1984 d'Orwell, la voisine dit de ses enfants : des chenapans, mais du vif-argent.",
+  },
+  "Vif-argent": {
+    scene: "Sa petite sœur était du vif-argent : elle grimpait, sautait, courait, et ne s'arrêtait que pour dormir.",
+    origine: "Du latin argentum vivum, « argent vivant » : le mercure, liquide et brillant, qui roule dans tous les sens.",
+  },
+  "Cornet acoustique": {
+    scene: "Dans un vieux film, la grand-tante portait un cornet acoustique à son oreille et répondait toujours à côté de la question.",
+    origine: "Du grec akouein, « entendre ». Avant les appareils auditifs, ce cornet concentrait les sons. Chez Orwell, des enfants s'en servent pour espionner par les serrures.",
+  },
+  "Obturateur": {
+    scene: "Sur son vieil appareil photo, il adorait le petit bruit sec de l'obturateur. Clic : le moment était gardé.",
+    origine: "Du latin obturare, « boucher ». L'obturateur bouche l'objectif et ne s'ouvre qu'une fraction de seconde.",
+  },
+  "Censément": {
+    scene: "Le restaurant était censément le meilleur de la ville. Ils ont attendu une heure pour une salade tiède.",
+    origine: "De censé, du latin censere, « estimer, juger ». Ce qui est censément vrai est seulement jugé vrai.",
+  },
+  "Ad hoc": {
+    scene: "Pour organiser la fête de fin d'année, l'école a créé un comité ad hoc. Il s'est dissous le lendemain du spectacle.",
+    origine: "Locution latine qui veut dire « pour cela ». Une solution ad hoc est faite pour ce cas précis, et pas pour les autres.",
+  },
+  "Subrepticement": {
+    scene: "Pendant le discours du directeur, elle a subrepticement sorti son téléphone sous la table pour voir le score du match.",
+    origine: "Du latin subripere, « dérober en dessous ». Ce qui se fait subrepticement se glisse par en dessous, sans être vu.",
+  },
+  "Aquilin": {
+    scene: "Sur la vieille pièce romaine, l'empereur avait un nez aquilin et un air sévère. Son grand-père prétendait lui ressembler.",
+    origine: "Du latin aquila, « aigle ». Le nez aquilin est busqué comme un bec d'aigle.",
+  },
+  "Gauchir": {
+    scene: "Avec l'humidité, la porte du cellier avait gauchi : elle ne fermait plus. Dans 1984, le Parti cherche à gauchir l'instinct sexuel.",
+    origine: "De l'ancien guenchir, « faire un détour », croisé avec gauche au sens de « tordu, maladroit ».",
+  },
+  "Seriner": {
+    scene: "Sa mère lui a seriné pendant des années de dire merci. Aujourd'hui, c'est lui qui le serine à ses enfants.",
+    origine: "De serin, le petit oiseau : on lui apprenait des airs avec une serinette, une boîte à musique qu'on lui jouait encore et encore.",
+  },
+  "S'ébrouer": {
+    scene: "En sortant du lac, le chien s'est ébroué juste à côté des serviettes. Tout le pique-nique a été arrosé.",
+    origine: "D'un ancien mot pour l'écume ou le bouillon. Chez Orwell, les prolétaires n'auraient qu'à s'ébrouer comme un cheval qui chasse les mouches pour renverser le Parti.",
+  },
+  "Joug": {
+    scene: "Dans le documentaire, le pays avait vécu quarante ans sous le joug d'un dictateur. Les anciens n'osaient toujours pas parler devant les caméras.",
+    origine: "Du latin jugum, la pièce de bois qui attelle deux bœufs. Les Romains faisaient passer les vaincus sous un joug pour les humilier.",
+  },
+  "Haut-de-forme": {
+    scene: "Le magicien a sorti un lapin de son haut-de-forme. Puis un deuxième. Le troisième a refusé de sortir.",
+    origine: "Chapeau à haute forme, à la mode au XIXe siècle. Chez Orwell, le Parti le montre comme le chapeau des capitalistes d'autrefois.",
+  },
+  "Chat à neuf queues": {
+    scene: "Dans le roman de pirates, le capitaine menace le mousse du chat à neuf queues. L'équipage entier retient son souffle.",
+    origine: "Traduction de l'anglais cat-o'-nine-tails : un fouet à neuf lanières nouées, dont les marques ressemblaient à des griffures de chat.",
+  },
+  "Droit de cuissage": {
+    scene: "Le procès a fait scandale : le directeur se croyait tout permis avec ses employées, comme s'il avait un droit de cuissage.",
+    origine: "Au Moyen Âge, ce prétendu droit permettait au seigneur de passer la nuit de noces avec la mariée. Les historiens pensent qu'il s'agit surtout d'une légende. Dans 1984, le Parti l'utilise pour noircir le passé.",
+  },
+  "Morosité": {
+    scene: "Après trois semaines de pluie, une morosité générale s'était installée au bureau. Une boîte de chocolats a suffi à la chasser.",
+    origine: "Du latin morosus, « maussade, difficile », de mos, moris, « humeur, caractère ».",
+  },
+  "Traîner la savate": {
+    scene: "Après sa faillite, il a traîné la savate pendant deux ans, de petits boulots en canapés d'amis. Aujourd'hui, il a relancé son entreprise.",
+    origine: "La savate est une vieille chaussure usée. Traîner la savate, c'est marcher sans force, dans la misère.",
+  },
+  "Rafistoler": {
+    scene: "Son grand-père a rafistolé la vieille radio avec du scotch et un trombone. Elle marche encore.",
+    origine: "De l'ancien afistoler, « tromper, arranger », sans doute de l'italien fistola, « flûte ». Rafistoler, c'est réparer à la va-vite.",
+  },
+  "Tentaculaire": {
+    scene: "Vue d'avion, Mexico semblait tentaculaire : la ville s'étendait jusqu'à l'horizon, dans toutes les directions.",
+    origine: "De tentacule, du latin tentare, « tâter ». Une ville tentaculaire étend ses bras comme une pieuvre.",
+  },
+  "Réfutable": {
+    scene: "Selon le philosophe Karl Popper, une théorie scientifique doit être réfutable : on doit pouvoir imaginer une expérience qui la contredirait.",
+    origine: "Du latin refutare, « repousser ». Chez Orwell, Winston a tenu un jour dans ses mains la preuve concrète d'une falsification.",
+  },
+  "Sinécure": {
+    scene: "Son poste au conseil d'administration était une sinécure : quatre réunions par an et un gros chèque. Ce n'est pas une sinécure, dit-on aussi d'un travail épuisant.",
+    origine: "Du latin sine cura, « sans souci ». À l'origine, un bénéfice d'Église sans charge d'âmes, donc sans travail.",
+  },
+  "Défection": {
+    scene: "La défection de trois joueurs la veille du match a obligé l'entraîneur à faire jouer les remplaçants. Ils ont gagné.",
+    origine: "Du latin deficere, « faire défaut, abandonner ». Chez Orwell, les anciens héros du Parti publient des articles sur les causes de leur défection.",
+  },
+  "Resucée": {
+    scene: "Le nouveau film de super-héros n'était qu'une resucée des trois précédents. Elle s'est endormie au milieu.",
+    origine: "De resucer, « sucer de nouveau » : ce qu'on ressert a déjà été goûté.",
+  },
+  "Couturé": {
+    scene: "Le vieux marin avait les mains couturées de cicatrices. Chacune avait son histoire, et il les racontait toutes.",
+    origine: "De couture : les cicatrices ressemblent à des coutures sur la peau. Chez Orwell, un ancien héros du Parti a le visage bouffi et couturé.",
+  },
+  "Déprécier": {
+    scene: "Sa voiture neuve s'est dépréciée de vingt pour cent dès qu'elle est sortie du garage.",
+    origine: "Du latin depretiare, de pretium, « prix ». Déprécier, c'est faire baisser le prix, puis l'estime.",
+  },
+  "Inculquer": {
+    scene: "Son grand-père lui a inculqué le goût de la lecture en lui laissant des livres sur sa table de nuit, sans rien dire.",
+    origine: "Du latin inculcare, « fouler avec le talon », de calx, « talon ». Inculquer, c'est enfoncer une idée à force d'insister.",
+  },
+  "Infléchir": {
+    scene: "Les manifestations ont fini par infléchir la position du gouvernement : la réforme a été repoussée d'un an.",
+    origine: "Du latin inflectere, « courber ». Chez Orwell, il ne suffit pas d'infléchir les propos de Big Brother : il faut les réécrire entièrement.",
+  },
 };
