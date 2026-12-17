@@ -13674,4 +13674,285 @@ const fiches = {
     scene: "Dans la boulangerie de son enfance, il achetait des bonbons acidulés au citron qui piquaient la langue. Il en a retrouvé trente ans plus tard.",
     origine: "Du latin acidulus, « aigrelet », diminutif de acidus, « acide ».",
   },
+  // Série 44 : note du 2026-12-17 (Notre-Dame de Paris, Hugo ; 1984, Orwell ; expressions)
+  "Estrangement": {
+    scene: "Après sa rupture, elle ressentait un drôle d'estrangement : soulagée que ce soit fini, et triste de perdre la relation qu'ils auraient pu avoir.",
+    origine: "De l'anglais estrangement, de l'ancien français estrangier, « rendre étranger ». En français, on dit plutôt éloignement ou distanciation ; le mot circule surtout en psychologie.",
+  },
+  "Réduit": {
+    scene: "Chez Hugo, le roi Louis XI se tient dans un petit réduit rond, tapissé de nattes, au sommet de la Bastille. Il y compte ses dépenses à la chandelle.",
+    origine: "Du latin reductus, « retiré à l'écart ». Le réduit est un lieu où l'on se retire ; à la guerre, c'était le dernier refuge d'une forteresse.",
+  },
+  "Fil d'archal": {
+    scene: "Chez Hugo, la fenêtre du réduit royal est treillissée de fils d'archal et de barreaux de fer. Rien ne passe, pas même un moineau.",
+    origine: "Archal vient du grec oreikhalkos, « cuivre de montagne », le laiton. Le mot ne survit plus que dans cette expression.",
+  },
+  "Ouvré": {
+    scene: "Le délai de livraison était de cinq jours ouvrés. Commandé le jeudi, le colis est arrivé le jeudi suivant, à cause du week-end.",
+    origine: "De l'ancien ouvrer, « travailler », du latin operare, qui a aussi donné ouvrier et œuvre. Un jour ouvré est travaillé ; un jour ouvrable pourrait l'être.",
+  },
+  "Cordouan": {
+    scene: "Chez Hugo, le siège royal est en cuir de Cordouan vermeil, garni de franges de soie et de mille clous d'or.",
+    origine: "De Cordoue, en Espagne, célèbre pour ses cuirs fins. Les artisans qui le travaillaient s'appelaient cordouaniers, devenu cordonniers.",
+  },
+  "Gallemard": {
+    scene: "Chez Hugo, sur la table du roi, il y a un gallemard taché d'encre, quelques parchemins et un hanap d'argent ciselé.",
+    origine: "Vieux mot pour l'étui où l'on rangeait plumes et encre. Hugo le reprend au vocabulaire du XVe siècle.",
+  },
+  "Hanap": {
+    scene: "Chez Hugo, Louis XI trempe ses lèvres dans un hanap d'argent tout en se plaignant du prix de chaque chose.",
+    origine: "Du francique hnapp, « écuelle ». Le hanap, grand vase à boire, passait de main en main dans les festins.",
+  },
+  "Cramoisi": {
+    scene: "Pris en flagrant délit de mensonge, il est devenu cramoisi jusqu'aux oreilles.",
+    origine: "De l'arabe qirmizi, tiré du kermès, un petit insecte dont on tirait une teinture rouge. Carmin vient de la même source.",
+  },
+  "Futaine": {
+    scene: "Chez Hugo, le personnage le plus puissant de la pièce porte un méchant surtout de futaine, comme un bourgeois avare. C'est le roi.",
+    origine: "Du latin médiéval fustaneum, peut-être d'après Fostat, quartier du Caire où l'on tissait cette étoffe.",
+  },
+  "Calotte": {
+    scene: "Le vieux professeur portait toujours une calotte de velours noir. Les élèves pariaient sur ce qu'il cachait dessous.",
+    origine: "Peut-être de cale, ancien bonnet. Une calotte, c'est aussi la partie supérieure d'une sphère : la calotte glaciaire. Et en familier, une gifle sur le haut de la tête.",
+  },
+  "Maître queux": {
+    scene: "Pour le réveillon, son oncle s'est autoproclamé maître queux. Il a brûlé la dinde et sauvé la soirée avec des pâtes.",
+    origine: "Du latin coquus, « cuisinier ». Le queux tenait la cuisine des grands seigneurs ; le mot survit avec humour.",
+  },
+  "Hâteur": {
+    scene: "Chez Hugo, Louis XI se fait lire ses dépenses de cuisine : un hâteur, un potager, un saucier, un queux. Il les trouve tous trop chers.",
+    origine: "Du vieux mot haste, « broche à rôtir », du latin hasta, « lance ». Le hâteur veillait à la broche.",
+  },
+  "Galopin": {
+    scene: "Les deux galopins avaient sonné chez tous les voisins avant de s'enfuir en riant. Ils se sont fait attraper à la dernière porte.",
+    origine: "De galoper. Le galopin était le petit garçon qui courait faire les commissions ; chez Hugo, les galopins de cuisine coûtent huit livres.",
+  },
+  "Mugot": {
+    scene: "Chez Hugo, Louis XI s'inquiète : tous les mugots du Louvre fondront à un tel feu de dépense.",
+    origine: "Forme ancienne de magot, le trésor caché. Hugo emploie la vieille forme pour mettre le roi dans son temps.",
+  },
+  "Chambellan": {
+    scene: "Dans le film historique, le chambellan annonce chaque visiteur en frappant le sol avec son bâton.",
+    origine: "Du francique kamerling, « homme de la chambre ». Le grand chambellan était un des premiers officiers de la couronne.",
+  },
+  "Sénéchal": {
+    scene: "Chez Hugo, le roi grogne que le grand chambellan et le grand sénéchal ne valent pas le moindre valet.",
+    origine: "Du francique siniskalk, « le plus vieux serviteur ». Le sénéchal a d'abord géré la maison du roi, puis rendu la justice dans le Sud de la France.",
+  },
+  "Setier": {
+    scene: "Dans les comptes du Moyen Âge, on paie en setiers d'orge et de blé, comme on paierait aujourd'hui en euros.",
+    origine: "Du latin sextarius, « sixième » d'une autre mesure. Sa valeur changeait d'une région à l'autre.",
+  },
+  "Écorcherie": {
+    scene: "Chez Hugo, un pauvre maraud piéton est enverrouillé dans la logette de l'écorcherie, en attendant la potence.",
+    origine: "D'écorcher, ôter la peau, du latin excorticare, « enlever l'écorce ». L'écorcherie était à l'écart de la ville, à cause de l'odeur.",
+  },
+  "Apparoir": {
+    scene: "Dans le jugement, le juge a écrit : « Il appert des témoignages que le prévenu était absent. » L'avocat a dû traduire à son client.",
+    origine: "Du latin apparere, « apparaître ». Le verbe ne vit plus qu'à l'infinitif et dans « il appert », chez les juristes.",
+  },
+  "Drument": {
+    scene: "Chez Hugo, la cage royale est si drument treillissée de barreaux que le roi lui-même s'étonne de tant de fer.",
+    origine: "De dru, « épais, serré », mot d'origine gauloise. On dit encore que la pluie tombe dru.",
+  },
+  "Sablière": {
+    scene: "En rénovant la maison, le charpentier a découvert que la sablière était rongée par les termites. Tout le toit reposait dessus.",
+    origine: "Sans doute de sable : la poutre reposait sur un lit de sable ou de mortier. La sablière, carrière de sable, a le même mot pour une autre raison.",
+  },
+  "Équarrir": {
+    scene: "Le charpentier a équarri le tronc à la hache, jusqu'à en faire une poutre bien carrée. Il en a fallu une journée.",
+    origine: "Du latin populaire exquadrare, « rendre carré », de quadrus. L'équarrisseur, lui, dépèce les animaux morts, en les découpant en quartiers.",
+  },
+  "Intelligible": {
+    scene: "Le notaire a relu le contrat à voix haute, puis l'a réexpliqué de façon intelligible. Là, tout le monde a compris.",
+    origine: "Du latin intelligibilis, de intellegere, « comprendre ». Chez Hugo, on n'entend du roi que quelques lambeaux peu intelligibles.",
+  },
+  "Quérimonie": {
+    scene: "Chez Hugo, le roi lit des plaintes et quérimonies contre ses garnisons de Picardie, qui pillent les paysans.",
+    origine: "Du latin querimonia, « plainte », de queri, « se plaindre », qui a aussi donné querelle. Le mot appartenait à la langue des chancelleries.",
+  },
+  "Voulge": {
+    scene: "Chez Hugo, le roi s'indigne : les soldats forcent les manants à coups de bâton ou de voulge à aller chercher du vin.",
+    origine: "Mot d'origine gauloise. La voulge était une lame large fixée au bout d'un long manche ; les voulgiers la portaient.",
+  },
+  "Émotion (sens ancien)": {
+    scene: "Chez Hugo, le compère annonce au roi qu'il y a une émotion de manants dans Paris. Il ne parle pas de sentiments : c'est une émeute.",
+    origine: "D'émouvoir, « mettre en mouvement ». Autrefois, une émotion populaire était une foule en mouvement ; émeute vient de la même famille.",
+  },
+  "Voyer": {
+    scene: "Chez Hugo, les truands refusent de reconnaître le bailli ni comme justicier ni comme voyer. Louis XI, lui, n'aime pas ces petits seigneurs.",
+    origine: "Du latin vicarius, « remplaçant », croisé avec voie. Le voyer veillait sur les chemins ; on dit encore agent voyer.",
+  },
+  "Haut justicier": {
+    scene: "Chez Hugo, le bailli est haut, moyen et bas justicier. Le roi trouve qu'il y a trop de monde pour rendre la justice dans Paris.",
+    origine: "La haute justice jugeait les crimes de sang et pouvait condamner à mort ; la basse justice, les petits litiges. Les seigneurs se disputaient ces droits.",
+  },
+  "Tout beau !": {
+    scene: "« Tout beau, tout beau ! » disait le vieux chasseur à son chien trop excité. Chez Hugo, Louis XI le dit au bailli absent, avec une ironie glaçante.",
+    origine: "Formule de chasse pour calmer les chiens. Elle a servi ensuite à calmer les personnes.",
+  },
+  "Traînard": {
+    scene: "Le guide attendait toujours le même traînard au bout de chaque sentier. Il prenait des photos de chaque fleur.",
+    origine: "De traîner. Chez Hugo, le guet a saisi deux traînards de la bande de truands.",
+  },
+  "Pléthore": {
+    scene: "Il y avait une pléthore de candidats pour le poste : cinq cents dossiers pour une seule place.",
+    origine: "Du grec plêthôrê, « plénitude ». En médecine ancienne, la pléthore était un excès de sang ou d'humeurs.",
+  },
+  "Depuis des lustres": {
+    scene: "« On ne s'est pas vus depuis des lustres ! » s'est exclamée sa cousine. Cela faisait deux semaines.",
+    origine: "Du latin lustrum, période de cinq ans à Rome, terminée par une cérémonie de purification. Rien à voir avec le lustre du plafond.",
+  },
+  "Brimborion": {
+    scene: "Sur les étagères du brocanteur s'entassaient des brimborions : broches, boutons, petites boîtes. Elle est repartie avec un dé à coudre.",
+    origine: "Sans doute une déformation du latin breviarium, « bréviaire » : les prières marmonnées étaient vues comme des choses sans valeur.",
+  },
+  "Ragaillardi": {
+    scene: "Après une sieste et un café, il est revenu ragaillardi. Il a fini le rapport en une heure.",
+    origine: "De gaillard, « vigoureux, joyeux ». Chez Orwell, le brocanteur paraît nettement ragaillardi par les dollars.",
+  },
+  "Âtre": {
+    scene: "L'hiver, toute la famille se retrouvait autour de l'âtre. Le grand-père racontait les mêmes histoires, et personne ne s'en lassait.",
+    origine: "Du latin populaire astracum, « pavage », du grec. L'âtre était la dalle de pierre où brûlait le feu.",
+  },
+  "Fronton": {
+    scene: "Sur le fronton de la mairie, on lit « Liberté, Égalité, Fraternité ». Au Pays basque, le fronton est aussi le mur contre lequel on joue à la pelote.",
+    origine: "De l'italien frontone, « grand front ». Le fronton est le front de l'édifice.",
+  },
+  "Laps de temps": {
+    scene: "Dans un laps de temps très court, il a perdu son téléphone, ses clés et son ticket de métro. Puis il a tout retrouvé dans la même poche.",
+    origine: "Du latin lapsus, « glissement, écoulement ». Le temps glisse. Le mot lapsus, l'erreur de langage, a la même origine.",
+  },
+  "Se liquéfier": {
+    scene: "Devant le jury, elle s'est sentie se liquéfier : plus de mots, plus de voix. Puis elle a respiré et tout est revenu.",
+    origine: "Du latin liquefacere, « rendre liquide ». Chez Orwell, au moment du danger, les entrailles de Winston se liquéfient.",
+  },
+  "Tétanisé": {
+    scene: "Face au chien qui grognait, le petit garçon est resté tétanisé. Le chien a fini par remuer la queue.",
+    origine: "De tétanos, du grec tetanos, « tension ». La maladie contracte les muscles ; la peur aussi.",
+  },
+  "Cousu de fil blanc": {
+    scene: "Son excuse était cousue de fil blanc : une panne d'ascenseur… dans un immeuble sans ascenseur.",
+    origine: "En couture, le fil blanc sert à faufiler, à assembler provisoirement. Sur un tissu sombre, il se voit tout de suite.",
+  },
+  "Intempestif": {
+    scene: "Ses appels intempestifs à trois heures du matin ont fini par lasser tous ses amis.",
+    origine: "Du latin intempestivus, « hors de saison », de tempus, « temps ». Ce qui est intempestif arrive au mauvais moment.",
+  },
+  "Ingurgiter": {
+    scene: "Le jour de l'examen, il a ingurgité trois cafés en dix minutes. Il a répondu à toutes les questions en tremblant.",
+    origine: "Du latin ingurgitare, « engouffrer », de gurges, « gouffre ». On avale comme dans un gouffre.",
+  },
+  "Claironnant": {
+    scene: "Chez Orwell, une femme à la voix claironnante beugle un chant patriotique sous la fenêtre de Winston, qui n'arrive plus à penser.",
+    origine: "De clairon, de clair : l'instrument au son éclatant qui sonne le réveil des soldats. Claironner, c'est annoncer à grand bruit.",
+  },
+  "Inertie": {
+    scene: "Dans le bus qui freine, les passagers sont projetés en avant : c'est l'inertie. Au bureau, l'inertie, c'est le dossier qui ne bouge pas depuis un an.",
+    origine: "Du latin inertia, « inaction », de iners, « sans art, sans activité ». Newton en a fait une loi de la physique.",
+  },
+  "Imminence": {
+    scene: "Face à l'imminence de l'orage, les vacanciers ont plié leurs serviettes en courant. La première goutte est tombée sur le parasol.",
+    origine: "Du latin imminere, « menacer, être suspendu au-dessus ». Ce qui est imminent est juste au-dessus de nous.",
+  },
+  "Prémonition": {
+    scene: "La veille de l'accident, elle avait eu une prémonition et refusé de prendre la voiture. Depuis, sa famille l'écoute.",
+    origine: "Du latin praemonere, « avertir d'avance ». La prémonition avertit avant que la chose n'arrive.",
+  },
+  "Finasserie": {
+    scene: "Pas de finasseries avec moi, a dit la juge : répondez simplement oui ou non.",
+    origine: "De finasser, de fin, « rusé ». La finasserie est une finesse un peu trop maligne, et souvent inutile.",
+  },
+  "Verbiage": {
+    scene: "Le discours durait une heure, mais derrière le verbiage, il n'y avait qu'une seule idée : augmenter les tarifs.",
+    origine: "De l'ancien verbier, « gazouiller », peut-être d'origine germanique. Chez Orwell, un collègue abreuve Winston de son verbiage sur la semaine de la Haine.",
+  },
+  "Réitérer": {
+    scene: "L'arbitre a réitéré son avertissement. Au troisième, il a sorti le carton rouge.",
+    origine: "Du latin reiterare, de iterum, « de nouveau ». Chez Orwell, les accusés réitèrent leurs aveux pour servir de leçon.",
+  },
+  "Strate": {
+    scene: "Sur la falaise, on voyait les strates de roche comme les couches d'un gâteau. Chaque couche correspondait à des milliers d'années.",
+    origine: "Du latin stratum, « couverture, ce qui est étendu ». Chez Orwell, un document retrouvé est comme un fossile dans une strate où on ne l'attendait pas.",
+  },
+  "Mainmise": {
+    scene: "Les petits libraires dénoncent la mainmise des grandes plateformes sur la vente de livres.",
+    origine: "De main et mettre : mettre la main sur quelque chose. En droit féodal, c'était la saisie d'un bien par le seigneur.",
+  },
+  "Énième": {
+    scene: "Pour la énième fois, il a oublié ses clés. Ses voisins en ont désormais un double.",
+    origine: "De la lettre n, qui désigne en mathématiques un nombre quelconque. Le énième, c'est le n-ième : on a arrêté de compter.",
+  },
+  "Tacitement": {
+    scene: "Personne ne l'avait décidé, mais tacitement, c'était toujours le dernier arrivé qui faisait le café.",
+    origine: "Du latin tacitus, « silencieux », de tacere, « se taire ». Un accord tacite est conclu sans paroles.",
+  },
+  "Torréfier": {
+    scene: "Chez Orwell, une odeur de café torréfié s'échappe d'une rue : du vrai café, introuvable depuis des années.",
+    origine: "Du latin torrefacere, « dessécher, griller », de torrere, « brûler », qui a aussi donné torride.",
+  },
+  "Excentricité": {
+    scene: "Son excentricité ? Venir au bureau avec un chapeau différent chaque jour de l'année. Personne n'a jamais vu deux fois le même.",
+    origine: "Du latin médiéval excentricus, « hors du centre ». Chez Orwell, l'individualisme et l'excentricité sont des crimes.",
+  },
+  "Déglingué": {
+    scene: "Sa vieille voiture était complètement déglinguée : la portière tenait avec une ficelle. Elle a pourtant fait le tour de l'Espagne.",
+    origine: "Peut-être de l'ancien déclinquer, « disjoindre le bordage d'un navire ». Le bateau se défait, comme la voiture.",
+  },
+  "Dépenaillé": {
+    scene: "Chez Orwell, des créatures courbées, pieds nus et dépenaillées, traînent dans les rues des quartiers prolétaires.",
+    origine: "De l'ancien penaille, « tas de haillons ». Être dépenaillé, c'est être en guenilles.",
+  },
+  "Reluquer": {
+    scene: "Au restaurant, son petit frère reluquait son dessert depuis le début du repas. Elle lui en a donné la moitié.",
+    origine: "De luquer, « regarder », mot picard et wallon, sans doute du néerlandais, proche de l'anglais to look. Le mot est familier, souvent avec une nuance de convoitise.",
+  },
+  "Jacasser": {
+    scene: "Dans la cour, deux pies jacassaient sur le toit. En bas, deux voisines faisaient pareil.",
+    origine: "De jacasse, nom populaire de la pie. On a prêté à l'oiseau la manie de parler sans arrêt.",
+  },
+  "Altercation": {
+    scene: "Une altercation a éclaté à la caisse pour une place dans la file. Le vigile a calmé tout le monde avec une blague.",
+    origine: "Du latin altercatio, « débat, dispute », de alter, « l'autre » : on se renvoie la parole l'un à l'autre.",
+  },
+  "Lorgner": {
+    scene: "Depuis des mois, il lorgnait la nouvelle console dans la vitrine. Il a économisé jusqu'à l'été.",
+    origine: "De l'ancien lorgne, « louche ». La lorgnette et le lorgnon servaient à regarder discrètement au théâtre.",
+  },
+  "Belliqueux": {
+    scene: "Le petit chien avait un air belliqueux : il aboyait contre tous les chiens trois fois plus gros que lui.",
+    origine: "Du latin bellicosus, de bellum, « guerre ». Chez Orwell, un ivrogne réclame sa pinte d'un air belliqueux.",
+  },
+  "B.a.-ba": {
+    scene: "Avant de cuisiner pour vingt personnes, il a dû apprendre le b.a.-ba : couper un oignon sans pleurer.",
+    origine: "On épelait autrefois les syllabes à l'école : b, a, ba. On écrit b.a.-ba, et on le prononce « béaba ».",
+  },
+  "Saillant": {
+    scene: "Le fait saillant de la réunion : le patron a annoncé un jour de congé supplémentaire. Le reste, personne ne s'en souvient.",
+    origine: "De saillir, « jaillir, dépasser », du latin salire, « sauter ». Chez Orwell, la pomme d'Adam saillante du vieil homme tressaute quand il boit.",
+  },
+  "Sans passer par quatre chemins": {
+    scene: "Sans passer par quatre chemins, elle lui a dit qu'elle démissionnait. Il a mis une minute à comprendre.",
+    origine: "Les quatre chemins sont les détours d'un carrefour. Ne pas passer par quatre chemins, c'est aller tout droit au but.",
+  },
+  "Régate": {
+    scene: "Chez Orwell, le vieil homme se souvient d'un soir de régates sur la Tamise, il y a cinquante ans, où il a bousculé un jeune bourgeois.",
+    origine: "Du vénitien regata, course de gondoles sur le Grand Canal. Le mot est devenu international.",
+  },
+  "Raffut": {
+    scene: "Les voisins ont fait un tel raffut toute la nuit qu'au matin, il est allé frapper. Ils fêtaient un bébé : il a accepté le gâteau.",
+    origine: "De l'ancien raffuter, « gronder, faire du tapage », mot d'origine régionale.",
+  },
+  "Souffrir le martyre": {
+    scene: "Avec sa rage de dents, il a souffert le martyre tout le week-end. Le dentiste l'a soulagé en dix minutes.",
+    origine: "Le martyre (avec un e) est la souffrance ; le martyr (sans e), celui qui la subit. Du grec martus, « témoin » : le martyr témoigne de sa foi jusqu'à la mort.",
+  },
+  "Par-dessus le marché": {
+    scene: "Il a raté son train, et par-dessus le marché, il a oublié son parapluie. Il est arrivé trempé à l'entretien.",
+    origine: "À l'origine, ce qu'on donne en plus du marché conclu, en supplément de la vente. Le sens s'est élargi à tout ce qui vient s'ajouter.",
+  },
+  "Avachi": {
+    scene: "Avachi sur le canapé, il regardait la télé sans la voir. Son chat, lui, avait l'air beaucoup plus énergique.",
+    origine: "D'un mot francique qui voulait dire « amollir ». Rien à voir avec la vache, contrairement à ce qu'on croit souvent. Chez Orwell, un fauteuil profond et avachi attend devant l'âtre.",
+  },
 };
