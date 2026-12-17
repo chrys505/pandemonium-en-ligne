@@ -13545,4 +13545,133 @@ const fiches = {
     scene: "Les manifestations ont fini par infléchir la position du gouvernement : la réforme a été repoussée d'un an.",
     origine: "Du latin inflectere, « courber ». Chez Orwell, il ne suffit pas d'infléchir les propos de Big Brother : il faut les réécrire entièrement.",
   },
+  // Série 43 : note du 2026-12-17 (débat, expressions, langue courante)
+  "La rançon de la gloire": {
+    scene: "Depuis que sa vidéo a fait un million de vues, il ne peut plus acheter son pain sans qu'on le filme. C'est la rançon de la gloire, lui dit sa mère.",
+    origine: "La rançon était la somme payée pour libérer un prisonnier. La gloire aussi se paie, par la perte de tranquillité.",
+  },
+  "Persuader ou convaincre": {
+    scene: "Au débat, elle a dit à son adversaire : « N'essaie pas de me persuader avec ta voix tremblante, essaie de me convaincre avec des chiffres. »",
+    origine: "Convaincre vient du latin vincere, « vaincre » : on gagne par la preuve. Persuader vient de suadere, « conseiller » : on gagne par le sentiment. Les philosophes distinguent ces deux chemins depuis l'Antiquité.",
+  },
+  "Zététique": {
+    scene: "Le youtubeur zététicien a testé le pendule d'un voyant en double aveugle. Le pendule n'a rien trouvé, le voyant a parlé de mauvaises ondes.",
+    origine: "Du grec zêtein, « chercher ». Le mot a été remis à l'honneur en France dans les années 1980 pour l'art du doute méthodique. Les zététiciens rappellent eux-mêmes que personne n'est sans biais.",
+  },
+  "Biais cognitif": {
+    scene: "Il ne lisait que les articles qui lui donnaient raison. Son amie lui a expliqué le biais de confirmation ; il a trouvé un article qui disait que ça n'existait pas.",
+    origine: "Biais vient d'un mot qui veut dire « oblique » : le raisonnement part de travers. Les psychologues Kahneman et Tversky ont étudié ces erreurs à partir des années 1970.",
+  },
+  "En rogne": {
+    scene: "Quand il a vu la rayure sur sa voiture, il était en rogne pour la journée. Le soir, il a découvert que c'était un vieux bout de scotch.",
+    origine: "De rogne, ancien mot pour la gale : ce qui démange donne de l'humeur. Être en rogne, c'est être irrité.",
+  },
+  "Avoir pour vocation de": {
+    scene: "« Cette réunion n'a pas pour vocation de juger qui que ce soit », a dit la directrice. Tout le monde a regardé le comptable.",
+    origine: "Du latin vocatio, « appel », de vocare, « appeler ». La vocation est d'abord un appel de Dieu, puis ce à quoi une chose est destinée.",
+  },
+  "Se reposer sur ses lauriers": {
+    scene: "Champion régional l'an dernier, il s'est reposé sur ses lauriers. Cette année, il a été éliminé au premier tour.",
+    origine: "Dans l'Antiquité, on couronnait de laurier les vainqueurs des jeux et les généraux triomphants. Les lauriers sont la gloire acquise.",
+  },
+  "Palpable": {
+    scene: "Dans le vestiaire avant la finale, la tension était palpable. Personne ne parlait, même pas le joueur qui ne se tait jamais.",
+    origine: "Du latin palpare, « toucher doucement », qui a aussi donné palper. Ce qui est palpable se sent presque sous les doigts.",
+  },
+  "Complexe d'infériorité": {
+    scene: "Il parlait fort et se vantait sans arrêt. Sa sœur disait que c'était pour cacher un complexe d'infériorité qui datait de l'école.",
+    origine: "Notion du psychologue autrichien Alfred Adler, au début du XXe siècle : on compense un sentiment de faiblesse par des efforts, parfois excessifs.",
+  },
+  "Dégoter": {
+    scene: "Elle a dégoté un fauteuil des années cinquante dans une brocante, pour dix euros. Il trône maintenant dans son salon.",
+    origine: "Sans doute d'un ancien jeu où l'on visait un but appelé le go : dégoter, c'était l'atteindre. Le mot a pris le sens de trouver ce qu'on cherchait.",
+  },
+  "Mirettes": {
+    scene: "Devant le feu d'artifice du 14 juillet, les enfants en avaient plein les mirettes.",
+    origine: "De mirer, « regarder », du latin mirari, « s'étonner », comme miroir et admirer. Familier, souvent dans « c'est bon pour les mirettes ».",
+  },
+  "Disparité": {
+    scene: "L'étude montrait de fortes disparités entre les régions : dans certaines, il fallait attendre six mois pour un ophtalmologue.",
+    origine: "Du latin disparitas, de dispar, « inégal », de par, « pareil ». La disparité, c'est ce qui n'est pas pareil.",
+  },
+  "Pergola": {
+    scene: "Sous la pergola couverte de glycine, ils ont déjeuné tout l'été. Les abeilles ne les ont jamais dérangés.",
+    origine: "De l'italien pergola, « treille », du latin pergula. On écrit pergola ; « pergolade » n'existe pas.",
+  },
+  "Régalien": {
+    scene: "Le débat portait sur les missions régaliennes : police, justice, armée. Le candidat a promis de tout renforcer sans augmenter les impôts.",
+    origine: "Du latin regalis, « royal ». Les droits régaliens étaient ceux du roi ; aujourd'hui, ceux que l'État ne délègue pas.",
+  },
+  "Perpétuer": {
+    scene: "En apprenant le patois à ses petits-enfants, la grand-mère voulait perpétuer la langue de son village.",
+    origine: "Du latin perpetuus, « continu, sans interruption ». Perpétuer, c'est faire durer sans fin.",
+  },
+  "Itératif": {
+    scene: "Le programme fonctionnait par boucles itératives : il recommençait le calcul jusqu'à ce que le résultat soit assez précis.",
+    origine: "Du latin iterare, « recommencer », de iterum, « de nouveau ». En grammaire, un verbe itératif exprime une action répétée, comme picorer.",
+  },
+  "Retomber dans ses travers": {
+    scene: "Après un mois sans écran le soir, il est vite retombé dans ses travers : séries jusqu'à deux heures du matin.",
+    origine: "Travers, c'est ce qui est de biais, pas droit. Les travers d'une personne sont ses petits défauts, ce qui la fait aller de travers.",
+  },
+  "Pédoncule": {
+    scene: "En cueillant les cerises, le jardinier lui a appris à garder le pédoncule : elles se conservent mieux avec leur queue.",
+    origine: "Du latin pedunculus, « petit pied ». Le pédoncule est le petit pied qui rattache la fleur ou le fruit à la plante.",
+  },
+  "Réticule": {
+    scene: "Dans le roman du XIXe siècle, la marquise sort un mouchoir brodé de son réticule. Le lecteur d'aujourd'hui pense à un sac à main.",
+    origine: "Du latin reticulum, « petit filet » : les premiers étaient en filet. Le réticule d'une lunette de tir est un petit quadrillage, un filet de fils fins.",
+  },
+  "Pustule": {
+    scene: "Avec la varicelle, son petit frère était couvert de pustules. Leur mère lui avait mis des moufles pour qu'il ne se gratte pas.",
+    origine: "Du latin pustula, de la même famille que pus. Au figuré, ancien et littéraire : une plaie, une chose répugnante.",
+  },
+  "Implorer": {
+    scene: "Le chien a imploré un morceau de poulet avec ses plus grands yeux. La règle de la maison a duré trois secondes.",
+    origine: "Du latin implorare, « supplier en pleurant », de plorare, « pleurer ». Implorer, c'est demander avec des larmes.",
+  },
+  "Chapeauter": {
+    scene: "Le projet est chapeauté par une directrice venue de Lyon. Elle a réorganisé l'équipe dès la première semaine.",
+    origine: "De chapeau : celui qui chapeaute coiffe les autres, il est au-dessus. Le mot est familier mais très courant dans le monde du travail.",
+  },
+  "Permafrost": {
+    scene: "En Sibérie, le permafrost dégèle avec le réchauffement : des routes s'effondrent et de vieux mammouths sortent de terre.",
+    origine: "De l'anglais permanent frost, « gel permanent ». En français, on dit aussi pergélisol.",
+  },
+  "Vilipender": {
+    scene: "Vilipendé sur les réseaux pendant une semaine, l'arbitre a fini par recevoir des excuses : la vidéo lui donnait raison.",
+    origine: "Du latin vilipendere, de vilis, « sans valeur », et pendere, « peser » : peser quelqu'un comme une chose de peu de prix.",
+  },
+  "Le bras en écharpe": {
+    scene: "Après sa chute de vélo, il est revenu au bureau le bras en écharpe. Tout le monde a voulu signer le plâtre.",
+    origine: "L'écharpe était d'abord une bande de tissu portée en bandoulière. On y glisse le bras blessé pour le soutenir.",
+  },
+  "Pipelette": {
+    scene: "Sa voisine était une vraie pipelette : un simple bonjour durait vingt minutes. Il passait par l'escalier de service.",
+    origine: "Du nom de Pipelet, concierge bavard dans Les Mystères de Paris d'Eugène Sue (1842). La concierge pipelette est devenue un type.",
+  },
+  "Les langues se délient": {
+    scene: "Après le deuxième verre au repas de mariage, les langues se sont déliées : on a appris qui avait cassé le vase de mamie en 1998.",
+    origine: "Délier, c'est défaire un lien. Une langue déliée n'est plus retenue par la prudence ou la timidité.",
+  },
+  "Prendre au mot": {
+    scene: "« Si tu gagnes, je fais la vaisselle pendant un mois », avait-il dit en riant. Elle l'a pris au mot, et elle a gagné.",
+    origine: "On s'appuie sur le mot prononcé, même lancé à la légère, et on en exige l'exécution.",
+  },
+  "Se délecter": {
+    scene: "Il s'est délecté de ce plat de son enfance, les yeux fermés, en silence. Sa grand-mère souriait sans rien dire.",
+    origine: "Du latin delectare, « charmer », qui a aussi donné délice et délectable.",
+  },
+  "Épiphénoménisme": {
+    scene: "En cours de philosophie, le professeur a présenté l'épiphénoménisme : la conscience serait comme la fumée d'une locomotive, produite par la machine, sans la faire avancer.",
+    origine: "D'épiphénomène, du grec epi, « par-dessus », et phainomenon, « ce qui apparaît ». Le biologiste Thomas Huxley a défendu cette idée au XIXe siècle.",
+  },
+  "Se gripper": {
+    scene: "Sans huile depuis des années, le vieux vélo s'était grippé : la chaîne refusait de tourner. Au figuré, l'économie aussi peut se gripper.",
+    origine: "De gripper, « saisir », d'origine germanique, comme griffe. Les pièces se saisissent l'une l'autre et ne glissent plus.",
+  },
+  "Acidulé": {
+    scene: "Dans la boulangerie de son enfance, il achetait des bonbons acidulés au citron qui piquaient la langue. Il en a retrouvé trente ans plus tard.",
+    origine: "Du latin acidulus, « aigrelet », diminutif de acidus, « acide ».",
+  },
 };
