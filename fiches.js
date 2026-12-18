@@ -13955,4 +13955,341 @@ const fiches = {
     scene: "Avachi sur le canapé, il regardait la télé sans la voir. Son chat, lui, avait l'air beaucoup plus énergique.",
     origine: "D'un mot francique qui voulait dire « amollir ». Rien à voir avec la vache, contrairement à ce qu'on croit souvent. Chez Orwell, un fauteuil profond et avachi attend devant l'âtre.",
   },
+  // Série 45 : note du 2026-12-18 (Notre-Dame de Paris, Hugo ; 1984, Orwell ; expressions)
+  "À la rigueur": {
+    scene: "« Tu veux du thé ? — Non merci… enfin, à la rigueur, s'il reste du gâteau avec. »",
+    origine: "Rigueur vient du latin rigor, « raideur ». À la rigueur, c'est en s'en tenant strictement à la limite : au pire, si on n'a vraiment pas mieux.",
+  },
+  "Coursive": {
+    scene: "Sur le ferry, il a arpenté les coursives toute la nuit, incapable de dormir avec la houle.",
+    origine: "De l'italien corsia, « passage », de correre, « courir ». À bord, c'est le couloir où l'on court d'un bout à l'autre du navire.",
+  },
+  "Roulement à billes": {
+    scene: "Les roues de son vieux skate grinçaient : il a suffi de changer les roulements à billes pour qu'il file à nouveau.",
+    origine: "Les petites billes d'acier roulent au lieu de frotter. L'idée est ancienne, mais elle s'est répandue avec la bicyclette au XIXe siècle.",
+  },
+  "Gravats": {
+    scene: "Après les travaux, il restait une montagne de gravats dans la cour. Il a fallu trois allers-retours à la déchetterie.",
+    origine: "Sans doute de grève, le terrain de sable et de cailloux. Les gravats sont les petits débris de pierre et de plâtre.",
+  },
+  "Diatomique": {
+    scene: "En cours de chimie, la prof a expliqué que l'air qu'on respire est fait de molécules diatomiques : O2 et N2, deux atomes collés ensemble.",
+    origine: "Du grec di-, « deux », et de atome, du grec atomos, « qu'on ne peut couper ».",
+  },
+  "Dithyrambique": {
+    scene: "La critique était si dithyrambique qu'il s'est méfié. Au cinéma, il a trouvé le film simplement correct.",
+    origine: "Le dithyrambe était, en Grèce antique, un chant enthousiaste en l'honneur de Dionysos. Le mot a gardé l'idée d'éloge exalté.",
+  },
+  "Inconscient collectif": {
+    scene: "Pourquoi le serpent, le héros ou la mère reviennent-ils dans les mythes du monde entier ? Pour Jung, ils viennent de l'inconscient collectif, un fonds commun à tous les humains.",
+    origine: "Notion forgée par Carl Gustav Jung au début du XXe siècle. Elle prolonge l'inconscient personnel de Freud avec des images partagées : les archétypes.",
+  },
+  "Naphtaline": {
+    scene: "La boutique de son grand-oncle sentait la naphtaline et était un vrai capharnaüm : des manteaux de 1960 côtoyaient des lampes cassées.",
+    origine: "De naphte, un pétrole léger, mot venu du persan par le grec. Les boules de naphtaline chassaient les mites des armoires ; on dit d'une idée vieillotte qu'elle sent la naphtaline.",
+  },
+  "Capharnaüm": {
+    scene: "Sa chambre était un capharnaüm : il fallait enjamber trois piles de livres pour atteindre le lit.",
+    origine: "Du nom de Capharnaüm, ville de Galilée où, selon les Évangiles, Jésus attirait des foules nombreuses et mêlées. Le lieu est devenu le symbole d'un grand bazar.",
+  },
+  "Occis": {
+    scene: "« Le dragon est occis ! » a crié le petit frère en terrassant le chat en peluche avec une cuillère en bois.",
+    origine: "Participe d'occire, du latin occidere, « tuer ». Le verbe est vieilli et ne s'emploie plus que par plaisanterie.",
+  },
+  "Pléonasme": {
+    scene: "« Un mort-vivant, c'est un oxymore ; un mort occis, c'est un pléonasme. » Le prof de français était ravi de son exemple.",
+    origine: "Du grec pleonasmos, « surabondance ». Parfois voulu pour insister (« je l'ai vu de mes yeux »), souvent une maladresse (« monter en haut »).",
+  },
+  "Ostensiblement": {
+    scene: "Au dîner, elle a ostensiblement regardé sa montre pendant qu'il racontait ses vacances pour la troisième fois.",
+    origine: "Du latin ostendere, « montrer ». Ce qui est ostensible est fait pour être vu ; l'ostensoir, à l'église, sert à montrer l'hostie.",
+  },
+  "Alvéolé": {
+    scene: "Le pain de campagne était bien alvéolé, plein de trous réguliers : la marque d'une bonne pâte.",
+    origine: "Du latin alveolus, « petite auge », diminutif d'alveus. Les alvéoles sont les cellules de cire des abeilles, mais aussi les petits sacs d'air des poumons.",
+  },
+  "Rance": {
+    scene: "Le beurre oublié au fond du placard était rance. Une seule odeur a suffi à le jeter.",
+    origine: "Du latin rancidus, « qui sent le moisi ». Au figuré, une idée rance est vieillie et aigrie.",
+  },
+  "Qui vole un œuf vole un bœuf": {
+    scene: "« Ce n'est qu'un bonbon ! » protestait le petit. Sa grand-mère a répondu : « Qui vole un œuf vole un bœuf. »",
+    origine: "Proverbe ancien qui joue sur la rime œuf-bœuf : celui qui commence par un petit larcin finira par en commettre de grands. On le déforme souvent : il s'agit bien d'un œuf, pas d'un âne.",
+  },
+  "Une once de": {
+    scene: "Il n'y avait pas une once de bon sens dans son plan : partir en randonnée en tongs, sans eau, en plein mois d'août.",
+    origine: "L'once, du latin uncia, « douzième partie », était une petite unité de poids, autour de 30 grammes. Elle sert encore pour l'or et en pays anglophones.",
+  },
+  "Sodome et Gomorrhe": {
+    scene: "En découvrant l'appartement après la fête, sa mère a soupiré : « C'est Sodome et Gomorrhe, ici ! »",
+    origine: "Dans la Genèse, ces deux villes sont détruites par une pluie de feu pour leurs vices. Leurs noms évoquent la débauche et le châtiment.",
+  },
+  "Éteignoir": {
+    scene: "Chez Hugo, la tête mal faite du pauvre truand est comparée à un éteignoir : l'intelligence y est aussi à l'aise que la lumière sous le petit cône de métal.",
+    origine: "D'éteindre. Le petit cône éteignait les bougies sans souffler. Au figuré, un éteignoir est une personne qui tue la joie ou les idées.",
+  },
+  "Méprise": {
+    scene: "Chez Hugo, le pauvre poète arrêté avec les truands supplie : « Non, sire, il y a méprise ! » Le roi ne l'écoute pas.",
+    origine: "De l'ancien se méprendre, « se tromper », de prendre : prendre une chose pour une autre.",
+  },
+  "Bise": {
+    scene: "Chez Hugo, le poète rappelle au roi la fable : les bouffées violentes de la bise ne font pas quitter son manteau au passant, le soleil y parvient.",
+    origine: "Mot d'origine germanique pour le vent du nord. La bise qu'on se fait sur la joue vient d'un autre mot, baiser.",
+  },
+  "Avocasserie": {
+    scene: "Chez Hugo, le poète se plaint : l'avocasserie prend tout le grain et ne laisse que la paille aux autres métiers savants.",
+    origine: "D'avocat, avec un suffixe péjoratif comme dans paperasserie. Le mot moque les avocats et leurs chicanes.",
+  },
+  "Barboter": {
+    scene: "Les canetons barbotaient dans la mare. Pendant ce temps, un petit malin leur barbotait leur pain.",
+    origine: "Peut-être de bourbe, la boue. Barboter, c'est patauger ; en argot, c'est aussi voler. Chez Hugo, le poète se dit barbotant dans les ténèbres de la misère.",
+  },
+  "Rancunier": {
+    scene: "Elle n'est pas rancunière : trois jours après la dispute, elle lui a apporté des croissants.",
+    origine: "De rancune, du latin populaire rancura, « amertume ». Hugo écrit rancuneux, forme ancienne.",
+  },
+  "Œil cave": {
+    scene: "Après trois nuits blanches, il avait l'œil cave et le teint gris. Ses collègues lui ont conseillé de rentrer dormir.",
+    origine: "Cave vient du latin cavus, « creux », comme caverne. L'œil cave est enfoncé dans son orbite.",
+  },
+  "Baguenaude": {
+    scene: "Enfant, il s'amusait à faire éclater les baguenaudes du jardin entre ses doigts : pop, pop, pop.",
+    origine: "Peut-être de l'occitan baganaudo. La gousse gonflée d'air ne contient presque rien ; d'où baguenauder, se promener sans but, perdre son temps.",
+  },
+  "Coasser": {
+    scene: "Toute la nuit, les grenouilles de l'étang ont coassé. Les campeurs n'ont pas fermé l'œil.",
+    origine: "Du latin coaxare, imitation du cri, venu du grec koax. Attention : la grenouille coasse, le corbeau croasse.",
+  },
+  "Imbu": {
+    scene: "Imbu de lui-même, il passait les réunions à expliquer aux autres leur propre métier.",
+    origine: "Du latin imbutus, « imprégné ». Imbu de soi-même, c'est imprégné de sa propre importance.",
+  },
+  "Se tapir": {
+    scene: "Le chat s'est tapi sous la haie, immobile, les yeux fixés sur le moineau.",
+    origine: "Du francique tappjan, « fermer, boucher ». On se tapit en se faisant tout petit pour ne pas être vu.",
+  },
+  "Fantasque": {
+    scene: "Sa tante était fantasque : elle repeignait sa cuisine en violet un mois, en jaune le suivant.",
+    origine: "De l'italien fantastico, de fantasia, « imagination ». Le fantasque suit ses caprices.",
+  },
+  "Taciturne": {
+    scene: "Le voisin taciturne n'avait jamais dit plus de trois mots. Le jour de son départ, il a laissé un mot de deux pages.",
+    origine: "Du latin taciturnus, de tacere, « se taire ».",
+  },
+  "Carapoue": {
+    scene: "Chez Hugo, quand le roi le laisse partir, le pauvre poète lève sa carapoue en signe de salut. Elle a connu des jours meilleurs.",
+    origine: "Vieux mot pour une sorte de chapeau ou de capuchon. Hugo le reprend pour donner une couleur médiévale à ses personnages.",
+  },
+  "Ascalaphe": {
+    scene: "Chez Hugo, un compère s'exclame : « Nous sommes allègres et joyeux comme des ascalaphes ! »",
+    origine: "Du grec askalaphos, nom d'un oiseau de nuit. Les naturalistes l'ont donné à un insecte aux ailes colorées qui chasse au soleil.",
+  },
+  "Trochilus": {
+    scene: "Chez Hugo, le poète rappelle que le petit trochilus fait son nid dans la gueule du crocodile. Lui-même se sent ainsi, près d'un roi redoutable.",
+    origine: "Le trochilus est décrit par l'historien grec Hérodote : ce petit oiseau nettoierait les dents du crocodile, qui le laisse faire. La scène relève sans doute de la légende.",
+  },
+  "Embrunché": {
+    scene: "Chez Hugo, le roi est tout embrunché dans ses fourrures : on ne voit qu'un nez et deux yeux qui calculent.",
+    origine: "Vieux mot, rare, apparenté à embronché, « couvert, penché ». Hugo l'emploie pour un personnage engoncé dans ses vêtements.",
+  },
+  "Avaricieux": {
+    scene: "Chez Hugo, on murmure que le roi est avaricieux pour les hommes de mérite. Il paie pourtant bien ses gibets.",
+    origine: "D'avarice, du latin avaritia, de avere, « désirer vivement ». Le mot est vieilli ; on dit aujourd'hui avare.",
+  },
+  "Ratelle": {
+    scene: "Chez Hugo, un bourgeois compare l'épargne du roi à la ratelle : elle enfle pendant que tous les autres membres maigrissent.",
+    origine: "Diminutif ancien de rate. La comparaison reprend une vieille idée : quand la rate grossit, le reste du corps dépérit.",
+  },
+  "Billot": {
+    scene: "Le boucher découpait les côtes sur un billot usé par des années de coups de hachoir.",
+    origine: "De bille, morceau de bois. Le billot servait aussi aux exécutions : le condamné y posait la tête.",
+  },
+  "Débarcadère": {
+    scene: "Sur le débarcadère, la foule attendait le bateau de l'île, les bras chargés de valises.",
+    origine: "De débarquer, sur le modèle d'embarcadère, venu de l'espagnol embarcadero.",
+  },
+  "Spondée": {
+    scene: "Chez Hugo, un compère lettré compare : un philosophe est à un connétable ce que le spondée est au dactyle, ou un carré de choux au jardin du Louvre.",
+    origine: "Du grec spondeios, de spondê, « libation » : ce rythme lent et grave accompagnait les offrandes. Le dactyle, lui, est une longue suivie de deux brèves.",
+  },
+  "Saccade": {
+    scene: "La vieille voiture avançait par saccades, comme si elle hésitait à chaque mètre.",
+    origine: "De l'ancien saquer, « tirer brusquement ». La saccade était d'abord le coup sec donné aux rênes d'un cheval.",
+  },
+  "Déceler": {
+    scene: "Le médecin a décelé une petite fracture que la première radio n'avait pas montrée.",
+    origine: "De celer, « cacher », du latin celare : déceler, c'est enlever ce qui cache. Chez Hugo, les paroles de la jeune femme décèlent son agitation.",
+  },
+  "Défaillir": {
+    scene: "En voyant le prix de la réparation, il a cru défaillir. Puis il a demandé un devis ailleurs.",
+    origine: "De faillir, du latin fallere, « tromper, manquer ». Défaillir, c'est faire défaut, perdre ses forces. Chez Hugo, l'archidiacre défaille au moment décisif.",
+  },
+  "Écumant": {
+    scene: "Écumant de rage, l'arbitre a sorti le carton rouge avant même que le joueur ait fini de protester.",
+    origine: "D'écume, d'origine germanique. On prête au furieux la bave écumante des animaux enragés.",
+  },
+  "A fortiori": {
+    scene: "Il ne prête jamais sa voiture à son frère, alors a fortiori à quelqu'un qu'il connaît à peine.",
+    origine: "Locution latine, a fortiori ratione, « par une raison plus forte ». On l'écrit sans accent, en latin.",
+  },
+  "Hypersensibilité": {
+    scene: "À cause de son hypersensibilité, le bruit du centre commercial l'épuisait en une heure. Elle a appris à y aller le matin, quand il est calme.",
+    origine: "Du grec huper, « au-dessus, au-delà », et de sensibilité. Le mot appartient au vocabulaire de la psychologie et de la médecine.",
+  },
+  "Saccharine": {
+    scene: "Chez Orwell, Winston glisse une pastille de saccharine dans un café infect. C'est tout le sucre qu'on trouve.",
+    origine: "Du latin saccharum, « sucre », venu du grec, lui-même du sanskrit. Découverte en 1879, c'est un des plus anciens édulcorants de synthèse.",
+  },
+  "Torve": {
+    scene: "Chez Orwell, un homme à face aplatie jette à Winston un regard torve avant de disparaître dans la foule.",
+    origine: "Du latin torvus, « farouche, menaçant ». Un regard torve est oblique et mauvais.",
+  },
+  "Un tiers": {
+    scene: "Chez Orwell, Winston doit parler à la jeune femme avant l'arrivée d'un tiers, sinon sa résolution risque de flancher.",
+    origine: "Du latin tertius, « troisième ». En droit, un tiers est une personne extérieure à un contrat entre deux parties.",
+  },
+  "Flancher": {
+    scene: "Au dernier kilomètre du marathon, ses jambes ont flanché. Il a fini en marchant, sous les applaudissements.",
+    origine: "Peut-être de flanc : on se dérobe sur le côté. Le mot est familier.",
+  },
+  "Étau": {
+    scene: "Le menuisier a serré la planche dans l'étau avant de la scier. Au figuré, la ville était prise dans l'étau des embouteillages.",
+    origine: "Sans doute de l'ancien estoc, « souche, appui ». L'étau tient la pièce comme une main de fer.",
+  },
+  "Musculeux": {
+    scene: "Chez Orwell, la foule peut broyer un homme comme l'étau de cuisses musculeuses. Winston imagine la scène avec effroi.",
+    origine: "Du latin musculosus, de musculus, « petite souris » : les Romains voyaient bouger une souris sous la peau quand le muscle se contracte.",
+  },
+  "Verdâtre": {
+    scene: "Chez Orwell, les uniformes verdâtres et défraîchis donnent aux membres du Parti un air uniforme et fatigué.",
+    origine: "De vert, avec le suffixe -âtre, qui exprime une couleur approximative et peu flatteuse, comme dans blanchâtre ou rougeâtre.",
+  },
+  "Fugace": {
+    scene: "Pendant un instant fugace, il a cru la reconnaître dans la foule. Puis elle a disparu derrière un bus.",
+    origine: "Du latin fugax, de fugere, « fuir ». Ce qui est fugace s'enfuit aussitôt.",
+  },
+  "Velouté": {
+    scene: "Chez Orwell, Winston pense à la chair veloutée à l'intérieur du poignet de la jeune femme. Ce soir-là, il dîne d'un velouté de légumes.",
+    origine: "De velours, du latin villosus, « velu ». Une peau veloutée a la douceur du tissu.",
+  },
+  "Jacinthe": {
+    scene: "Chez Orwell, les jacinthes sauvages forment un tapis bleu si épais dans la clairière qu'on ne peut pas faire un pas sans les écraser.",
+    origine: "Du grec Huakinthos, jeune homme aimé d'Apollon. Selon le mythe, une fleur naquit de son sang quand il mourut.",
+  },
+  "Sans fard": {
+    scene: "Elle lui a dit sans fard ce qu'elle pensait de son projet : génial, mais trop cher.",
+    origine: "Le fard est le maquillage, d'un ancien verbe farder, d'origine germanique. Parler sans fard, c'est parler sans rien maquiller.",
+  },
+  "Cheftaine": {
+    scene: "Chez Orwell, la jeune femme raconte qu'elle était cheftaine chez les Espions, les jeunesses du Parti. Elle le dit avec un drôle de sourire.",
+    origine: "De l'anglais chieftain, « chef de clan », venu lui-même de l'ancien français chevetaine, capitaine. Le scoutisme l'a fait revenir en français.",
+  },
+  "Hurler avec les loups": {
+    scene: "Chez Orwell, la jeune femme l'explique : quand on veut avoir la paix, il faut savoir hurler avec les loups.",
+    origine: "Proverbe ancien : parmi les loups, il faut hurler comme eux pour ne pas se faire dévorer. On se range à l'avis du groupe par prudence.",
+  },
+  "Au vitriol": {
+    scene: "Le chroniqueur a publié une critique au vitriol : chaque phrase brûlait un peu plus le film.",
+    origine: "Le vitriol est l'ancien nom de l'acide sulfurique, du latin vitreolus, « semblable au verre ». Il ronge tout ce qu'il touche.",
+  },
+  "Sidérer": {
+    scene: "La nouvelle l'a sidéré : son petit frère, qui ne cuisinait jamais, ouvrait un restaurant.",
+    origine: "Du latin siderari, « subir l'influence funeste des astres », de sidus, « astre ». On croyait que certains astres pouvaient foudroyer.",
+  },
+  "Langage de charretier": {
+    scene: "Chez Orwell, Winston est surpris par le langage de charretier de la jeune femme. Il y voit un signe sain de révolte contre le Parti.",
+    origine: "Les charretiers conduisaient les charrettes et passaient pour jurer à chaque montée. Leur langage est devenu le symbole de la grossièreté.",
+  },
+  "Pissotière": {
+    scene: "Chez Orwell, des mots grossiers sont griffonnés à la craie sur les murs des ruelles et des pissotières.",
+    origine: "De pisser, mot familier imitant le bruit. Les pissotières publiques ont fleuri dans le Paris du XIXe siècle.",
+  },
+  "Renâcler": {
+    scene: "Le cheval a renâclé devant le foin gâté. Le lundi matin, il a renâclé lui aussi devant ses dossiers.",
+    origine: "Peut-être d'un ancien renaquer, croisé avec renifler. Le cheval souffle bruyamment par le nez quand quelque chose lui déplaît.",
+  },
+  "Ensauvagé": {
+    scene: "Chez Orwell, la haie ensauvagée cache les deux amants. Au bord du bois, rien n'a été taillé depuis des années.",
+    origine: "De sauvage, du latin silvaticus, « de la forêt ». Un lieu ensauvagé est rendu à la forêt.",
+  },
+  "Ondoyer": {
+    scene: "Chez Orwell, les branches des ormes ondoient imperceptiblement à la brise, et leurs feuilles frémissent comme une chevelure.",
+    origine: "D'onde, du latin unda, « vague ». Ce qui ondoie bouge comme l'eau.",
+  },
+  "Saule": {
+    scene: "Les enfants avaient construit une cabane sous le saule pleureur, dont les branches tombaient jusqu'à l'eau.",
+    origine: "D'un mot francique, salha, croisé avec le latin salix. Son écorce contient de l'acide salicylique, à l'origine de l'aspirine.",
+  },
+  "Grive": {
+    scene: "Chez Orwell, une grive se pose à l'orée du bois et chante à gorge déployée. Le chant noie toutes les pensées de Winston.",
+    origine: "Peut-être de l'ancien grive, « grecque », car l'oiseau migre. Le proverbe dit : faute de grives, on mange des merles.",
+  },
+  "À gorge déployée": {
+    scene: "Au spectacle, toute la salle a ri à gorge déployée. Même le voisin grincheux.",
+    origine: "Déployer, c'est ouvrir en grand, comme une voile. On ouvre la gorge en grand pour rire ou chanter de toutes ses forces.",
+  },
+  "Abnégation": {
+    scene: "L'infirmière a travaillé avec abnégation pendant toute l'épidémie, sans jamais se plaindre.",
+    origine: "Du latin abnegatio, « refus », de negare, « nier ». On se nie soi-même au profit d'une cause. Chez Orwell, le culte de l'abnégation cache l'iniquité du Parti.",
+  },
+  "Taches de rousseur": {
+    scene: "Chaque été, ses taches de rousseur revenaient avec le soleil. Elle avait fini par les aimer.",
+    origine: "Rousseur vient de roux, du latin russus, « rouge ». Les médecins parlent d'éphélides.",
+  },
+  "Encyclopédique": {
+    scene: "Son grand-père avait une connaissance encyclopédique des oiseaux : il les reconnaissait tous rien qu'à leur chant.",
+    origine: "Du grec enkuklios paideia, « l'instruction qui fait le cercle » des savoirs. Diderot et d'Alembert ont rendu le mot célèbre avec leur Encyclopédie.",
+  },
+  "Faire mine de": {
+    scene: "Quand le prof est passé, il a fait mine de lire son manuel. Le manuel était à l'envers.",
+    origine: "La mine, c'est l'air du visage, peut-être du breton min, « museau ». Faire mine de, c'est prendre l'air de quelqu'un qui fait quelque chose.",
+  },
+  "Quelle barbe !": {
+    scene: "« Encore une réunion pour préparer la réunion ? Quelle barbe ! »",
+    origine: "Origine discutée : peut-être l'idée d'une chose si longue qu'on a le temps de voir sa barbe pousser.",
+  },
+  "Intermittent": {
+    scene: "La connexion était intermittente : elle coupait toutes les deux minutes, au milieu de chaque phrase.",
+    origine: "Du latin intermittere, « interrompre ». Les intermittents du spectacle travaillent par périodes.",
+  },
+  "Quand bien même": {
+    scene: "Quand bien même il pleuvrait, ils iraient au concert. Ils avaient attendu ce jour depuis un an.",
+    origine: "Locution ancienne qui renforce quand, au sens de même si. Elle est suivie du conditionnel.",
+  },
+  "Qu'à cela ne tienne": {
+    scene: "« Il n'y a plus de place dans le train ? Qu'à cela ne tienne, on prendra le bus ! »",
+    origine: "Mot à mot : que l'affaire ne tienne pas, ne soit pas arrêtée, à cause de cela. Ce n'est pas un obstacle.",
+  },
+  "Appréhender": {
+    scene: "Chez Hugo, le roi demande au truand : « N'as-tu pas été appréhendé par le guet ? » De son côté, le poète appréhende la potence.",
+    origine: "Du latin apprehendere, « saisir ». On saisit un suspect, on saisit une idée, on craint ce qui va nous saisir.",
+  },
+  "Attiser": {
+    scene: "Le poète jure au roi qu'il serait plus empêché d'attiser une révolte qu'un glaçon de donner une étincelle.",
+    origine: "Du latin populaire attitiare, de titio, « tison ». On rapproche les tisons pour ranimer le feu.",
+  },
+  "Maxime": {
+    scene: "Sa maxime préférée : « Rien ne sert de courir, il faut partir à point. » Il arrivait pourtant toujours en retard.",
+    origine: "Du latin maxima sententia, « la plus grande pensée ». La Rochefoucauld en a écrit des centaines.",
+  },
+  "Éloquence": {
+    scene: "Son éloquence a retourné le jury : en dix minutes, l'accusé est passé de coupable à victime.",
+    origine: "Du latin eloquentia, de eloqui, « parler, s'exprimer ». Chez Hugo, le poète vante sa propre éloquence pour sauver sa tête.",
+  },
+  "Débonnaireté": {
+    scene: "Chez Hugo, le poète flatte le roi : la débonnaireté est vertu de lion et de roi.",
+    origine: "De débonnaire, de l'ancien de bon aire, « de bonne race ». Le mot est vieilli ; on dit aujourd'hui bonté ou indulgence.",
+  },
+  "Farineux": {
+    scene: "Chez Orwell, le chocolat du Parti est fait d'une matière farineuse et brunâtre. Le vrai chocolat de la jeune femme réveille un souvenir.",
+    origine: "De farine, du latin farina, de far, une sorte de blé. Une pomme farineuse a une chair sèche qui s'effrite.",
+  },
+  "Paillard": {
+    scene: "Chez Hugo, le roi interroge le truand arrêté : « Or ça, paillard, n'as-tu pas été appréhendé par le guet ? »",
+    origine: "De paille : le paillard couchait sur la paille, comme les gueux. Le mot a pris ensuite le sens de débauché, comme dans chanson paillarde.",
+  },
+  "Factoriser": {
+    scene: "« Pour simplifier 3x + 6, il faut factoriser par 3. » Le lycéen a écrit 3(x + 2), et tout s'est éclairé.",
+    origine: "De facteur, du latin factor, « celui qui fait ». En maths, les facteurs sont les nombres qu'on multiplie entre eux.",
+  },
 };
