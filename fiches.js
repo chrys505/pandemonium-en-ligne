@@ -14292,4 +14292,17 @@ const fiches = {
     scene: "« Pour simplifier 3x + 6, il faut factoriser par 3. » Le lycéen a écrit 3(x + 2), et tout s'est éclairé.",
     origine: "De facteur, du latin factor, « celui qui fait ». En maths, les facteurs sont les nombres qu'on multiplie entre eux.",
   },
+  // Série 46 : note du 2026-12-19 (mots signalés comme absents)
+  "Iceux": {
+    scene: "Dans le vieil acte de vente, on lit : « les champs, les bois et les fruits d'iceux ». Le notaire sourit et traduit : les fruits de ces champs et de ces bois.",
+    origine: "Pluriel d'icelui, forme renforcée de celui en ancien français. La famille complète : icelui, icelle, iceux, icelles. Les actes de justice l'ont gardée longtemps après la langue courante.",
+  },
+  "Icelui": {
+    scene: "« Le voleur a pris le cheval et s'est enfui sur icelui. » Dans un roman, la phrase fait sourire ; dans un vieux procès-verbal, elle est très sérieuse.",
+    origine: "Forme renforcée de celui en ancien français, du latin ecce, « voici », et ille, « celui-là ». Aujourd'hui, on ne l'emploie plus que pour plaisanter ou imiter l'ancien temps.",
+  },
+  "Audit": {
+    scene: "Sur le vieux parchemin : « il sera payé dix sols audit maître ». Au bureau, le même jour : « l'audit commence lundi, préparez les factures ». Deux mots, une seule orthographe.",
+    origine: "Le premier est la soudure de à et ledit, comme dudit vient de de et ledit ; au pluriel, auxdits. Le second vient de l'anglais audit, du latin auditus, « action d'entendre » : on écoutait la lecture des comptes.",
+  },
 };

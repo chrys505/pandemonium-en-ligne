@@ -2929,4 +2929,7 @@ const carnet = {
   "Farineux": "18 décembre 2026",
   "Paillard": "18 décembre 2026",
   "Factoriser": "18 décembre 2026",
+  "Iceux": "19 décembre 2026",
+  "Icelui": "19 décembre 2026",
+  "Audit": "19 décembre 2026",
 };

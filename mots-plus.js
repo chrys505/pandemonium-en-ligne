@@ -3794,5 +3794,9 @@ const motsPlus = [
   ["Débonnaireté", "Vieux mot : bonté indulgente, douceur.", "good nature, leniency", "bondad, mansedumbre"],
   ["Farineux", "Qui a l'aspect ou la consistance de la farine.", "floury, mealy", "harinoso"],
   ["Paillard", "Chez Hugo, gueux qui couche sur la paille ; aujourd'hui, grivois, porté sur la débauche.", "beggar ; bawdy", "pordiosero ; picaresco"],
-  ["Factoriser", "En maths, écrire une expression sous forme de produit : ax + bx = x(a + b).", "to factorize", "factorizar"]
+  ["Factoriser", "En maths, écrire une expression sous forme de produit : ax + bx = x(a + b).", "to factorize", "factorizar"],
+  // Note du 2026-12-19 (mots signalés comme absents)
+  ["Iceux", "Vieux mot juridique : ceux-ci, lesdits (pluriel d'icelui).", "the said (pl.), these", "aquellos, dichos"],
+  ["Icelui", "Vieux mot juridique : celui-ci, ledit.", "the said (masc.)", "aquel, dicho"],
+  ["Audit", "Vieux style juridique : à ledit, « audit métier ». Autre mot, moderne : contrôle approfondi des comptes ou du fonctionnement d'une organisation.", "to the said ; audit", "al dicho ; auditoría"]
 ];
