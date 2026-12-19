@@ -14305,4 +14305,353 @@ const fiches = {
     scene: "Sur le vieux parchemin : « il sera payé dix sols audit maître ». Au bureau, le même jour : « l'audit commence lundi, préparez les factures ». Deux mots, une seule orthographe.",
     origine: "Le premier est la soudure de à et ledit, comme dudit vient de de et ledit ; au pluriel, auxdits. Le second vient de l'anglais audit, du latin auditus, « action d'entendre » : on écoutait la lecture des comptes.",
   },
+  // Série 47 : note du 2026-12-20 (Notre-Dame de Paris, Hugo ; Jung en Afrique ; expressions)
+  "Dans son jus": {
+    scene: "Le bar était dans son jus : comptoir en zinc, carrelage de 1950, patron de la même époque. Les touristes adoraient, les habitués ne voyaient même plus.",
+    origine: "Image de cuisine : ce qui est resté dans son jus n'a reçu aucun ajout. L'expression est courante chez les brocanteurs et les agents immobiliers.",
+  },
+  "Tralala": {
+    scene: "Ils se sont mariés un mardi, à la mairie, sans tralala. Douze invités, une quiche, et tout le monde s'en souvient encore.",
+    origine: "D'un refrain de chanson, « tra la la », qui ne veut rien dire mais qui fait la fête. On l'écrit avec un seul l.",
+  },
+  "Plafond de verre": {
+    scene: "Elle formait tous les nouveaux chefs depuis dix ans, sans jamais le devenir. Aucun règlement ne l'interdisait : c'est ça, un plafond de verre.",
+    origine: "Traduction de l'anglais glass ceiling, répandu dans les années 1980. On voit l'étage du dessus à travers, mais on s'y cogne.",
+  },
+  "Isométrique": {
+    scene: "Dans ce jeu vidéo, la ville est vue de biais et l'immeuble du fond est aussi grand que celui de devant : c'est une vue isométrique.",
+    origine: "Du grec isos, « égal », et metron, « mesure ».",
+  },
+  "Branché": {
+    scene: "Sur lui, la veste de pêche de son grand-père devenait branchée. Sur le grand-père, c'était juste une veste de pêche.",
+    origine: "Image de l'électricité : être branché, c'est être relié au courant. Le sens s'est répandu dans les années 1970 et 1980.",
+  },
+  "Railleur": {
+    scene: "Chez Hugo, la recluse est tour à tour irritée et railleuse. Elle se moque des soldats pour qu'ils ne regardent pas dans sa cellule.",
+    origine: "De railler, venu de l'ancien occitan ralhar, « plaisanter, bavarder ».",
+  },
+  "Dévotion": {
+    scene: "Il s'occupait de ses rosiers avec dévotion. Sa famille savait qu'en mai, il ne fallait rien lui demander.",
+    origine: "Du latin devotio, de devovere, « vouer, consacrer ».",
+  },
+  "Lucarne": {
+    scene: "Chez Hugo, la recluse ne voit le monde que par la lucarne de sa cellule. Au stade, le ballon en pleine lucarne fait lever tout le monde.",
+    origine: "Origine germanique probable, rapprochée de l'ancien luiserne, « lumière ». Une petite ouverture pour laisser entrer le jour.",
+  },
+  "Aux abois": {
+    scene: "À trois jours de la fermeture, le patron était aux abois. Il a appelé jusqu'à son ancien professeur de maths pour un prêt.",
+    origine: "Terme de chasse : le cerf est aux abois quand les chiens l'encerclent en aboyant.",
+  },
+  "Éloge": {
+    scene: "Son discours était un tel éloge du marié qu'un invité a demandé s'il se présentait aux élections.",
+    origine: "Du latin elogium, « inscription sur une tombe », rapproché du grec eulogia, « belle parole ».",
+  },
+  "Physionomie": {
+    scene: "Chez Hugo, la physionomie du prévôt devient plus sinistre à chaque instant. Il n'a encore rien dit, et chacun a compris.",
+    origine: "Du grec phusiognômonia, « art de connaître la nature de quelqu'un d'après son apparence ».",
+  },
+  "Sinistre": {
+    scene: "Le couloir était sinistre : un néon sur deux, et une porte qui battait toute seule. Puis le dégât des eaux en a fait un sinistre, cette fois pour l'assureur.",
+    origine: "Du latin sinister, « gauche ». Un présage venu de ce côté a fini par passer pour mauvais.",
+  },
+  "Avidité": {
+    scene: "Chez Hugo, la recluse saisit chaque parole des soldats avec avidité : un mot de travers et sa fille est perdue.",
+    origine: "Du latin aviditas, de avere, « désirer vivement ». Avare est de la même famille.",
+  },
+  "Inexprimable": {
+    scene: "En retrouvant sa clé de voiture dans le frigo, il a ressenti un mélange inexprimable de joie et de honte.",
+    origine: "D'exprimer, du latin exprimere, « faire sortir en pressant ». L'inexprimable ne veut pas sortir.",
+  },
+  "Intrépide": {
+    scene: "Du haut de ses quatre ans, l'intrépide a grimpé jusqu'au dernier barreau. C'est pour redescendre qu'il a appelé.",
+    origine: "Du latin intrepidus, « qui ne tremble pas », de trepidus, « agité, tremblant ».",
+  },
+  "Malaisé": {
+    scene: "Il est malaisé d'annoncer à quelqu'un qu'il a du persil entre les dents. Plus on attend, pire c'est.",
+    origine: "De mal et aisé. Aise a d'abord désigné l'espace libre qu'on a autour de soi.",
+  },
+  "Loup-cervier": {
+    scene: "Chez Hugo, la mère acculée lance au prévôt : « Loup-cervier, n'as-tu jamais gîté avec ta louve ? » Elle cherche un cœur de père sous la cuirasse.",
+    origine: "Du latin lupus cervarius, « loup qui chasse les cerfs ». Malgré son nom, c'est un gros chat.",
+  },
+  "Gîter": {
+    scene: "Le lièvre gîtait au pied du talus. Sur le lac, au même moment, le voilier gîtait tellement que le pique-nique est parti à l'eau.",
+    origine: "De gîte, « lieu où l'on couche », de la famille de gésir, « être couché ». Le bateau qui gîte commence à se coucher.",
+  },
+  "Enroué": {
+    scene: "Le lendemain du match, il était si enroué qu'il a commandé son café par gestes.",
+    origine: "De l'ancien français ro, « rauque », du latin raucus.",
+  },
+  "Impassible": {
+    scene: "Le serveur est resté impassible quand le client a demandé un steak végétarien saignant. Il a noté, c'est tout.",
+    origine: "Du latin impassibilis, « qui ne peut pas souffrir », de pati, « souffrir », comme passion et patient.",
+  },
+  "Argousin": {
+    scene: "Chez Hugo, les argousins fouillent la place au petit matin. Aucun n'a très envie de bousculer la mère qui leur barre la lucarne.",
+    origine: "De la même famille que l'espagnol alguacil, « agent de justice », venu de l'arabe al-wazir, qui a aussi donné vizir.",
+  },
+  "Entrailles": {
+    scene: "Chez Hugo, la Chantefleurie aimerait mieux un trou à ses entrailles qu'une égratignure au doigt de sa fille.",
+    origine: "Du latin intralia, « ce qui est à l'intérieur ».",
+  },
+  "Égratignure": {
+    scene: "La voiture finit dans le fossé, le conducteur s'en sort avec une égratignure. Il se l'est faite en ouvrant sa trousse de secours.",
+    origine: "D'égratigner, de la famille de gratter.",
+  },
+  "Navrant": {
+    scene: "Chez Hugo, la mère mêle des sourires navrants à ses paroles décousues. Elle sourit pour qu'on ne devine rien.",
+    origine: "De navrer, qui voulait dire « blesser, transpercer » en ancien français. Le mot s'est adouci avec le temps.",
+  },
+  "Étreindre": {
+    scene: "À l'aéroport, son père, qui ne montre jamais rien, l'a étreinte si longtemps qu'elle a failli rater l'avion.",
+    origine: "Du latin stringere, « serrer », comme strict et restreindre.",
+  },
+  "Lassitude": {
+    scene: "Ce n'est pas la dispute qui les a séparés, c'est la lassitude : toujours le même sujet, le dimanche, entre le fromage et le dessert.",
+    origine: "Du latin lassitudo, de lassus, « fatigué », qui a donné las et hélas.",
+  },
+  "Accroissement": {
+    scene: "L'accroissement du nombre de chats dans l'immeuble a suivi de près l'arrivée de la voisine aux croquettes gratuites.",
+    origine: "D'accroître, du latin accrescere, « grandir en s'ajoutant », de la famille de croître et croissant.",
+  },
+  "Solfatare": {
+    scene: "Chez Hugo, la brume de l'aube monte des toits de Paris comme d'une immense solfatare.",
+    origine: "De l'italien solfatara, de zolfo, « soufre » : c'est le nom d'un cratère près de Naples.",
+  },
+  "Floconneux": {
+    scene: "Vus du hublot, les nuages étaient si floconneux que l'enfant a demandé si on pouvait s'arrêter dessus.",
+    origine: "De flocon, du latin floccus, « brin de laine ». Le flocon était de laine avant d'être de neige.",
+  },
+  "Renflement": {
+    scene: "Un léger renflement sous le tapis a trahi la cachette : il y gardait tous ses bulletins de notes.",
+    origine: "De renfler, formé sur enfler, du latin inflare, « souffler dans ».",
+  },
+  "Ouate": {
+    scene: "Chez Hugo, la brume du matin laisse quelques blanches ouates sur les collines. On dit aussi qu'on a été élevé dans la ouate.",
+    origine: "Origine discutée, peut-être arabe. On peut dire la ouate ou l'ouate, les deux sont corrects.",
+  },
+  "Toison": {
+    scene: "Chez le coiffeur, sa toison est tombée d'un coup. Il avait six ans de moins et froid aux oreilles.",
+    origine: "Du latin tonsio, « action de tondre ». La Toison d'or, c'est la peau d'un bélier fabuleux que Jason part conquérir.",
+  },
+  "Délabrement": {
+    scene: "L'annonce disait « maison de caractère ». Le délabrement commençait à la boîte aux lettres.",
+    origine: "De délabrer, « mettre en lambeaux », dont l'origine reste incertaine.",
+  },
+  "Grès": {
+    scene: "La cathédrale de Strasbourg est en grès rose. Au soleil couchant, on la croirait éclairée de l'intérieur.",
+    origine: "D'un mot francique qui voulait dire « gravier ».",
+  },
+  "Hérisser": {
+    scene: "« Calme-toi » : deux mots parfaits pour hérisser quelqu'un qui était presque calmé.",
+    origine: "Du latin ericius, « hérisson ». Chez Hugo, les sculptures hérissent les édifices gothiques.",
+  },
+  "Pour comble": {
+    scene: "Trempé, en retard, et pour comble, au mauvais étage : il a fait son entretien avec le dentiste du dessous.",
+    origine: "Comble vient du latin cumulus, « tas, surplus ». C'est ce qui dépasse quand la mesure est déjà pleine.",
+  },
+  "Fléchir": {
+    scene: "Chez Hugo, la gouttière de plomb fléchit sous le poids de l'archidiacre. Devant le marchand de glaces, c'est un père qui a fléchi : deux boules, pas une.",
+    origine: "De la famille du latin flectere, « courber », comme flexible et réflexion.",
+  },
+  "Béant": {
+    scene: "Il a trouvé la valise béante au milieu du tapis roulant, et ses chaussettes qui faisaient le tour du monde.",
+    origine: "De l'ancien verbe béer, « avoir la bouche ouverte ». On le retrouve dans bouche bée et dans badaud.",
+  },
+  "Grêle": {
+    scene: "Chez Hugo, les voix d'en bas montent jusqu'en haut de la tour, claires et grêles. Vue de là-haut, la foule n'est plus que cela.",
+    origine: "Du latin gracilis, « mince », qui a aussi donné gracile. L'intestin grêle est simplement l'intestin mince.",
+  },
+  "Commotion": {
+    scene: "Après le choc de têtes, l'arbitre lui a demandé le score. Il a donné celui de 1998 : commotion, sortie immédiate.",
+    origine: "Du latin commotio, de commovere, « mettre en mouvement, ébranler ».",
+  },
+  "Éventrer": {
+    scene: "Le chien avait éventré le coussin avec méthode. Il attendait au milieu des plumes, l'air surpris lui aussi.",
+    origine: "De ventre, du latin venter. Chez Hugo, la soutane de l'archidiacre s'éventre au moment où il se raccroche.",
+  },
+  "Infortuné": {
+    scene: "Chez Hugo, l'infortuné suspendu à la gouttière compte les secondes. Même pour lui, le lecteur a un instant de pitié.",
+    origine: "Du latin infortunatus, de fortuna, « le sort ». L'argent n'y est pour rien : c'est le hasard qui l'a oublié.",
+  },
+  "À portée de": {
+    scene: "Il gardait toujours un livre à portée de main. Et le téléphone un peu plus près, ce qui expliquait le marque-page jamais déplacé.",
+    origine: "De porter. On mesurait jadis les distances en portées d'arc ou de mousquet. Chez Hugo, le gibet est à quelques portées d'arbalète de la Courtille.",
+  },
+  "Courtille": {
+    scene: "Le dimanche, les Parisiens montaient à la Courtille boire un vin moins cher, hors des taxes de la ville. La descente était plus gaie que la montée.",
+    origine: "De l'ancien français courtil, « petit jardin », de la famille de cour.",
+  },
+  "Colonnade": {
+    scene: "Sous la colonnade, les touristes cherchaient l'ombre plus que l'architecture.",
+    origine: "De colonne, sur le modèle de l'italien colonnato. La plus célèbre à Paris est celle du Louvre.",
+  },
+  "Bouture": {
+    scene: "Tout son salon vient d'une seule bouture donnée par une voisine en 2009. La voisine a déménagé, la jungle est restée.",
+    origine: "De bouter, « pousser ». Le même verbe se cache dans bouton et dans « bouter hors de ».",
+  },
+  "Assise": {
+    scene: "Chez Hugo, les assises de pierre du gibet sont toutes fendues aux jointures. L'herbe a commencé à s'y installer.",
+    origine: "D'asseoir. Les assises, au pluriel, sont aussi le tribunal où les juges siègent : la cour d'assises.",
+  },
+  "Jointure": {
+    scene: "Il faisait craquer ses jointures avant chaque partie d'échecs. Ça n'améliorait pas son jeu, mais ça inquiétait l'adversaire.",
+    origine: "Du latin junctura, de jungere, « joindre ».",
+  },
+  "Étrenner": {
+    scene: "Il a étrenné ses baskets blanches le jour de l'orage. Elles ont été blanches pendant quatre minutes.",
+    origine: "Du latin strena, « cadeau de bon augure », comme les étrennes du Nouvel An. Hugo l'emploie avec une ironie noire, pour le premier pendu d'un gibet.",
+  },
+  "Adrézarach": {
+    scene: "Chez Hugo, un petit sachet pend à un collier de grains d'adrézarach, orné de verroteries vertes. À la dernière page, il suffit à reconnaître celle qui le portait.",
+    origine: "Du persan azad-dirakht, « arbre noble ». On le surnomme aussi arbre à chapelet.",
+  },
+  "Candélabre": {
+    scene: "Le soir de la panne, le candélabre hérité de la tante, jugé affreux depuis vingt ans, est devenu l'objet le plus aimé de la maison.",
+    origine: "Du latin candelabrum, de candela, « chandelle ». En Afrique, Jung voit des plantes en forme de candélabre : branches dressées, comme des bougies.",
+  },
+  "Tonalité": {
+    scene: "Mêmes mots, « il faut qu'on parle », mais une autre tonalité : cette fois, c'était pour annoncer un bébé.",
+    origine: "De ton, du grec tonos, « tension d'une corde ». Jung parle de tonalité affective : la couleur que l'émotion donne à une idée.",
+  },
+  "Profusion": {
+    scene: "Au buffet, une profusion de petits-fours, et pas une seule chaise. Tout le monde mangeait debout, une assiette dans chaque main.",
+    origine: "Du latin profusio, de profundere, « répandre largement ».",
+  },
+  "Priser": {
+    scene: "Il prisait peu les surprises. Le soir de son anniversaire, quarante personnes cachées derrière son canapé l'ont appris en même temps.",
+    origine: "Du latin pretium, « prix » : priser, c'est donner du prix. Pour le tabac, c'est un autre mot, tiré de prise.",
+  },
+  "Impénétrable": {
+    scene: "Au poker, il avait un visage impénétrable. Dommage que ses oreilles rougissent à chaque bonne main.",
+    origine: "Du latin impenetrabilis. D'où la formule « les voies du Seigneur sont impénétrables ».",
+  },
+  "Flageolet": {
+    scene: "En Afrique, Jung entend un oiseau dont le chant fait deux notes de flageolet. Aucun gigot dans l'affaire.",
+    origine: "Deux mots différents : la flûte vient de l'ancien français flageol ; le haricot, du latin phaseolus. La ressemblance s'est arrangée en chemin.",
+  },
+  "Parsemé": {
+    scene: "Sa copie était parsemée de petits points d'interrogation au crayon. Le prof aussi avait eu des doutes.",
+    origine: "De semer. Comme des graines jetées à la main, sans ligne droite.",
+  },
+  "Acacia": {
+    scene: "Dans la savane, l'acacia-parasol fait une ombre bien ronde. Les girafes mangent le parasol, les lions gardent l'ombre.",
+    origine: "Du grec akakia. Le miel d'acacia qu'on achète en France vient en fait du robinier, un faux acacia.",
+  },
+  "Hutte": {
+    scene: "Ils ont passé trois heures à bâtir la hutte et six minutes dedans, à cause des fourmis.",
+    origine: "De l'allemand Hütte.",
+  },
+  "Vider les lieux": {
+    scene: "À deux heures du matin, les lumières se sont rallumées d'un coup. Même sans un mot, tout le monde a compris qu'il fallait vider les lieux.",
+    origine: "Formule de justice : l'huissier ordonnait de vider les lieux, c'est-à-dire de les laisser vides.",
+  },
+  "Autrui": {
+    scene: "« Ne fais pas à autrui ce que tu ne voudrais pas qu'on te fasse » : la règle tenait sur le frigo, juste au-dessus du yaourt volé.",
+    origine: "Ancienne forme d'autre, quand il était complément. C'est pourquoi autrui s'emploie rarement comme sujet.",
+  },
+  "Enrôler": {
+    scene: "Venu pour déposer un gâteau, il s'est retrouvé enrôlé à la buvette, puis au rangement, puis au comité.",
+    origine: "De rôle, du latin rotulus, « rouleau » : on inscrivait les soldats sur un parchemin roulé.",
+  },
+  "Triade": {
+    scene: "Jung remarque que trois éléments réunis, une triade, peuvent réveiller toute une figure ancienne dans l'inconscient.",
+    origine: "Du grec trias, « groupe de trois ». Pour Jung, il manque souvent un quatrième élément pour faire un tout.",
+  },
+  "Tertiaire": {
+    scene: "Son grand-père cultivait la terre, son père fabriquait des boulons, lui répond à des courriels. Primaire, secondaire, tertiaire : l'économie en trois repas de famille.",
+    origine: "Du latin tertiarius, de tertius, « troisième », comme tiers.",
+  },
+  "Clairière": {
+    scene: "Après deux heures de sous-bois, la clairière est apparue comme une pièce allumée au bout d'un couloir.",
+    origine: "De clair : là où les arbres s'écartent, la lumière entre.",
+  },
+  "Savane": {
+    scene: "Jung décrit une savane où paissent gazelles, gnous et zèbres, dans un silence de premier matin du monde.",
+    origine: "De l'espagnol sabana, emprunté à une langue des Caraïbes, le taïno. Le mot a voyagé des Antilles jusqu'en Afrique.",
+  },
+  "Vasque": {
+    scene: "La rivière formait une vasque si claire qu'il a cru l'eau peu profonde. Il a revu son jugement une fois dedans.",
+    origine: "De l'italien vasca, « cuve ».",
+  },
+  "Ombragé": {
+    scene: "Il a choisi la place la plus ombragée du parking. À dix-huit heures, l'ombre avait déménagé et le volant brûlait.",
+    origine: "D'ombrage, de la famille d'ombre. Prendre ombrage vient des chevaux, qu'une ombre suffisait à effrayer.",
+  },
+  "Nubile": {
+    scene: "Dans le cours de droit, le professeur insiste : l'âge nubile est une limite qui protège. En France, il est de dix-huit ans pour tout le monde.",
+    origine: "Du latin nubilis, de nubere, « se marier » en parlant d'une femme, qui a aussi donné nuptial.",
+  },
+  "Cauri": {
+    scene: "Au musée, une vitrine de cauris : la monnaie d'un royaume entier. L'enfant devant la vitrine en avait un plein seau à la maison.",
+    origine: "D'un mot des langues de l'Inde. On s'en sert encore pour les bijoux, et pour la divination en Afrique de l'Ouest.",
+  },
+  "Laiton": {
+    scene: "La trompette brillait comme de l'or. C'était du laiton, et ça sonnait beaucoup mieux que l'or.",
+    origine: "De l'arabe latun, « cuivre ». C'est aussi le métal que Hugo appelle archal.",
+  },
+  "Indigène": {
+    scene: "Dans le jardin, elle n'a gardé que des plantes indigènes. Moins d'arrosage, et les abeilles sont revenues.",
+    origine: "Du latin indigena, « né dans le pays ». Le mot garde la marque de la colonisation, où il désignait un statut inférieur : pour des personnes, on dit plutôt autochtone.",
+  },
+  "Millet": {
+    scene: "Le millet pousse là où le blé renonce : peu d'eau, beaucoup de soleil. En France, on le connaît surtout par les perruches.",
+    origine: "Diminutif de mil, du latin milium.",
+  },
+  "Parure": {
+    scene: "La parure de sa grand-mère ne sortait qu'aux mariages. Les divorces, eux, avaient droit à une broche.",
+    origine: "De parer, « orner, préparer », du latin parare. La Parure, c'est aussi une nouvelle de Maupassant, célèbre pour sa chute.",
+  },
+  "Exquis": {
+    scene: "Le plat était exquis et tenait sur une cuillère. Ils ont fini la soirée au kebab, exquis lui aussi.",
+    origine: "Du latin exquisitus, « recherché avec soin ». En médecine, une douleur exquise est une douleur vive en un point précis : pas délicieuse du tout.",
+  },
+  "Différenciation": {
+    scene: "Au départ, toutes les cellules de l'embryon se ressemblent. Puis vient la différenciation : celle-ci fera un œil, celle-là un orteil.",
+    origine: "Du latin differentia. Chez Jung, se différencier, c'est séparer en soi ce qui était confondu, pour devenir pleinement soi-même.",
+  },
+  "Originel": {
+    scene: "Devant la plaine africaine, Jung a l'impression de voir le monde originel, tel qu'il était avant que quiconque le regarde.",
+    origine: "Du latin originalis. À ne pas confondre avec original : le péché est originel, la cravate est originale.",
+  },
+  "Étiquette": {
+    scene: "L'étiquette de la palabre est stricte : on salue, on attend, on ne parle pas avant son tour. Les réunions de bureau gagneraient à l'apprendre.",
+    origine: "De l'ancien verbe estiquer, « planter, ficher » : un écriteau qu'on accrochait. À la cour, les règles de cérémonie étaient ainsi consignées par écrit.",
+  },
+  "Allocution": {
+    scene: "« Je serai bref », a commencé le maire. L'allocution a duré quarante minutes et la glace du buffet a fondu.",
+    origine: "Du latin allocutio, de alloqui, « s'adresser à ».",
+  },
+  "Swahili": {
+    scene: "Tu connais déjà deux mots de swahili : safari, « voyage », et hakuna matata, « pas de problème ».",
+    origine: "De l'arabe sahil, « côte » : la langue des gens de la côte. Sahel a la même origine.",
+  },
+  "Inlassable": {
+    scene: "« Pourquoi ? » demandait l'enfant, inlassable. À la onzième fois, son père s'est aperçu qu'il ne savait pas non plus.",
+    origine: "De lasser, du latin lassare, « fatiguer ».",
+  },
+  "Mahométan": {
+    scene: "Dans les récits de voyage du XIXe siècle, on lit mahométan à chaque page. Aujourd'hui, le mot a vieilli : on dit musulman.",
+    origine: "De Mahomet, forme française ancienne du nom du prophète Mohammed. Les musulmans ne l'emploient pas : ils suivent Dieu, pas un homme.",
+  },
+  "Laibon": {
+    scene: "Jung raconte sa rencontre avec un vieux laibon en manteau de fourrure. Celui-ci lui confie que les rêves ne viennent plus comme avant.",
+    origine: "Mot de la langue massaï. Jung le rapproche du medicine-man, l'homme-médecine.",
+  },
+  "Homme-médecine": {
+    scene: "L'homme-médecine commence par écouter : les rêves, la famille, les disputes du village. L'ordonnance vient après.",
+    origine: "De l'anglais medicine man, mot employé d'abord à propos des peuples d'Amérique du Nord. Jung le garde en anglais dans ses souvenirs.",
+  },
+  "Apparat": {
+    scene: "Le service d'apparat dormait dans le buffet depuis trente ans. Elle l'a sorti un mardi, pour des pâtes, parce que la vie est courte.",
+    origine: "Du latin apparatus, « préparatifs », qui a aussi donné appareil.",
+  },
+  "Parallélépipède": {
+    scene: "Chez Hugo, le gibet de Montfaucon repose sur un gros parallélépipède de maçonnerie. Le mot est presque aussi long que le bâtiment.",
+    origine: "Du grec parallêlos, « parallèle », et epipedon, « surface plane ». Pour l'écrire : parallél, puis épi, puis pède.",
+  },
+  "Toise": {
+    scene: "Chez Hugo, l'archidiacre pend à deux cents pieds du sol, et chaque toise compte. Chez le médecin, l'enfant se hisse sur la pointe des pieds sous la toise.",
+    origine: "Du latin tensa, « étendue » : la longueur des deux bras ouverts. Toiser quelqu'un, c'est le mesurer du regard.",
+  },
 };
