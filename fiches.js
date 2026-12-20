@@ -14654,4 +14654,469 @@ const fiches = {
     scene: "Chez Hugo, l'archidiacre pend à deux cents pieds du sol, et chaque toise compte. Chez le médecin, l'enfant se hisse sur la pointe des pieds sous la toise.",
     origine: "Du latin tensa, « étendue » : la longueur des deux bras ouverts. Toiser quelqu'un, c'est le mesurer du regard.",
   },
+  // Série 48 : note du 2026-12-20 (L'Avare, Molière ; 1984, Orwell ; expressions)
+  "Friand": {
+    scene: "Il est très friand de séries policières : il devine le coupable au bout de dix minutes et regarde quand même jusqu'au bout.",
+    origine: "De l'ancien friant, participe de frire : ce qui grésille dans la poêle met l'eau à la bouche.",
+  },
+  "Ni plus ni moins": {
+    scene: "Ce n'est pas un emprunt, c'est du vol, ni plus ni moins.",
+    origine: "Formule qui ferme les deux portes à la fois : on ne grossit pas, on n'adoucit pas. On l'écrit avec « moins », pas « moi ».",
+  },
+  "Canon de beauté": {
+    scene: "Les canons de beauté changent : au XVIIe siècle, la peau très pâle et les rondeurs étaient le comble de l'élégance.",
+    origine: "Du grec kanôn, « règle, baguette droite ». Le sculpteur grec Polyclète avait écrit un traité des proportions idéales du corps, le Canon.",
+  },
+  "Géniteur": {
+    scene: "« Vous êtes son géniteur, pas son père », lui a lancé le juge : être là, ça se mérite.",
+    origine: "Du latin genitor, de gignere, « engendrer ». Le mot insiste sur la biologie, pas sur l'éducation ni l'amour.",
+  },
+  "Tordant": {
+    scene: "Le film n'avait rien de tordant, mais le rire de sa voisine l'était : toute la salle a fini par rire avec elle.",
+    origine: "De se tordre de rire : on rit tellement qu'on se plie en deux.",
+  },
+  "Bric-à-brac": {
+    scene: "Le grenier était un bric-à-brac de skis, de cadres et d'un mannequin de couture qui a fait hurler tout le monde.",
+    origine: "Formation sonore, comme de bric et de broc : des morceaux pris çà et là. On écrit bric-à-brac, avec des traits d'union.",
+  },
+  "Méli-mélo": {
+    scene: "Son exposé était un méli-mélo de dates, de dinosaures et de recettes de crêpes. Le prof a quand même appris quelque chose.",
+    origine: "Redoublement de mêler, comme dans pêle-mêle.",
+  },
+  "Transitif": {
+    scene: "Dans les notes de L'Avare, l'éditeur explique : « verbe actif, nous dirions transitif direct ». Molière ne parlait pas comme nos grammaires.",
+    origine: "Du latin transitivus, « qui passe » : l'action passe du sujet à l'objet. Dormir est intransitif : on ne dort pas quelque chose.",
+  },
+  "C'en est fait": {
+    scene: "Chez Molière, Harpagon découvre le vol de sa cassette et s'écrie que c'en est fait, qu'il n'en peut plus, qu'il se meurt.",
+    origine: "Tournure classique : « c'en est fait de moi », c'est-à-dire « mon sort est réglé ».",
+  },
+  "N'en pouvoir plus": {
+    scene: "Au dernier étage, sans ascenseur, avec le canapé, ils n'en pouvaient plus. Puis ils ont vu que la porte était trop étroite.",
+    origine: "Pouvoir s'employait seul au sens d'« avoir des forces ». Le en renvoie à la situation : on ne peut plus rien contre elle.",
+  },
+  "Équivaloir": {
+    scene: "Pour son grand-père, refuser un deuxième service équivalait à une insulte. Toute la famille avait donc pris du ventre.",
+    origine: "Du latin aequivalere, « valoir autant ». Il se conjugue comme valoir : cela équivaut, cela équivalait.",
+  },
+  "Amorce": {
+    scene: "Ce sourire n'était que l'amorce d'une conversation. Trois heures plus tard, ils parlaient encore.",
+    origine: "De l'ancien amordre, « mordre » : l'amorce est d'abord l'appât qui fait mordre le poisson.",
+  },
+  "Extorquer": {
+    scene: "Avec ses yeux de chat battu, la petite a extorqué une deuxième histoire, puis un verre d'eau, puis une troisième histoire.",
+    origine: "Du latin extorquere, « arracher en tordant », de torquere, « tordre ».",
+  },
+  "Louis d'or": {
+    scene: "Chez Molière, Harpagon rêve en louis d'or et en pistoles bien trébuchantes. Le bonheur, pour lui, se compte et se pèse.",
+    origine: "La pièce portait l'effigie du roi, d'où son nom. On en trouve encore chez les numismates.",
+  },
+  "Sonnant et trébuchant": {
+    scene: "Il voulait être payé en espèces sonnantes et trébuchantes, pas en promesses.",
+    origine: "Les pièces sonnaient quand on les faisait tomber sur la table, et on les pesait au trébuchet pour s'assurer qu'elles n'avaient pas été rognées.",
+  },
+  "Trébuchet": {
+    scene: "Le changeur posait chaque pièce sur les plateaux du trébuchet : un écu trop léger, et le marché tombait.",
+    origine: "De trébucher : le plateau penche, comme quand on perd l'équilibre. La machine de guerre bascule aussi pour lancer ses pierres.",
+  },
+  "Recouvrement": {
+    scene: "Le service de recouvrement a appelé trois fois. La quatrième, c'était pour s'excuser : la facture avait été payée.",
+    origine: "De recouvrer, « récupérer », du latin recuperare. Ne pas confondre avec recouvrir, « couvrir de nouveau ».",
+  },
+  "Accommoder": {
+    scene: "Elle sait accommoder les restes comme personne. Lui s'accommode de tout, même de son gratin du lundi.",
+    origine: "Du latin accommodare, « adapter », de commodus, « convenable ». Chez Molière, on menace d'accommoder quelqu'un à sa fantaisie : de l'arranger à sa façon.",
+  },
+  "De prime abord": {
+    scene: "De prime abord, le voisin avait l'air bourru. Il est venu réparer leur chaudière un dimanche, sans rien demander.",
+    origine: "Prime vient du latin primus, « premier » ; abord, du verbe aborder.",
+  },
+  "Lexicographe": {
+    scene: "Le lexicographe a passé trois semaines sur le mot « faire » : il avait des dizaines de sens à démêler.",
+    origine: "Du grec lexikon, « relatif aux mots », et graphein, « écrire ». Littré et Pierre Larousse sont les plus célèbres en France.",
+  },
+  "Règle des trois unités": {
+    scene: "Dans L'Avare, tout se passe chez Harpagon, en une journée, autour d'une seule intrigue : la règle des trois unités est respectée.",
+    origine: "Boileau l'a résumée en deux vers : « Qu'en un lieu, qu'en un jour, un seul fait accompli / Tienne jusqu'à la fin le théâtre rempli. »",
+  },
+  "Rogner les ailes": {
+    scene: "Le nouveau directeur a rogné les ailes du service : moins de budget, plus de comptes à rendre.",
+    origine: "Rogner, c'est couper les bords. On coupait les plumes d'un oiseau pour l'empêcher de s'envoler.",
+  },
+  "Tremper dans": {
+    scene: "Chez Molière, Harpagon trouve étrange que sa fille ait trempé dans ce crime. Le crime, c'était d'aimer.",
+    origine: "Image de la teinture : le tissu trempé dans le bain en garde la couleur.",
+  },
+  "Extravaguer": {
+    scene: "Chez Molière, Harpagon croit que la peur de la justice fait extravaguer Valère. En réalité, chacun parle d'un trésor différent.",
+    origine: "Du latin extra, « hors de », et vagari, « errer » : sortir du chemin. L'adjectif extravagant est resté bien plus courant.",
+  },
+  "Flagorneur": {
+    scene: "Valère se conduit en flagorneur avec Harpagon : il approuve même ses idées les plus avares, pour rester près d'Élise.",
+    origine: "De flagorner, d'origine incertaine. Le flatteur charme, le flagorneur rampe.",
+  },
+  "Dénouement": {
+    scene: "Le dénouement de L'Avare tient du miracle : naufrage, corsaires, bracelet d'agate, et voilà toute une famille retrouvée.",
+    origine: "De dénouer : l'intrigue est un nœud qu'on défait à la fin.",
+  },
+  "Vraisemblable": {
+    scene: "Son excuse était vraisemblable. Le problème, c'est qu'il l'avait déjà utilisée la semaine dernière.",
+    origine: "De vrai et semblable. Le théâtre classique exigeait la vraisemblance, même dans les dénouements les plus improbables.",
+  },
+  "Disgrâce": {
+    scene: "Hier au premier rang, aujourd'hui exilé : le ministre était en disgrâce. Chez Molière, Harpagon s'écrie : « Autre disgrâce ! »",
+    origine: "De grâce, la faveur. Être dans les bonnes grâces du roi, puis en disgrâce, c'était tout perdre en un jour.",
+  },
+  "Rengrègement": {
+    scene: "Chez Molière, Harpagon gémit : « Rengrègement de mal ! surcroît de désespoir ! » Il vient d'apprendre que sa fille aime Valère.",
+    origine: "De l'ancien rengréger, « aggraver », de la famille de grief. Le mot était déjà vieilli au temps de Molière, d'où son effet comique.",
+  },
+  "Suborneur": {
+    scene: "Chez Molière, Harpagon veut faire juger Valère comme larron et comme suborneur : le voleur de sa cassette et de sa fille.",
+    origine: "Du latin subornare, « équiper en secret, corrompre ». L'espagnol soborno, « pot-de-vin », vient de la même source.",
+  },
+  "Apposer": {
+    scene: "Le notaire lui a montré où apposer sa signature : quatorze fois, plus les initiales sur chaque page.",
+    origine: "De poser. On appose les scellés sur une porte pour que personne ne l'ouvre.",
+  },
+  "Rouer": {
+    scene: "Chez Molière, Harpagon se reprend : la potence est trop douce, Valère sera roué tout vif. Il ne recule devant aucun supplice pour son argent.",
+    origine: "De roue. Les « roués » de la Régence, viveurs sans scrupules, étaient dits dignes de ce supplice.",
+  },
+  "S'amouracher": {
+    scene: "Chez Molière, Harpagon reproche à sa fille de s'amouracher d'un voleur. Le voleur se révèle de noble naissance.",
+    origine: "D'amour, avec un suffixe péjoratif, sans doute d'après l'italien amoraccio.",
+  },
+  "Claquemurer": {
+    scene: "Chez Molière, Harpagon menace de claquemurer sa fille dans un couvent. Au fond, c'est sa cassette qu'il voudrait mettre à l'abri.",
+    origine: "De l'ancien « à claquemur », d'un lieu si étroit que les murs semblent claquer l'un contre l'autre.",
+  },
+  "Roturier": {
+    scene: "Chez Molière, la potence est le supplice des roturiers. Le rang décidait même de la façon de mourir.",
+    origine: "De roture, du latin ruptura : la terre rompue, défrichée. Le roturier cultivait la terre.",
+  },
+  "Noirceur": {
+    scene: "La pièce frôle la noirceur, puis un dénouement heureux arrive à point pour tout sauver.",
+    origine: "De noir. La noirceur d'âme est une méchanceté qui ne voit jamais la lumière.",
+  },
+  "S'aviser de": {
+    scene: "« Ne t'avise pas de toucher à mes frites », a prévenu sa sœur. Il s'est avisé trop tard qu'elle ne plaisantait pas.",
+    origine: "D'avis. Chez Molière, des imposteurs s'avisent de prendre le premier nom illustre venu.",
+  },
+  "Intenter": {
+    scene: "Il a intenté un procès à son voisin pour un arbre qui dépassait de vingt centimètres. Le procès a duré plus longtemps que l'arbre.",
+    origine: "Du latin intentare, « diriger contre ». Seul emploi courant : intenter un procès, une action.",
+  },
+  "Confondre": {
+    scene: "Chez Molière, Anselme veut confondre Valère. C'est Valère qui le laisse sans voix en lui prouvant qu'il est son fils.",
+    origine: "Du latin confundere, « mêler ». Confondre un menteur, c'est le noyer dans ses propres contradictions.",
+  },
+  "Languissant": {
+    scene: "Chez Molière, la mère de Valère n'a vécu qu'une vie languissante, loin de son pays et de ses enfants.",
+    origine: "De languir, du latin languere, « être faible, abattu ».",
+  },
+  "Prendre à partie": {
+    scene: "À la fin du match, un spectateur a pris l'arbitre à partie. L'arbitre a répondu par un sourire, ce qui l'a énervé encore plus.",
+    origine: "À l'origine, terme de justice : faire de quelqu'un la partie adverse dans un procès.",
+  },
+  "Indemniser": {
+    scene: "L'assurance l'a indemnisé pour le dégât des eaux. Le parquet neuf est plus beau que l'ancien.",
+    origine: "Du latin indemnis, « qui n'a pas subi de dommage ». Indemniser, c'est rendre les choses comme avant.",
+  },
+  "Souscrire": {
+    scene: "Chez Molière, Anselme demande à Harpagon de souscrire au mariage. Harpagon souscrit, pourvu qu'on lui fasse faire un habit pour les noces.",
+    origine: "Du latin subscribere, « écrire en dessous » : signer au bas d'un acte.",
+  },
+  "Hyménée": {
+    scene: "Chez Molière, tout finit par un double hyménée. Harpagon, lui, retrouve sa chère cassette.",
+    origine: "D'Hymen ou Hyménée, dieu grec du mariage, invoqué dans les chants de noces.",
+  },
+  "Immanquablement": {
+    scene: "Il pleut immanquablement le jour où il oublie son parapluie. Il a fini par en laisser un au bureau.",
+    origine: "De manquer : ce qui ne peut pas manquer d'arriver.",
+  },
+  "Rompu à": {
+    scene: "Rompue à l'exercice, elle a improvisé un discours de mariage en deux minutes, sans une note.",
+    origine: "De rompre au sens ancien d'assouplir : on rompait un cheval à l'exercice pour le dresser.",
+  },
+  "Labial": {
+    scene: "Le b et le p sont des consonnes labiales : essaie de les prononcer la bouche ouverte, c'est impossible.",
+    origine: "Du latin labium, « lèvre ».",
+  },
+  "Enfreindre": {
+    scene: "Chez Orwell, la jeune femme a une théorie : respecter les petites règles permet d'enfreindre les grandes.",
+    origine: "Du latin infringere, « briser ». Infraction vient de la même famille.",
+  },
+  "Relent": {
+    scene: "La cuisine gardait des relents de poisson frit. Le discours, lui, avait des relents de vieille rancune.",
+    origine: "De l'ancien lent, « humide », du latin lentus : l'odeur de moisi des choses humides.",
+  },
+  "Denrée": {
+    scene: "Chez Orwell, le vrai café est une denrée introuvable. Le sentir dans une chambre, c'est déjà enfreindre la loi.",
+    origine: "De l'ancien denerée, « ce qu'on achète pour un denier ».",
+  },
+  "En l'occurrence": {
+    scene: "Il faut quelqu'un de patient pour ce travail, en l'occurrence toi.",
+    origine: "D'occurrence, du latin occurrere, « se présenter » : ce qui se présente à ce moment-là.",
+  },
+  "Incidence": {
+    scene: "La hausse du prix du café a eu une incidence directe sur l'humeur de tout le bureau.",
+    origine: "Du latin incidere, « tomber sur ». En physique, l'angle d'incidence est celui sous lequel un rayon tombe sur une surface.",
+  },
+  "Inamovible": {
+    scene: "Chez Orwell, la jeune génération tient le Parti pour inamovible, comme le ciel : on ne se révolte pas contre le ciel.",
+    origine: "De amovible, du latin movere, « mouvoir ». En France, certains juges sont inamovibles : on ne peut pas les déplacer.",
+  },
+  "Orthodoxe": {
+    scene: "Chez Orwell, l'orthodoxie consiste à ne pas penser, à ne pas avoir besoin de penser.",
+    origine: "Du grec orthos, « droit », et doxa, « opinion » : avoir l'opinion droite, celle qu'on attend de vous.",
+  },
+  "Hétérodoxe": {
+    scene: "Chez Orwell, l'ancienne épouse de Winston aurait dénoncé ses idées hétérodoxes, si elle avait été capable de les remarquer.",
+    origine: "Du grec heteros, « autre », et doxa, « opinion ».",
+  },
+  "Inhibition": {
+    scene: "Au karaoké, ses inhibitions ont disparu à la deuxième chanson. Ses amis, eux, n'ont pas oublié.",
+    origine: "Du latin inhibere, « retenir ». En biologie, l'inhibition freine une réaction.",
+  },
+  "Réfrigérant": {
+    scene: "Son accueil fut réfrigérant : un « bonjour » sans lever les yeux. Chez Orwell, Winston raconte le cérémonial réfrigérant de son mariage.",
+    origine: "Du latin refrigerare, « refroidir », de frigus, « froid ».",
+  },
+  "Acabit": {
+    scene: "Des excuses de cet acabit, il en avait entendu des centaines : chien malade, bus en retard, réveil en grève.",
+    origine: "D'origine incertaine. Se dit surtout de personnes ou de choses peu estimées.",
+  },
+  "Aller de pair": {
+    scene: "Chez Orwell, chasteté et orthodoxie vont de pair : la frustration est mise au service du Parti.",
+    origine: "Pair vient du latin par, « égal ». Ce qui va de pair marche au même pas.",
+  },
+  "Crédulité": {
+    scene: "Sa crédulité était légendaire : le 1er avril, il cherchait encore le poisson qu'on lui avait collé dans le dos.",
+    origine: "Du latin credulus, de credere, « croire ».",
+  },
+  "Prendre acte": {
+    scene: "« Je prends acte de votre démission », a dit la directrice. Il espérait qu'elle la refuse.",
+    origine: "Un acte est un document écrit : prendre acte, c'est faire noter la chose pour qu'elle compte.",
+  },
+  "Instrumentaliser": {
+    scene: "Chez Orwell, le Parti instrumentalise l'amour des parents : les enfants aimés deviennent des espions dans la maison.",
+    origine: "D'instrument, du latin instrumentum, « outil ».",
+  },
+  "Sans conteste": {
+    scene: "C'est sans conteste le meilleur gâteau de la fête. Le seul, aussi, mais ça n'enlève rien.",
+    origine: "De l'ancien conteste, « contestation ».",
+  },
+  "Touffeur": {
+    scene: "Dans la touffeur de l'après-midi, même les chiens refusaient de bouger. Le marchand de glaces, lui, faisait fortune.",
+    origine: "De l'ancien touffer, « étouffer ».",
+  },
+  "Salicaire": {
+    scene: "Chez Orwell, Winston se rappelle des touffes de salicaires dans les fentes d'une falaise, deux couleurs sur une même racine.",
+    origine: "Du latin salix, « saule » : ses feuilles ressemblent à celles du saule.",
+  },
+  "Grenat": {
+    scene: "Elle portait une robe grenat, de la couleur exacte du vin qu'on lui a renversé dessus.",
+    origine: "De grenade : les cristaux ressemblent aux grains rouges du fruit. Chez Orwell, une salicaire porte des fleurs grenat et fauves.",
+  },
+  "À sa guise": {
+    scene: "Le dimanche, il fait à sa guise : grasse matinée, pyjama, crêpes à midi.",
+    origine: "Guise vient d'un mot germanique qui voulait dire « manière ». Déguiser, c'est changer de manière d'être.",
+  },
+  "D'ores et déjà": {
+    scene: "Les billets ne sont pas en vente, mais il a d'ores et déjà posé ses congés.",
+    origine: "Ores est un vieux mot pour « maintenant », du latin hac hora, « à cette heure ». Attention à l'orthographe : d'ores, avec une apostrophe.",
+  },
+  "Pénombre": {
+    scene: "Dans la pénombre du salon, il a marché sur une brique de construction. Le cri a réveillé toute la maison.",
+    origine: "Du latin paene, « presque », et umbra, « ombre ».",
+  },
+  "Contralto": {
+    scene: "Chez Orwell, une voix puissante de contralto chante dans la cour : une prolétaire qui étend son linge.",
+    origine: "De l'italien contra, « contre », et alto, « haut » : la voix qui fait contrepoint à la voix aiguë.",
+  },
+  "Méticuleux": {
+    scene: "Méticuleux, il rangeait ses chaussettes par couleur. Puis il a eu deux enfants.",
+    origine: "Du latin meticulosus, « craintif ». On a d'abord été méticuleux par peur de mal faire.",
+  },
+  "Déconvenue": {
+    scene: "Quelle déconvenue : il avait révisé tout le chapitre 5, l'examen portait sur le chapitre 6.",
+    origine: "De venir : ce qui n'arrive pas comme on l'espérait.",
+  },
+  "Échéance": {
+    scene: "L'échéance approchait et la page était toujours blanche. Il a rangé son bureau, deux fois.",
+    origine: "D'échoir, « arriver à son terme », de la famille de choir, « tomber ».",
+  },
+  "Niaiserie": {
+    scene: "Chez Orwell, la prolétaire chante une rengaine fabriquée par une machine : des niaiseries que tout le monde fredonne.",
+    origine: "De niais, qui se disait d'un oiseau encore au nid, du latin nidus.",
+  },
+  "Soliloquer": {
+    scene: "Il soliloque en cuisinant : « Alors, un peu de sel… non, pas trop… » Le chat écoute, fasciné.",
+    origine: "Du latin solus, « seul », et loqui, « parler ». Au théâtre, le soliloque est proche du monologue.",
+  },
+  "Garçonnier": {
+    scene: "Chez Orwell, la coupe courte et la combinaison garçonnière ne font que souligner la féminité de la jeune femme.",
+    origine: "De garçon. La garçonnière, nom féminin, était le petit appartement d'un célibataire.",
+  },
+  "Fragrance": {
+    scene: "La boutique annonçait une fragrance « de bois flotté et de liberté ». Ça sentait surtout la lessive.",
+    origine: "Du latin fragrare, « exhaler une odeur ».",
+  },
+  "Traversin": {
+    scene: "La bataille de traversins a duré jusqu'à minuit. Les plumes ont mis trois jours à retomber.",
+    origine: "De travers : il est posé en travers du lit.",
+  },
+  "Mordoré": {
+    scene: "Chez Orwell, un dernier rayon de soleil mordoré se pose au pied du lit.",
+    origine: "De more, « brun foncé », et doré.",
+  },
+  "Frousse": {
+    scene: "Le bruit dans le placard lui a fichu une belle frousse. C'était le chat, coincé avec les balais.",
+    origine: "Peut-être d'une onomatopée imitant le froissement d'ailes d'un oiseau qui s'envole.",
+  },
+  "Se leurrer": {
+    scene: "Il se leurrait : le chat ne l'aimait pas, il aimait l'heure de la pâtée.",
+    origine: "Le leurre est l'appât du fauconnier pour faire revenir l'oiseau. Se leurrer, c'est se laisser prendre à son propre appât.",
+  },
+  "Débusquer": {
+    scene: "Le correcteur a débusqué toutes les fautes. Sauf une, dans le titre.",
+    origine: "De bûche : chasser le gibier hors du bois.",
+  },
+  "Hantise": {
+    scene: "Sa hantise : arriver en retard. Il était toujours là trente minutes avant tout le monde.",
+    origine: "De hanter, « fréquenter » : la peur fréquente l'esprit comme un fantôme une maison.",
+  },
+  "Délectable": {
+    scene: "Chez Orwell, le vrai sucre est délectable après des années de saccharine.",
+    origine: "Du latin delectare, « charmer ». Se délecter, c'est savourer.",
+  },
+  "Passer du coq à l'âne": {
+    scene: "On parlait des impôts, et il est passé du coq à l'âne pour raconter ses vacances en Bretagne.",
+    origine: "Origine discutée : peut-être une déformation de l'ancien asne, « cane » : du coq à la cane, d'un oiseau à l'autre.",
+  },
+  "Effervescence": {
+    scene: "Chez Orwell, la Semaine de la Haine met tout le monde en effervescence : banderoles, chants, défilés.",
+    origine: "Du latin effervescere, « se mettre à bouillir ».",
+  },
+  "Sous la houlette de": {
+    scene: "Sous la houlette de leur prof, les élèves ont monté une pièce. Le prof a joué le rôle du rocher.",
+    origine: "La houlette est le bâton du berger qui guide son troupeau.",
+  },
+  "Gai comme un pinson": {
+    scene: "Chez Orwell, le voisin est gai comme un pinson en accrochant les décorations de la Semaine de la Haine.",
+    origine: "Le pinson chante dès l'aube et toute la journée, avec entrain.",
+  },
+  "Imparable": {
+    scene: "« J'ai fait mes devoirs dans le train » : l'argument semblait imparable, sauf qu'il n'y avait pas eu de train.",
+    origine: "De parer, « éviter un coup », du vocabulaire de l'escrime.",
+  },
+  "Exsuder": {
+    scene: "Chez Orwell, le voisin exsude des effluves acides par tous les plis de la peau. Winston retient son souffle.",
+    origine: "Du latin exsudare, de sudare, « suer ».",
+  },
+  "Diapason": {
+    scene: "Elle a sorti son diapason avant de chanter. Pour être au diapason de la fête, il a sorti sa cravate fluo.",
+    origine: "Du grec dia pasôn, « à travers toutes les cordes ».",
+  },
+  "À tue-tête": {
+    scene: "Les enfants chantaient à tue-tête dans la voiture. Le père a monté la radio pour les couvrir.",
+    origine: "Une voix à tuer la tête de qui l'entend.",
+  },
+  "Inviolé": {
+    scene: "Chez Orwell, savoir la chambre là-bas, inviolée, est presque aussi important que d'y être.",
+    origine: "De violer, du latin violare, « faire violence ».",
+  },
+  "Enclave": {
+    scene: "Le Vatican est une enclave dans Rome. Chez Orwell, la chambre est une enclave dans le temps.",
+    origine: "D'enclaver, du latin clavis, « clé » : enfermer à clé.",
+  },
+  "Exigu": {
+    scene: "L'appartement était si exigu qu'on pouvait cuisiner depuis son lit.",
+    origine: "Du latin exiguus. Au féminin : exiguë, avec un tréma.",
+  },
+  "Camelote": {
+    scene: "Il a acheté une montre sur la plage. Le soir, la camelote s'était arrêtée, le bracelet aussi.",
+    origine: "Origine discutée. Le camelot est le marchand ambulant qui vante sa marchandise.",
+  },
+  "Bésicles": {
+    scene: "Chez Orwell, le brocanteur déambule parmi sa camelote, les bésicles au bout du nez.",
+    origine: "De l'ancien béricle, du latin beryllus, le béryl : une pierre transparente qui servait de loupe.",
+  },
+  "Babiole": {
+    scene: "Elle collectionnait les babioles de vacances : une tour Eiffel, une gondole, un chameau en plastique.",
+    origine: "De l'italien babbola, « niaiserie ».",
+  },
+  "Tangible": {
+    scene: "Chez Orwell, le presse-papier en verre est une preuve tangible que le passé a existé.",
+    origine: "Du latin tangere, « toucher ».",
+  },
+  "Chevillé au corps": {
+    scene: "Il avait l'espoir chevillé au corps : après dix ans, il jouait toujours au loto avec les mêmes numéros.",
+    origine: "Avoir l'âme chevillée au corps : vivre malgré tout, comme si une cheville retenait l'âme dans le corps.",
+  },
+  "Témérité": {
+    scene: "Sa témérité l'a mené au sommet. Sa prudence l'a ramené en bas.",
+    origine: "Du latin temere, « au hasard, à l'aveugle ».",
+  },
+  "Racontar": {
+    scene: "Tout le monde avait un racontar sur le nouveau voisin. Il s'est révélé être dentiste, rien de plus.",
+    origine: "De raconter.",
+  },
+  "Clairvoyant": {
+    scene: "Chez Orwell, la jeune femme est plus clairvoyante que Winston sur certains points, et moins perméable à la propagande.",
+    origine: "De clair et voyant.",
+  },
+  "Perméable": {
+    scene: "Le sol sableux est perméable : l'eau disparaît d'un coup. Lui est perméable à toutes les pubs.",
+    origine: "Du latin permeare, « passer à travers ».",
+  },
+  "Se targuer": {
+    scene: "Chez Orwell, le Parti se targue d'avoir inventé l'hélicoptère, puis l'avion. Bientôt la machine à vapeur.",
+    origine: "De targe, petit bouclier : on se couvrait de sa targe, on se mettait en avant.",
+  },
+  "Effarement": {
+    scene: "Chez Orwell, Winston découvre avec effarement que la jeune femme n'a même pas remarqué que l'ennemi avait changé.",
+    origine: "D'effarer, du latin ferus, « sauvage ».",
+  },
+  "Bobard": {
+    scene: "« Mon chien a mangé mon devoir ? » Le prof a reconnu le bobard. Le chien n'existait pas.",
+    origine: "D'origine incertaine.",
+  },
+  "Pied à pied": {
+    scene: "Ils ont discuté pied à pied le prix de la voiture. Ils ont fini d'accord sur la couleur des tapis.",
+    origine: "Image du combat où l'on ne cède pas un pied de terrain.",
+  },
+  "Outre mesure": {
+    scene: "La nouvelle ne l'a pas surpris outre mesure : il s'y attendait depuis la veille.",
+    origine: "Outre, du latin ultra, « au-delà ».",
+  },
+  "Plasticité": {
+    scene: "Le cerveau a une grande plasticité : il apprend toute la vie. Chez Orwell, c'est le passé qu'on rend malléable.",
+    origine: "Du grec plastikos, « qui peut être modelé ».",
+  },
+  "C'est du pipeau": {
+    scene: "Chez Orwell, la jeune femme le dit sans détour : ces guerres, c'est du pipeau.",
+    origine: "Le pipeau est une petite flûte de chasseur qui imite le chant des oiseaux pour les attirer.",
+  },
+  "Séquelle": {
+    scene: "Il s'est remis de sa chute, sans séquelles, sauf une : il ne monte plus sur un escabeau.",
+    origine: "Du latin sequela, « suite », de sequi, « suivre ».",
+  },
+  "Le hic": {
+    scene: "Le plan était parfait. Le hic, c'est que personne n'avait la clé.",
+    origine: "Du latin hic est quaestio, « là est la question ».",
+  },
+  "Prémédité": {
+    scene: "Chez Orwell, la rencontre avec O'Brien n'a rien du hasard : tout est prémédité.",
+    origine: "Du latin praemeditari, « méditer d'avance ».",
+  },
+  "Périphérie": {
+    scene: "Chez Orwell, Winston croit être arrivé à la périphérie de la conspiration.",
+    origine: "Du grec peri, « autour », et pherein, « porter ».",
+  },
+  "En germe": {
+    scene: "Chez Orwell, Winston le pressent : la fin est en germe dans le début.",
+    origine: "Germe vient du latin germen, « bourgeon ».",
+  },
 };
