@@ -15119,4 +15119,473 @@ const fiches = {
     scene: "Chez Orwell, Winston le pressent : la fin est en germe dans le début.",
     origine: "Germe vient du latin germen, « bourgeon ».",
   },
+  // Série 49 : note du 2026-12-22 (Ma vie, Jung ; 1984, Orwell ; expressions)
+  "En main propre": {
+    scene: "Il devait remettre la lettre en main propre. Le chien du destinataire s'en est chargé, en gueule propre.",
+    origine: "Propre a ici le sens de « qui appartient à » : la main même de la personne. Rien à voir avec le savon.",
+  },
+  "Tourner autour du pot": {
+    scene: "Dix minutes sur la météo, cinq sur le chat : il tournait autour du pot. Elle a fini par demander combien il voulait emprunter.",
+    origine: "Image de la marmite : on rôde autour, on voudrait se servir, et on n'ose pas le dire.",
+  },
+  "Redondant": {
+    scene: "Son rapport était redondant : trois pages, une idée, douze façons de la dire.",
+    origine: "Du latin redundare, « déborder », de unda, « vague ». Dans un avion, au contraire, un système redondant sauve des vies.",
+  },
+  "Carlingue": {
+    scene: "Une secousse dans la carlingue, et tous les athées du vol se sont mis à croire à quelque chose.",
+    origine: "Du scandinave kerling, pièce de bois du fond des navires. L'aviation a beaucoup emprunté à la marine.",
+  },
+  "Remonter les bretelles": {
+    scene: "Le chef lui a remonté les bretelles devant tout le monde. Il portait une ceinture, ça ne l'a pas consolé.",
+    origine: "On rajuste la tenue de celui qui se néglige, comme on le ferait d'un enfant. On dit aussi : remettre les bretelles en place.",
+  },
+  "Frileux": {
+    scene: "Il avait des millions et il restait frileux : avant d'acheter un grille-pain, il demandait trois devis.",
+    origine: "De la famille du latin frigus, « froid », comme frigo et frigorifique.",
+  },
+  "Sortir de ses gonds": {
+    scene: "Il est resté calme pour la rayure, calme pour le retard. C'est le « détends-toi » qui l'a fait sortir de ses gonds.",
+    origine: "Le gond est la pièce de métal sur laquelle tourne une porte. Sortie de ses gonds, elle ne répond plus à rien.",
+  },
+  "Dissipé": {
+    scene: "« Élève dissipé », répétaient tous ses bulletins. Trente ans plus tard, il anime des réunions et réclame le silence.",
+    origine: "Du latin dissipare, « jeter çà et là ». L'attention s'éparpille comme de la brume.",
+  },
+  "Anomalie": {
+    scene: "Sur le graphique, tous les points formaient un nuage, sauf un, très loin, tout seul. En statistique, on appelle ça une valeur aberrante, une anomalie.",
+    origine: "Du grec anômalos, « inégal, irrégulier ». Contre l'apparence, le mot ne vient pas de nomos, « la loi ».",
+  },
+  "Ne pas pouvoir voir en peinture": {
+    scene: "Elle ne pouvait pas le voir en peinture. Le hasard, qui a de l'humour, les a mis côte à côte sur la photo de groupe.",
+    origine: "Même absent, même peint, la personne agace encore. L'espagnol a exactement la même image.",
+  },
+  "Pirouette": {
+    scene: "« Vous avez raté la réunion ? — J'ai préféré vous laisser briller. » Belle pirouette. Elle n'a pas marché.",
+    origine: "Le mot désignait d'abord une petite toupie. On tourne, et la question passe à côté.",
+  },
+  "Tant qu'à faire": {
+    scene: "Ils étaient venus changer une ampoule. Tant qu'à faire, ils ont repeint le plafond.",
+    origine: "Déformation courante de « à tant faire que de », qui était la tournure des puristes.",
+  },
+  "Et patin-couffin": {
+    scene: "Il a raconté le voyage, l'hôtel, la valise perdue, et patin-couffin. Le café avait eu le temps de refroidir deux fois.",
+    origine: "Expression provençale : couffin y est un panier. Elle s'emploie pour abréger un récit qui n'en finit plus.",
+  },
+  "Prendre une veste": {
+    scene: "Il a pris une veste devant ses amis. Au moins, ont-ils dit, il ne repartirait pas sans rien sur le dos.",
+    origine: "Au jeu de cartes, être capot, c'était perdre sans faire un pli. Par jeu de mots avec la capote, le manteau, on est passé à la veste.",
+  },
+  "S'abstenir": {
+    scene: "Il avait une remarque parfaite, cruelle et drôle. Il s'est abstenu, et personne n'a jamais su quel effort c'était.",
+    origine: "Du latin abstinere, « tenir à l'écart ». L'abstinence est de la même famille.",
+  },
+  "Nullement": {
+    scene: "Il n'était nullement agressif. Il était grand, fatigué, et il cherchait seulement la sortie.",
+    origine: "De nul, du latin nullus, « aucun ».",
+  },
+  "Apte": {
+    scene: "Déclaré apte au service, il s'est évanoui à la prise de sang.",
+    origine: "Du latin aptus, « attaché, bien ajusté ». Inapte et adapter viennent de là.",
+  },
+  "Pasteuriser": {
+    scene: "Le scénario était drôle et méchant. Après douze relectures, on l'avait pasteurisé : plus un microbe, plus un goût.",
+    origine: "Du nom de Louis Pasteur, qui mit au point le procédé au XIXe siècle, d'abord pour le vin.",
+  },
+  "Être refait": {
+    scene: "Le même mot, deux générations. Le grand-père, refait, a payé trop cher sa voiture. Le petit-fils, refait, a marqué à la dernière minute.",
+    origine: "Refaire quelqu'un, c'était le duper. Le sens joyeux est récent et dit presque l'inverse : on est comme neuf.",
+  },
+  "Pétant": {
+    scene: "À seize heures pétantes, il s'est levé. Pour lui, c'était le matin.",
+    origine: "D'un signal qui claquait pour donner l'heure, comme un coup de canon à midi. On dit aussi tapant ou sonnant.",
+  },
+  "Chakra": {
+    scene: "Au premier cours de yoga, on lui a parlé d'ouvrir ses chakras. Il a surtout ouvert un sac de courbatures.",
+    origine: "Du sanskrit cakra, « roue, cercle ». C'est une notion spirituelle, pas une partie du corps que la médecine reconnaît.",
+  },
+  "Paranoïaque": {
+    scene: "Il se disait paranoïaque parce qu'il relisait trois fois ses courriels. Le collègue d'en face, lui, lisait ceux des autres.",
+    origine: "Du grec paranoia, « folie », de para, « à côté », et nous, « esprit ». En médecine, c'est un trouble sérieux, pas une simple méfiance.",
+  },
+  "Kopeck": {
+    scene: "Personne n'aurait misé un kopeck sur cette équipe. Personne n'a donc rien gagné le soir de la finale.",
+    origine: "Du russe kopeïka, sans doute de kopio, « lance » : la pièce portait un cavalier armé d'une lance.",
+  },
+  "Au prorata": {
+    scene: "Ils ont partagé l'addition au prorata. Celui qui n'avait pris qu'une salade a enfin souri.",
+    origine: "Du latin pro rata parte, « selon la part calculée ».",
+  },
+  "Œdème": {
+    scene: "Une piqûre de guêpe, un œdème, et sa main droite avait l'air d'appartenir à quelqu'un d'autre.",
+    origine: "Du grec oidêma, « gonflement ». Œdipe a la même racine : son nom veut dire « pieds enflés ». On prononce « é-dème ».",
+  },
+  "Ataraxie": {
+    scene: "Il visait l'ataraxie. Le voisin a commencé la perceuse à huit heures.",
+    origine: "Du grec ataraxia, « absence de trouble ». C'était le but de la sagesse pour Épicure, et une fin heureuse pour les sceptiques.",
+  },
+  "Arrondir les angles": {
+    scene: "Entre ses deux sœurs, il passait les repas à arrondir les angles. À force, il aurait pu ouvrir une menuiserie.",
+    origine: "Image d'artisan : on rabote les coins pour que personne ne s'y cogne.",
+  },
+  "La main dans le sac": {
+    scene: "Pris la main dans le sac, il a tenté : « Je vérifiais qu'il n'y avait plus de biscuits. » Il n'y en avait plus.",
+    origine: "Le voleur est surpris pendant qu'il fouille encore le sac d'un autre.",
+  },
+  "Fayot": {
+    scene: "« Madame, vous avez oublié de donner les devoirs. » Le silence qui a suivi, le fayot s'en souvient encore.",
+    origine: "Du provençal faiòu, « haricot ». Le sens de zélé vient de l'argot des marins, qui mangeaient beaucoup de haricots secs.",
+  },
+  "Gavé": {
+    scene: "« C'est gavé bon », a dit la serveuse. Le client parisien a cru qu'on lui parlait du canard.",
+    origine: "De gaver, « nourrir de force », terme du Sud-Ouest. L'idée d'excès est restée, le canard est parti.",
+  },
+  "De surcroît": {
+    scene: "Il était en retard, et de surcroît fier de l'être.",
+    origine: "De l'ancien surcroître, « croître au-delà ».",
+  },
+  "De deux choses l'une": {
+    scene: "De deux choses l'une : ou le chat sait ouvrir le frigo, ou quelqu'un ici ment depuis des semaines.",
+    origine: "Formule de raisonnement : on pose deux hypothèses, et l'une des deux doit être vraie. On appelle cela un dilemme quand les deux sont mauvaises.",
+  },
+  "Tesson": {
+    scene: "Du vase de sa tante, il restait onze tessons et un gros mensonge à inventer.",
+    origine: "De têt, du latin testum, « vase de terre ». La tête vient de la même image : le crâne vu comme un pot.",
+  },
+  "Transpirer": {
+    scene: "Rien n'a transpiré de la réunion. Les participants, eux, avaient beaucoup transpiré.",
+    origine: "Du latin trans, « à travers », et spirare, « souffler » : le secret passe par les pores.",
+  },
+  "Mémorable": {
+    scene: "Le discours fut mémorable, surtout le moment où le chien est monté sur l'estrade.",
+    origine: "Du latin memorabilis. Attention : « mémoriel » se dit de ce qui concerne la mémoire.",
+  },
+  "Mana": {
+    scene: "En Afrique, Jung reconnaît chez le vieux sage ce que d'autres peuples appellent le mana : une présence qui impose le silence.",
+    origine: "Mot de Mélanésie et de Polynésie, adopté par les ethnologues. Les jeux vidéo en ont fait une jauge bleue.",
+  },
+  "Pneuma": {
+    scene: "Jung s'émerveille : roho en swahili, ruh en arabe, ruah en hébreu, pneuma en grec. Partout, l'esprit est d'abord un souffle.",
+    origine: "Du grec pneuma, « souffle ». Pneumonie et pneumatique viennent de là, l'un dans la poitrine, l'autre sur la route.",
+  },
+  "Équatorial": {
+    scene: "Jung remarque que le jour équatorial arrive d'un coup : la nuit, puis un trait de lumière, puis tout.",
+    origine: "D'équateur, du latin aequare, « rendre égal » : la ligne partage la Terre en deux moitiés égales.",
+  },
+  "Projectile": {
+    scene: "Un premier rayon de soleil a jailli comme un projectile. À la cantine, au même moment, c'était un petit pois.",
+    origine: "Du latin projicere, « jeter en avant », comme projet et projection.",
+  },
+  "Latitude": {
+    scene: "« Vous avez toute latitude », lui a dit le directeur, avant de lui remettre quarante pages de consignes.",
+    origine: "Du latin latitudo, « largeur ».",
+  },
+  "Jaillissement": {
+    scene: "Jung attendait chaque matin non pas le soleil lui-même, mais le jaillissement de la lumière sur les choses.",
+    origine: "De jaillir, dont l'origine est discutée. Au figuré, les idées aussi jaillissent, surtout sous la douche.",
+  },
+  "Cynocéphale": {
+    scene: "Jung observe des cynocéphales immobiles face au soleil levant. On les croirait à l'office.",
+    origine: "Du grec kuôn, « chien », et kephalê, « tête ». Dans l'Égypte ancienne, le babouin salue le soleil.",
+  },
+  "Gisement": {
+    scene: "On cherchait un gisement d'or sous la colline. On a trouvé de l'eau, et tout le village a préféré.",
+    origine: "De gésir, « être couché » : le minerai repose sous la terre.",
+  },
+  "Aurifère": {
+    scene: "La rivière était aurifère, disait la brochure. En trois heures, ils ont récolté un coup de soleil et une paillette.",
+    origine: "Du latin aurum, « or », et ferre, « porter ».",
+  },
+  "S'éclipser": {
+    scene: "Il s'est éclipsé avant le discours. On ne l'a remarqué qu'au moment de couper le gâteau : il manquait aussi le gâteau.",
+    origine: "D'éclipse, du grec ekleipsis, « abandon, disparition » : l'astre abandonne sa place.",
+  },
+  "Bateau à aubes": {
+    scene: "Jung descend le Nil sur un vapeur à roues. Le paysage défile à la vitesse d'une pensée.",
+    origine: "Les aubes sont les pales de la roue, peut-être du latin alapa, « gifle » : elles giflent l'eau. Rien à voir avec le lever du jour.",
+  },
+  "Assimiler": {
+    scene: "Il a lu le mode d'emploi, l'a assimilé, puis a monté l'armoire à l'envers.",
+    origine: "Du latin assimilare, de similis, « semblable » : ce qu'on assimile devient une part de soi.",
+  },
+  "Se soustraire à": {
+    scene: "Il se soustrayait à la vaisselle par une migraine d'une ponctualité remarquable.",
+    origine: "Du latin subtrahere, « tirer par-dessous ». C'est la même soustraction qu'à l'école : on s'enlève du compte.",
+  },
+  "Vénération": {
+    scene: "Il parlait de sa vieille cafetière avec vénération. Personne d'autre n'avait le droit d'y toucher.",
+    origine: "Du latin venerari, « révérer », de la famille de Vénus. L'amour et le respect y ont la même racine.",
+  },
+  "Intuitif": {
+    scene: "L'appareil était « intuitif », selon la notice de quatre-vingts pages.",
+    origine: "Du latin intueri, « regarder attentivement ». L'intuition voit avant de savoir.",
+  },
+  "Gourou": {
+    scene: "Au bout de deux semaines, le coach en productivité avait des adeptes, un vocabulaire et une chaise plus haute : un gourou.",
+    origine: "Du sanskrit guru, « lourd, digne de respect ». Le sens inquiétant est venu bien plus tard, avec les sectes.",
+  },
+  "Encastrer": {
+    scene: "Jung voit deux charrettes encastrées l'une dans l'autre, et deux paysans qui s'excusent. En ville, il y aurait eu un attroupement.",
+    origine: "De l'italien incastrare, « faire entrer dans une entaille ».",
+  },
+  "Pertinemment": {
+    scene: "Il savait pertinemment que la peinture était fraîche. L'empreinte de son doigt en est la preuve.",
+    origine: "De pertinent, du latin pertinere, « concerner ». On l'écrit avec deux m : pertinent donne pertinemment.",
+  },
+  "Succomber": {
+    scene: "Il a résisté au fromage, au pain, au vin. Il a succombé au deuxième dessert.",
+    origine: "Du latin succumbere, « tomber dessous ».",
+  },
+  "Nirdvandva": {
+    scene: "Jung admire le but, et refuse le voyage : pour lui, on ne se libère que de ce qu'on a vraiment vécu.",
+    origine: "Du sanskrit nir, « sans », et dvandva, « paire d'opposés », de dva, « deux ».",
+  },
+  "Amputer": {
+    scene: "Amputé de sa fin par une coupure de courant, le film est resté pour eux un chef-d'œuvre de suspense.",
+    origine: "Du latin amputare, « couper autour, élaguer ». On l'a d'abord dit des arbres.",
+  },
+  "Pandit": {
+    scene: "Au temple, un pandit explique à Jung les sculptures avec le plus grand sérieux. Jung, lui, a du mal à garder le sien.",
+    origine: "Du sanskrit pandita, « savant ». L'anglais en a tiré pundit, l'expert qui commente tout à la télévision.",
+  },
+  "Bouche bée": {
+    scene: "Devant le tour de magie, l'enfant est resté bouche bée. Son chewing-gum est tombé.",
+    origine: "Bée vient de l'ancien béer, « être ouvert », comme béant. On ne met jamais de s : elles sont restées bouche bée.",
+  },
+  "Lingam": {
+    scene: "Dans l'allée du temple, Jung y voit un symbole évident. On lui assure que non, avec une gravité parfaite.",
+    origine: "Du sanskrit linga, « signe, marque ». Il représente surtout, pour les fidèles, l'énergie créatrice de Shiva.",
+  },
+  "Empoigner": {
+    scene: "Elle a empoigné le micro, puis la conversation, puis la soirée entière.",
+    origine: "De poing. La foire d'empoigne est l'endroit où chacun attrape ce qu'il peut.",
+  },
+  "Relique": {
+    scene: "À Kandy, Jung visite le temple qui garde une dent du Bouddha. Plus modeste, une mère garde dans une boîte celles de ses enfants.",
+    origine: "Du latin reliquiae, « restes ». Reliquat est de la même famille.",
+  },
+  "Portique": {
+    scene: "À Sanchi, Jung passe sous un portique sculpté vieux de deux mille ans. À l'aéroport, le portique a sonné à cause de sa ceinture.",
+    origine: "Du latin porticus. Les stoïciens tirent leur nom d'un portique d'Athènes, la Stoa, où ils enseignaient.",
+  },
+  "Ouvragé": {
+    scene: "La porte était si ouvragée qu'on oubliait de l'ouvrir.",
+    origine: "D'ouvrage, « travail », de la famille d'ouvrier et d'œuvre.",
+  },
+  "Déambulatoire": {
+    scene: "À Sanchi, on tourne autour du monument par la gauche, dans un déambulatoire. Jung suit, et quelque chose le saisit.",
+    origine: "Du latin deambulare, « se promener ». Déambuler, ambulant et somnambule marchent ensemble.",
+  },
+  "Chemin de ronde": {
+    scene: "Sur le chemin de ronde, les gardes voyaient venir l'ennemi. Les touristes, eux, voient venir l'heure de fermeture.",
+    origine: "La ronde est l'inspection que l'on fait en tournant autour de la place.",
+  },
+  "Scander": {
+    scene: "Des pèlerins scandaient leur prière au son d'un gong. Jung n'en comprenait pas un mot, et se sentait compris.",
+    origine: "Du latin scandere, « monter, escalader » : on montait et baissait le pied pour battre la mesure des vers.",
+  },
+  "Se prosterner": {
+    scene: "Il s'est prosterné devant la machine à café enfin réparée. Deux collègues l'ont rejoint.",
+    origine: "Du latin prosternere, « étendre en avant ».",
+  },
+  "Stupa": {
+    scene: "À Sanchi, le grand stupa a la forme d'une demi-sphère posée sur l'herbe. On n'y entre pas : on en fait le tour.",
+    origine: "Du sanskrit stupa, « sommet, tas de terre ».",
+  },
+  "Conjonction": {
+    scene: "Une conjonction de Vénus et de Jupiter, un ciel clair, un banc libre : il a oublié ce qu'il voulait lui dire.",
+    origine: "Du latin conjungere, « joindre ensemble ». Pour Jung, c'est l'union des contraires, comme chez les alchimistes.",
+  },
+  "Concourir à": {
+    scene: "Tout concourait à leur réussite : le temps, la musique, et l'absence de l'oncle.",
+    origine: "Du latin concurrere, « courir ensemble ». Un concours est donc une course où l'on arrive au même endroit.",
+  },
+  "Érudition": {
+    scene: "Son érudition était immense et tombait toujours pendant le film.",
+    origine: "Du latin erudire, « instruire », littéralement « dégrossir » : sortir quelqu'un de l'état brut, rudis.",
+  },
+  "Concordance": {
+    scene: "La concordance des deux témoignages était parfaite, jusqu'à la même faute de français. Le policier a souri.",
+    origine: "Du latin concordare, de cor, « cœur » : des cœurs à l'unisson. La concordance des temps règle l'accord des verbes.",
+  },
+  "Banaliser": {
+    scene: "Une voiture de police banalisée se reconnaît, paraît-il, à ce que tout le monde ralentit.",
+    origine: "De banal, qui se disait du four ou du moulin du seigneur, communs à tout le village. Commun est devenu ordinaire.",
+  },
+  "Trombe": {
+    scene: "À Colombo, Jung voit chaque soir l'eau tomber en trombes d'un ciel serein une heure plus tôt.",
+    origine: "De l'italien tromba, « trompe » : la colonne descend du nuage comme une trompe d'éléphant.",
+  },
+  "Luxuriant": {
+    scene: "Il avait promis de tondre avant les vacances. Au retour, la pelouse était luxuriante, et habitée.",
+    origine: "Du latin luxuriare, « pousser avec excès ». À ne pas confondre avec luxurieux, qui concerne la luxure.",
+  },
+  "Baptistère": {
+    scene: "À Ravenne, Jung admire quatre grandes mosaïques dans un baptistère. Il apprendra plus tard qu'elles n'existent pas.",
+    origine: "Du grec baptizein, « plonger dans l'eau ». Jung fait de cette vision l'une des choses les plus étranges de sa vie.",
+  },
+  "Dépité": {
+    scene: "Dépité, il a rangé son discours de remerciement. Il l'a ressorti l'année suivante, dépité aussi.",
+    origine: "De dépit, du latin despectus, « mépris ». En dépit de, « malgré », vient du même mot.",
+  },
+  "Lèpre": {
+    scene: "Sur une mosaïque, Jung croit reconnaître Naaman, guéri de la lèpre dans le Jourdain. Aujourd'hui, ce sont les antibiotiques qui la guérissent.",
+    origine: "Du grec lepra, de lepein, « peler ».",
+  },
+  "Mer démontée": {
+    scene: "Prise sur une mer démontée, l'impératrice Galla Placidia promet une église si elle survit. Elle survit, et elle construit.",
+    origine: "Démonté se disait du cavalier jeté à bas de sa monture. La mer aussi vous désarçonne.",
+  },
+  "Réchapper": {
+    scene: "Il a réchappé de l'accident sans une égratignure, et de la visite de sa belle-mère avec quelques-unes.",
+    origine: "D'échapper, du latin populaire excappare, « laisser sa cape » : on file en abandonnant son manteau à l'agresseur.",
+  },
+  "Fonts baptismaux": {
+    scene: "Au-dessus des fonts baptismaux, le bébé a fixé le prêtre avec sévérité, puis a hurlé jusqu'au dimanche suivant.",
+    origine: "Du latin fontes, « sources ». On écrit fonts avec un t : ce sont des fontaines, pas des fonds.",
+  },
+  "Bastingage": {
+    scene: "Accoudé au bastingage, Jung voit passer la côte à hauteur de Rome. Il n'ira jamais : la ville l'impressionne trop.",
+    origine: "Du provençal bastengo, « toile matelassée » : on bourrait les bords du navire de toiles et de hamacs pour arrêter les balles.",
+  },
+  "Pan": {
+    scene: "Un pan de mur, une colonne, et l'Antiquité vous regarde. Un pan de chemise qui dépasse, et c'est le jury qui vous regarde.",
+    origine: "Du latin pannus, « morceau d'étoffe ». Le panneau et le pantalon ne sont cousins que pour le premier.",
+  },
+  "Camphre": {
+    scene: "L'armoire de la grand-mère sentait le camphre et les secrets. Les mites n'aimaient ni l'un ni les autres.",
+    origine: "De l'arabe kafur. On en donnait autrefois en piqûre pour soutenir le cœur, comme à Jung en 1944.",
+  },
+  "Subcontinent": {
+    scene: "Gravement malade en 1944, Jung a la vision de la Terre vue de l'espace : une boule bleue, et le subcontinent indien sous ses pieds.",
+    origine: "Du latin sub, « sous », et de continent. L'Inde est une ancienne île venue heurter l'Asie, et l'Himalaya est la trace du choc.",
+  },
+  "Péricope": {
+    scene: "Dans sa vision, Jung se sent comme une péricope : un fragment d'histoire dont il manque l'avant et l'après.",
+    origine: "Du grec perikopê, « découpage autour ». Chaque dimanche, à la messe, on lit une péricope sans le savoir.",
+  },
+  "Effeuiller": {
+    scene: "Il effeuillait la marguerite : un peu, beaucoup, passionnément… Il a compté les pétales avant de recommencer avec une autre.",
+    origine: "De feuille. Jung parle d'effeuillement pour dire que l'existence se détache de lui, couche après couche.",
+  },
+  "Ensommeillé": {
+    scene: "Ensommeillé, il a versé le jus d'orange dans ses céréales, et a décidé que c'était volontaire.",
+    origine: "De sommeil, du latin somnus. À distinguer d'ensorcelé, malgré la tête du matin.",
+  },
+  "Embué": {
+    scene: "Les vitres embuées servaient de carnet : un cœur, une fusée, et la preuve que quelqu'un avait touché aux vitres.",
+    origine: "De buée, qui désignait la lessive : la vapeur montait du linge bouilli. Chez Orwell, une voix est embuée de sommeil.",
+  },
+  "Repli": {
+    scene: "Face aux questions de la famille, il a opéré un repli stratégique vers la cuisine.",
+    origine: "De replier. Au pluriel, les replis sont aussi ce qu'on cache : les replis de la mémoire.",
+  },
+  "Placarder": {
+    scene: "Il a placardé quarante avis de recherche. Le chat dormait dans le placard.",
+    origine: "De placard, qui désignait d'abord une affiche. L'armoire du même nom est venue ensuite, plaquée contre le mur.",
+  },
+  "Escarbille": {
+    scene: "Chez Orwell, la mère de Winston retire une à une les escarbilles encore bonnes. Rien ne se jette, pas même la cendre.",
+    origine: "Mot venu du Nord et de Wallonie, de l'ancien néerlandais. Les voyageurs des trains à vapeur en recevaient dans l'œil.",
+  },
+  "Ornière": {
+    scene: "La voiture a fini dans l'ornière. Le GPS a annoncé, très calme : « Vous êtes arrivé. »",
+    origine: "De l'ancien ordière, du latin orbita, « trace de roue ». L'orbite des planètes est donc une ornière dans le ciel.",
+  },
+  "Tressauter": {
+    scene: "Le camion tressautait sur la piste. Les œufs, à l'arrière, ne faisaient plus vraiment partie du voyage.",
+    origine: "De sauter, avec un préfixe venu du latin trans.",
+  },
+  "Pantin": {
+    scene: "Chez Orwell, la mère se déplace comme un pantin qui n'aurait plus personne au bout du fil.",
+    origine: "Origine discutée. Ces jouets de carton firent fureur à Paris au XVIIIe siècle, même chez les adultes.",
+  },
+  "Innommé": {
+    scene: "Dans le frigo, au fond, un pot sans étiquette contenait une chose innommée. On a voté, et on l'a jetée.",
+    origine: "De nommer. Innommable va plus loin : c'est si laid qu'on refuse de le nommer.",
+  },
+  "Courtepointe": {
+    scene: "Chez Orwell, une courtepointe blanche recouvre le lit. C'est tout ce que Winston revoit nettement, avec la faim.",
+    origine: "De l'ancien coute pointe, « couette piquée ». Courte n'y est pour rien : c'est l'oreille qui s'est trompée.",
+  },
+  "Frichti": {
+    scene: "Il avait annoncé « un petit frichti ». Il y avait trois plats, et il s'excusait à chacun.",
+    origine: "De l'alsacien fristick, « petit-déjeuner », rapporté par les soldats au XIXe siècle.",
+  },
+  "Tenailler": {
+    scene: "Chez Orwell, l'enfant est tenaillé par la faim. Adulte, c'est le remords qui prendra la relève.",
+    origine: "De tenaille, l'outil qui serre. C'était aussi un supplice : on tenaillait les condamnés.",
+  },
+  "Tempêter": {
+    scene: "Il a tempêté dix minutes contre celui qui avait déplacé ses clés. Elles étaient dans sa main.",
+    origine: "De tempête, du latin tempestas, « le temps qu'il fait », bon ou mauvais. Le mauvais l'a emporté.",
+  },
+  "Tonitruant": {
+    scene: "D'une voix tonitruante, il a demandé le silence dans la bibliothèque.",
+    origine: "Du latin tonitruare, « tonner ».",
+  },
+  "Glouton": {
+    scene: "« Ne sois pas glouton », dit la mère. Chez Orwell, il ne reste qu'une tablette de chocolat pour trois, et l'enfant la veut entière.",
+    origine: "Du latin glutto, de gluttire, « avaler ». L'animal aussi mange tout ce qu'il trouve.",
+  },
+  "Jérémiade": {
+    scene: "Ses jérémiades sur le prix du beurre duraient plus longtemps que le beurre.",
+    origine: "Du prophète Jérémie, à qui l'on attribue les Lamentations, dans la Bible.",
+  },
+  "Poisser": {
+    scene: "Chez Orwell, le chocolat volé poisse la main de l'enfant dans l'escalier. Il ne l'oubliera jamais.",
+    origine: "De poix, matière collante tirée du bois. Avoir la poisse, c'est avoir la malchance qui colle.",
+  },
+  "Nul et non avenu": {
+    scene: "Elle a déclaré la partie nulle et non avenue. Elle perdait.",
+    origine: "Formule de droit. Avenu vient de l'ancien avenir, « arriver » : ce qui n'est pas arrivé.",
+  },
+  "S'immiscer": {
+    scene: "Le voisin s'est immiscé dans la dispute pour donner son avis. Le couple s'est réconcilié aussitôt, contre lui.",
+    origine: "Du latin immiscere, « mêler dans ». On écrit s'immiscer, avec sc comme dans science.",
+  },
+  "Feutré": {
+    scene: "Chez Orwell, les pas sont feutrés par le tapis. Chez les puissants, même le bruit a été renvoyé.",
+    origine: "De feutre, étoffe de laine pressée, d'origine germanique.",
+  },
+  "Oiseux": {
+    scene: "Le débat était oiseux : le magasin était fermé, quelle que soit la meilleure pizza.",
+    origine: "Du latin otiosus, « oisif », de otium, « loisir ». Aucun oiseau dans l'affaire.",
+  },
+  "Jeter le masque": {
+    scene: "Chez Orwell, on n'ose pas jeter le masque, même un instant, même entre complices.",
+    origine: "Image du théâtre et du carnaval : à la fin, chacun se découvre.",
+  },
+  "Aigre-doux": {
+    scene: "« Tu es très courageuse de porter ça », a-t-elle dit, d'un ton aigre-doux.",
+    origine: "D'aigre, du latin acer, « piquant », et de doux. Au féminin : aigre-douce, des paroles aigres-douces.",
+  },
+  "Porter une santé": {
+    scene: "Chez Orwell, on porte une santé au chef de la résistance, avec un vin que Winston goûte pour la première fois.",
+    origine: "On buvait « à la santé » de quelqu'un, et la formule a donné son nom au geste. Le mot toast, lui, vient du pain grillé trempé dans la coupe.",
+  },
+  "Divagation": {
+    scene: "Parti pour expliquer la règle du jeu, il a fini, de divagation en divagation, à l'enterrement de Napoléon.",
+    origine: "Du latin divagari, « errer çà et là ». La loi parle encore de la divagation des chiens.",
+  },
+  "Mal avisé": {
+    scene: "Il serait mal avisé de la réveiller maintenant, a prévenu le petit frère, avec l'air de celui qui sait.",
+    origine: "D'avis : l'homme bien avisé a pris conseil, l'autre non.",
+  },
+  "Catéchisme": {
+    scene: "Chez Orwell, les questions s'enchaînent sans émotion, comme un catéchisme dont on connaît déjà les réponses.",
+    origine: "Du grec katêkhein, « instruire de vive voix », où l'on entend êkhô, l'écho.",
+  },
+  "Arpenter": {
+    scene: "Il a arpenté le couloir de la maternité toute la nuit. Au matin, il aurait pu en donner la surface.",
+    origine: "D'arpent, ancienne mesure de terrain, d'origine gauloise. L'arpenteur mesurait les champs en marchant.",
+  },
+  "Indéchiffrable": {
+    scene: "L'ordonnance était indéchiffrable. Le pharmacien l'a lue d'un coup d'œil, et personne ne saura jamais comment.",
+    origine: "De déchiffrer, de chiffre au sens ancien d'écriture secrète.",
+  },
+  "Harceler": {
+    scene: "Chez Orwell, l'enfant harcèle sa mère à chaque repas pour avoir plus que sa part.",
+    origine: "De l'ancien herser, de la herse qui griffe la terre. En France, le harcèlement est puni par la loi, à l'école aussi.",
+  },
 };
