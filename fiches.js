@@ -15588,4 +15588,565 @@ const fiches = {
     scene: "Chez Orwell, l'enfant harcèle sa mère à chaque repas pour avoir plus que sa part.",
     origine: "De l'ancien herser, de la herse qui griffe la terre. En France, le harcèlement est puni par la loi, à l'école aussi.",
   },
+  // Série 50 : note du 2026-12-22 (1984, Orwell : le livre et l'arrestation ; expressions)
+  "Sans filtre": {
+    scene: "« Tu as vieilli », a dit la petite, sans filtre. À six ans, c'est mignon. À trente, on n'est plus réinvité.",
+    origine: "Le filtre retient les impuretés. Ici, plus rien n'est retenu, et tout tombe dans la tasse des autres.",
+  },
+  "Surcharge pondérale": {
+    scene: "Le vétérinaire a parlé de surcharge pondérale. Le chat a regardé ailleurs, puis sa gamelle.",
+    origine: "Pondéral vient du latin pondus, « poids », comme pondérer et prépondérant.",
+  },
+  "Ambidextre": {
+    scene: "Ambidextre, il pouvait signer des deux mains. Et n'être d'accord avec aucune.",
+    origine: "Du latin ambo, « les deux », et dextera, « main droite » : comme s'il avait deux mains droites.",
+  },
+  "Foudroyer": {
+    scene: "Il a ri à l'enterrement. Trois tantes l'ont foudroyé du regard en même temps.",
+    origine: "De foudre, du latin fulgur, « éclair ».",
+  },
+  "Mesmérisme": {
+    scene: "Autour d'un baquet rempli d'eau et de limaille, le Tout-Paris attendait sa guérison. Certains s'évanouissaient, c'était bon signe, disait Mesmer.",
+    origine: "De Franz Anton Mesmer, médecin du XVIIIe siècle. L'anglais to mesmerize, « fasciner », vient de lui, et l'hypnose lui doit beaucoup.",
+  },
+  "Dégoulinant": {
+    scene: "Une lettre dégoulinante de tendresse, pour demander, à la dernière ligne, un virement.",
+    origine: "De dégouliner, de la famille de goule, forme ancienne de gueule.",
+  },
+  "Ventriloque": {
+    scene: "Le ventriloque s'est disputé avec sa marionnette. Le public a pris parti pour la marionnette.",
+    origine: "Du latin venter, « ventre », et loqui, « parler ». On croyait que la voix sortait du ventre.",
+  },
+  "Droit de veto": {
+    scene: "À la maison, le vote est démocratique. Le chien a un droit de veto sur le canapé.",
+    origine: "Du latin veto, « je m'oppose », formule des tribuns du peuple à Rome. Cinq pays l'ont au Conseil de sécurité de l'ONU.",
+  },
+  "Calvitie": {
+    scene: "Il parlait de sa calvitie comme d'une marée basse : elle finirait bien par remonter.",
+    origine: "Du latin calvities, de calvus, « chauve ».",
+  },
+  "Détraqué": {
+    scene: "L'horloge détraquée sonnait treize heures. Dans 1984, c'est ainsi que commence le roman, et personne ne s'étonne.",
+    origine: "De l'ancien trac, « piste, allure » : ce qui a quitté sa piste. La montre, comme le cheval, a perdu le pas.",
+  },
+  "Sociopathe": {
+    scene: "Il finissait les paquets de gâteaux et remettait la boîte vide au placard. « Sociopathe », a conclu son colocataire.",
+    origine: "Du latin socius, « compagnon », et du grec pathos, « souffrance ». Les médecins parlent plutôt de trouble de la personnalité antisociale.",
+  },
+  "Optimal": {
+    scene: "La position optimale pour dormir dans un train n'existe pas. Il en a essayé quatorze.",
+    origine: "Du latin optimus, « le meilleur ». « Hyper optimal » est donc de trop : on ne fait pas mieux que le mieux.",
+  },
+  "Mettre en lumière": {
+    scene: "L'enquête a mis en lumière un détail gênant : tout le monde savait.",
+    origine: "Image simple : ce qu'on éclaire, on ne peut plus dire qu'on ne l'a pas vu.",
+  },
+  "Contraignant": {
+    scene: "Un régime peu contraignant : on mange de tout, mais on doit l'écrire. Il a arrêté d'écrire.",
+    origine: "De contraindre, du latin constringere, « serrer ensemble ».",
+  },
+  "Facteur limitant": {
+    scene: "Dix cuisiniers, vingt poulets, un four. Le four était le facteur limitant.",
+    origine: "Notion venue de l'agronomie : une plante pousse au rythme de ce qui lui manque le plus, pas de ce qu'elle a en trop.",
+  },
+  "Lester": {
+    scene: "Son sac était lesté de trois dictionnaires. Le vent du quai n'a rien pu contre lui.",
+    origine: "De lest, mot néerlandais : le poids placé au fond des navires. Jeter du lest, c'est lâcher un peu pour remonter.",
+  },
+  "Périmètre": {
+    scene: "La police a défini un périmètre de sécurité autour du colis suspect. C'était un fromage.",
+    origine: "Du grec peri, « autour », et metron, « mesure ».",
+  },
+  "En amont": {
+    scene: "Le problème venait d'en amont : personne n'avait allumé le four.",
+    origine: "De mont : vers la montagne. En aval, c'est vers le val, la vallée.",
+  },
+  "Baisser d'un cran": {
+    scene: "« Baisse d'un cran », lui a dit l'arbitre. Il a baissé d'une octave, et continué.",
+    origine: "Le cran est l'entaille où s'arrête une pièce. On monte, on descend, un cran à la fois.",
+  },
+  "Caïd": {
+    scene: "Au collège, il jouait les caïds. Sa mère est venue lui apporter son écharpe.",
+    origine: "De l'arabe qa'id, « chef, commandant ».",
+  },
+  "Factuel": {
+    scene: "« Restons factuels : il y avait douze crêpes, il en reste deux, et tu as du sucre sur le menton. »",
+    origine: "De factum, « ce qui est fait », en latin. Le fait est ce qui a eu lieu, qu'on l'approuve ou non.",
+  },
+  "Ligature": {
+    scene: "Le chirurgien et l'imprimeur font tous deux des ligatures. Seul le second peut se relire.",
+    origine: "Du latin ligare, « lier », comme ligue et religion, selon une étymologie ancienne.",
+  },
+  "Haussmannien": {
+    scene: "« Superbe chambre dans un immeuble haussmannien. » C'était au sixième, sans ascenseur, et le lit se repliait dans le mur.",
+    origine: "Du baron Haussmann, préfet de Napoléon III, qui a percé les grands boulevards. Deux s, deux n, puis encore un n.",
+  },
+  "Taillé à coups de serpe": {
+    scene: "Le majordome a un visage taillé à coups de serpe et des gants d'une blancheur parfaite. On ne sait pas lequel des deux inquiète le plus.",
+    origine: "La serpe est l'outil du bûcheron qui dégrossit. Personne n'a jamais fait de dentelle avec.",
+  },
+  "Tout au plus": {
+    scene: "« J'en ai pour cinq minutes, tout au plus. » Elle a eu le temps de lire un roman.",
+    origine: "La formule pose un plafond. On la croit rarement, et avec raison.",
+  },
+  "Liftier": {
+    scene: "Le liftier savait tout des habitants : leurs étages, leurs retards, leurs silences entre le deux et le quatre.",
+    origine: "De l'anglais lift, « ascenseur ». Le métier a disparu avec le bouton.",
+  },
+  "Courroie": {
+    scene: "Chez Orwell, le livre interdit voyage dans une serviette à deux courroies. Winston la garde sur les genoux comme un enfant endormi.",
+    origine: "Du latin corrigia, « lacet, lanière ».",
+  },
+  "Acquiescer": {
+    scene: "Il acquiesçait à tout. Au bout d'une heure, elle lui a demandé son avis : il a acquiescé.",
+    origine: "Du latin acquiescere, « se reposer » : acquiescer, c'est cesser de résister.",
+  },
+  "Grandiloquent": {
+    scene: "Son discours grandiloquent invoquait l'Histoire, la Patrie et le Destin. On inaugurait un rond-point.",
+    origine: "Du latin grandis, « grand », et loqui, « parler ».",
+  },
+  "À tout hasard": {
+    scene: "À tout hasard, il a essayé la poignée. La porte était ouverte depuis le début.",
+    origine: "Hasard vient de l'arabe, par un jeu de dés. Ici, on lance les dés sans rien miser.",
+  },
+  "Gélatineux": {
+    scene: "Chez Orwell, après quatre-vingt-dix heures de travail en cinq jours, Winston est « gélatineux ». Même le mot semble fatigué.",
+    origine: "De gélatine, de l'italien gelatina, du latin gelare, « geler ».",
+  },
+  "S'échiner": {
+    scene: "Il s'est échiné tout un après-midi à déboucher l'évier. L'eau était coupée.",
+    origine: "D'échine, la colonne vertébrale : s'échiner, c'est se casser le dos.",
+  },
+  "Paroxysme": {
+    scene: "Chez Orwell, la haine atteint son paroxysme, et à cet instant précis, on annonce qu'on s'est trompé d'ennemi. La foule continue.",
+    origine: "Du grec paroxusmos, de oxus, « aigu, piquant ». Les médecins le disaient du pic d'une fièvre.",
+  },
+  "Clairsemé": {
+    scene: "Le public était clairsemé : deux parents, un chien, et un homme venu pour le chauffage.",
+    origine: "De clair et semé : des graines semées loin les unes des autres.",
+  },
+  "Branle-bas de combat": {
+    scene: "« La propriétaire arrive ! » Branle-bas de combat : le chat dans le placard, les pots de peinture sous le lit.",
+    origine: "Sur les navires, les branles étaient les hamacs. On les mettait bas pour dégager les canons.",
+  },
+  "Malmener": {
+    scene: "Chez Orwell, l'orateur change d'ennemi au milieu d'une phrase sans même malmener la syntaxe. C'est la seule chose qu'il respecte.",
+    origine: "De mal et mener.",
+  },
+  "Syntaxe": {
+    scene: "« Moi manger pizza » : la syntaxe souffre, le message passe.",
+    origine: "Du grec suntaxis, « mise en ordre », de sun, « ensemble », et taxis, « rangement » : l'ordre de bataille des mots.",
+  },
+  "Élimé": {
+    scene: "Son manteau était élimé aux coudes. Il disait « vintage », sa sœur disait « poubelle ».",
+    origine: "De limer, l'outil qui use peu à peu. Chez Orwell, les pages du livre s'éliment à force d'être passées de main en main.",
+  },
+  "Oligarchie": {
+    scene: "Trois cousins décident du menu, de la musique et de l'heure du coucher. La famille est devenue une oligarchie.",
+    origine: "Du grec oligos, « peu nombreux », et arkhein, « commander ».",
+  },
+  "Collectivisme": {
+    scene: "Au bureau, le collectivisme s'arrête au yaourt : celui-ci porte un nom, une date et une menace.",
+    origine: "De collectif, du latin colligere, « rassembler ». Chez Orwell, il sert surtout à ce que quelques-uns possèdent tout ensemble.",
+  },
+  "Néolithique": {
+    scene: "Au fond du congélateur, un gratin que la famille date du Néolithique.",
+    origine: "Du grec neos, « nouveau », et lithos, « pierre » : l'âge de la pierre nouvelle, c'est-à-dire polie.",
+  },
+  "Irréversible": {
+    scene: "Se couper la frange seul, à minuit : décision irréversible pendant environ quatre mois.",
+    origine: "Du latin revertere, « retourner ».",
+  },
+  "Gyroscope": {
+    scene: "Chez Orwell, la société revient à l'équilibre comme un gyroscope : on a beau la pousser, les mêmes restent en haut.",
+    origine: "Du grec guros, « cercle », et skopein, « observer ». Nommé en 1852 par Léon Foucault, qui voulait montrer que la Terre tourne.",
+  },
+  "Inconciliable": {
+    scene: "Leurs goûts étaient inconciliables : lui dormait fenêtre ouverte, elle dormait.",
+    origine: "De concilier, du latin conciliare, « réunir ».",
+  },
+  "Béatitude": {
+    scene: "La béatitude, pour lui : un fauteuil, un livre, et personne qui demande « tu lis quoi ? ».",
+    origine: "Du latin beatus, « bienheureux ». Dans l'Évangile, les Béatitudes commencent toutes par « Heureux… ».",
+  },
+  "À la virgule près": {
+    scene: "Elle savait son texte à la virgule près. Le soir de la première, elle a oublié d'entrer.",
+    origine: "La virgule est ce qu'il y a de plus petit dans la phrase : si même elle est juste, tout l'est.",
+  },
+  "Fluctuer": {
+    scene: "Son humeur fluctuait avec le wifi.",
+    origine: "Du latin fluctuare, de fluctus, « flot ». La devise de Paris, Fluctuat nec mergitur : elle est battue par les flots, mais ne sombre pas.",
+  },
+  "Dissuasif": {
+    scene: "La pancarte « Chien méchant » était dissuasive. Le chien, venu réclamer une caresse, a tout gâché.",
+    origine: "Du latin dissuadere, le contraire de persuadere, « persuader ».",
+  },
+  "En phase": {
+    scene: "Ils étaient parfaitement en phase : ils ont dit « on rentre ? » en même temps, dès l'entrée.",
+    origine: "Terme de physique : deux ondes sont en phase quand leurs crêtes arrivent ensemble.",
+  },
+  "En coulisse": {
+    scene: "Sur scène, un couple en or. En coulisse, ils se parlaient par l'intermédiaire du régisseur.",
+    origine: "De couler, « glisser » : la coulisse est la rainure où glissait le décor.",
+  },
+  "Accaparer": {
+    scene: "L'oncle a accaparé la conversation, puis la télécommande, puis le dernier chou à la crème.",
+    origine: "De l'italien accaparrare, « acheter en versant des arrhes ». L'accapareur stockait le blé pour faire monter le prix.",
+  },
+  "Main-d'œuvre": {
+    scene: "Pour déménager, il cherchait de la main-d'œuvre. Il a proposé des pizzas. Tout le monde avait mal au dos.",
+    origine: "La main qui fait l'œuvre, c'est-à-dire l'ouvrage. On garde le trait d'union et l'apostrophe.",
+  },
+  "Aseptisé": {
+    scene: "Un salon blanc, un canapé blanc, un bol de citrons en plastique : c'était aseptisé, même les invités n'osaient pas rire.",
+    origine: "Du grec a-, « sans », et sêpsis, « putréfaction ».",
+  },
+  "Tant soit peu": {
+    scene: "Quiconque est tant soit peu curieux aurait ouvert la boîte. Il l'a ouverte, puis refermée très vite.",
+    origine: "La formule veut dire « aussi peu que ce soit ».",
+  },
+  "Enrégimenter": {
+    scene: "Sa sœur a enrégimenté toute la famille pour la photo : les grands derrière, les petits devant, et tout le monde sourit.",
+    origine: "De régiment, du latin regere, « diriger ».",
+  },
+  "Analphabétisme": {
+    scene: "Chez Orwell, l'analphabétisme arrange le pouvoir : on ne proteste pas contre un texte qu'on ne peut pas lire.",
+    origine: "D'alpha et bêta, les deux premières lettres grecques. L'illettré, lui, a appris, puis perdu.",
+  },
+  "Hiérarchisé": {
+    scene: "Le poulailler est très hiérarchisé. On sait exactement qui a le droit de picorer qui.",
+    origine: "Du grec hieros, « sacré », et arkhein, « commander » : c'était d'abord l'ordre des anges.",
+  },
+  "Sous la coupe de": {
+    scene: "Trois kilos, deux semaines de vie, et toute la maison était déjà sous sa coupe.",
+    origine: "Terme de cartes : le joueur sous la coupe subit la coupe de l'autre.",
+  },
+  "Vivoter": {
+    scene: "La librairie vivotait. Puis le chat du libraire est devenu célèbre.",
+    origine: "De vivre, avec un suffixe qui rapetisse, comme dans toussoter : vivre, mais en petit.",
+  },
+  "À terme": {
+    scene: "À terme, cette plante devait couvrir le mur. Pour l'instant, elle couvrait un caillou.",
+    origine: "Du latin terminus, « borne, limite ». Une naissance à terme arrive à la date prévue.",
+  },
+  "Moyennant": {
+    scene: "Moyennant deux cookies, le petit frère a oublié ce qu'il avait vu.",
+    origine: "De l'ancien moyenner, « servir d'intermédiaire ». Moyennant finance veut dire : en payant.",
+  },
+  "Pénurie": {
+    scene: "Chez Orwell, il y a toujours une pénurie : boutons, laine, lacets, et ce mois-ci, lames de rasoir. Jamais de portraits du chef.",
+    origine: "Du latin penuria, « manque ».",
+  },
+  "Laborieux": {
+    scene: "Son explication fut laborieuse. À la fin, il ne savait plus lui-même comment on jouait à la belote.",
+    origine: "Du latin labor, « peine, travail ».",
+  },
+  "Caste": {
+    scene: "Au ski, il y a la caste de ceux qui descendent en parlant, et ceux qui descendent en priant.",
+    origine: "Du portugais casta, « race pure », employé pour décrire la société de l'Inde.",
+  },
+  "Assiduité": {
+    scene: "Son assiduité au cours de sport était remarquable : il venait chaque semaine à la machine à boissons.",
+    origine: "Du latin assiduus, de sedere, « être assis » : celui qui reste assis à sa place.",
+  },
+  "Industrieux": {
+    scene: "Industrieuse, la fourmi a mis trois heures à déplacer une chips. Il l'a regardée tout du long, et se demande encore qui a perdu son temps.",
+    origine: "Du latin industria, « activité, application ». L'industrie a d'abord été une qualité, pas une usine.",
+  },
+  "S'exacerber": {
+    scene: "Avec la chaleur, les tensions s'exacerbaient. On en était à se disputer l'ombre du parasol.",
+    origine: "Du latin exacerbare, de acerbus, « aigre », comme acerbe.",
+  },
+  "Brider": {
+    scene: "Un moteur bridé, un artiste bridé, un enfant à table chez sa grand-tante : même combat.",
+    origine: "De bride, la partie du harnais qui permet de retenir le cheval.",
+  },
+  "Marquer le pas": {
+    scene: "Le chantier marquait le pas. Le panneau « Livraison au printemps » ne précisait pas l'année.",
+    origine: "Terme militaire : marcher sur place, en levant les pieds, sans avancer.",
+  },
+  "Hippotracté": {
+    scene: "Le ramassage hippotracté des poubelles est lent, silencieux, et adoré des rosiers du quartier.",
+    origine: "Du grec hippos, « cheval », et du latin trahere, « tirer ». L'hippopotame est le cheval du fleuve.",
+  },
+  "Éradication": {
+    scene: "L'éradication des taupes a échoué. Le jardinier a planté un drapeau blanc sur la plus haute taupinière.",
+    origine: "Du latin radix, « racine » : éradiquer, c'est arracher la racine avec. Comme radis et radical.",
+  },
+  "Auquel cas": {
+    scene: "Il se peut qu'il pleuve, auquel cas nous mangerons dans la voiture, dignement.",
+    origine: "Relatif soudé à son nom : le « cas » reprend ce qu'on vient de supposer.",
+  },
+  "Insubmersible": {
+    scene: "On disait le Titanic insubmersible. Le canard en plastique de la baignoire, lui, l'est vraiment.",
+    origine: "Du latin submergere, « plonger sous l'eau ».",
+  },
+  "Se solder par": {
+    scene: "La tentative de soufflé s'est soldée par une crêpe.",
+    origine: "De solde, de l'italien saldo : ce qui reste quand on ferme les comptes.",
+  },
+  "Implicite": {
+    scene: "Il y avait une règle implicite : personne ne s'assied dans le fauteuil du grand-père. Le nouveau gendre s'y est assis.",
+    origine: "Du latin implicare, « plier dans » : le sens est dans le pli. L'explicite, lui, est déplié.",
+  },
+  "Intégrité": {
+    scene: "On vantait l'intégrité du juge et celle du vase. Seul le vase a fini en morceaux.",
+    origine: "Du latin integer, « entier, non touché ». Un nombre entier et un homme intègre ont la même racine.",
+  },
+  "Ressortissant": {
+    scene: "Chez Orwell, Winston n'a presque jamais parlé à un ressortissant étranger. Il pourrait découvrir qu'ils se ressemblent.",
+    origine: "De ressortir à, « relever de » un tribunal : c'est une question de loi, pas de sortie.",
+  },
+  "Au détriment de": {
+    scene: "Il travaillait sa carrière au détriment de ses plantes. Il est devenu directeur, et le ficus est mort.",
+    origine: "Du latin detrimentum, de deterere, « user en frottant ».",
+  },
+  "Prévaloir": {
+    scene: "Le bon sens a fini par prévaloir : on a sorti la tondeuse du salon.",
+    origine: "Du latin praevalere, « valoir plus ». Se prévaloir de, c'est mettre en avant ce qui nous donne du poids.",
+  },
+  "Gerbe": {
+    scene: "Chez Orwell, trois puissances se tiennent debout l'une contre l'autre, comme trois gerbes de blé. Ôtez-en une, et tout tombe.",
+    origine: "Du francique garba, « botte de céréales ».",
+  },
+  "Se pérenniser": {
+    scene: "La solution provisoire, un morceau de ruban adhésif, s'est pérennisée. Il a fêté ses huit ans.",
+    origine: "De pérenne, du latin per, « à travers », et annus, « année ».",
+  },
+  "Voué à l'échec": {
+    scene: "Mettre un costume au chat pour la photo de Noël : projet voué à l'échec, et à la désinfection.",
+    origine: "De vouer, du latin votum, « vœu, promesse » : promis à l'échec, comme d'autres le sont au succès.",
+  },
+  "Subjectivité": {
+    scene: "« En toute subjectivité, mon fils est le meilleur de l'équipe. » Il était remplaçant.",
+    origine: "Du latin subjectus, « placé dessous ». L'objet est devant nous, le sujet est nous.",
+  },
+  "Quiétude": {
+    scene: "La quiétude du lac n'était troublée que par l'homme venu y chercher la quiétude, avec une enceinte.",
+    origine: "Du latin quies, « repos », comme quiet en anglais et inquiet en français : celui qui n'a pas de repos.",
+  },
+  "Avoir tout loisir de": {
+    scene: "Enfermé dehors en chaussettes, il a eu tout loisir d'observer la façade.",
+    origine: "Loisir vient du latin licere, « être permis », comme licence et licite.",
+  },
+  "Au pied de la lettre": {
+    scene: "« Fais comme chez toi. » Il l'a pris au pied de la lettre, et a changé les meubles de place.",
+    origine: "Traduction du latin ad pedem litterae : suivre le texte au plus près, jusqu'au bas de chaque lettre.",
+  },
+  "Mutisme": {
+    scene: "Devant le vase brisé, les trois enfants se sont enfermés dans un mutisme admirable. Le chien, lui, regardait le plus jeune.",
+    origine: "Du latin mutus, « muet ».",
+  },
+  "Clouer le bec": {
+    scene: "Chez Orwell, les épingles à linge clouent le bec de la chanteuse. Puis elle en accroche une, et le refrain repart.",
+    origine: "Le bec, c'est la bouche. On dit aussi clore le bec, et l'un a sans doute déteint sur l'autre.",
+  },
+  "Labeur": {
+    scene: "Après trois jours de labeur, l'armoire tenait debout. Il restait onze vis, et un doute.",
+    origine: "Du latin labor, « peine ». Labourer est le même mot, resté aux champs.",
+  },
+  "Harassant": {
+    scene: "Une journée harassante : il avait assisté à une réunion sur la réduction des réunions.",
+    origine: "De harasser, peut-être du vieux cri hare ! qui excitait les chiens de chasse.",
+  },
+  "Évincer": {
+    scene: "Le chaton a évincé le vieux chat du coussin. Sans violence : il s'est assis, et il a ronronné.",
+    origine: "Du latin evincere, « vaincre complètement ».",
+  },
+  "Incarcération": {
+    scene: "L'incarcération du hamster a duré une nuit. Au matin, la cage était fermée, et vide.",
+    origine: "Du latin carcer, « prison », qui a donné chartre et l'espagnol cárcel.",
+  },
+  "Asservissement": {
+    scene: "Il parlait de l'asservissement aux écrans, longuement, en vidéo.",
+    origine: "D'asservir, de serf, du latin servus, « esclave ».",
+  },
+  "Homologue": {
+    scene: "Le ministre a rencontré son homologue suédois. Ils ont surtout parlé de leur mal de dos, homologue lui aussi.",
+    origine: "Du grec homos, « même », et logos, « rapport ». Homologuer, c'est déclarer conforme.",
+  },
+  "Cupide": {
+    scene: "Cupide, il a vendu sa place dans la file, puis s'est aperçu qu'il voulait vraiment le billet.",
+    origine: "Du latin cupidus, « qui désire ». Cupidon a la même racine : lui désire autre chose.",
+  },
+  "Abolition": {
+    scene: "En France, l'abolition de l'esclavage date de 1848, celle de la peine de mort, de 1981. Celle des devoirs reste à l'étude, selon les élèves.",
+    origine: "Du latin abolere, « détruire ».",
+  },
+  "Avènement": {
+    scene: "Avec l'avènement du téléphone, on a cru gagner du temps. On cherche encore où il est passé.",
+    origine: "De l'ancien avenir, « arriver ». L'avent, avant Noël, est le même mot : l'attente d'une arrivée.",
+  },
+  "Se prémunir contre": {
+    scene: "Pour se prémunir contre l'ennui, il avait emporté cinq livres. Contre la pluie, rien.",
+    origine: "Du latin praemunire, « fortifier par avant », comme munition et muraille.",
+  },
+  "Par le biais de": {
+    scene: "Il a appris la nouvelle par le biais du voisin, qui l'avait apprise par le biais du mur.",
+    origine: "Le biais est la ligne oblique du tissu. On n'y va pas droit, on prend la diagonale.",
+  },
+  "Ipso facto": {
+    scene: "Qui coupe le gâteau se sert ipso facto en dernier. C'est la seule loi que les enfants fassent respecter.",
+    origine: "Latin : « par ce fait même ».",
+  },
+  "Ascendance": {
+    scene: "Il se disait d'ascendance royale. L'arbre généalogique a trouvé un palefrenier, très apprécié des chevaux.",
+    origine: "Du latin ascendere, « monter » : on remonte vers les ancêtres. La descendance va dans l'autre sens.",
+  },
+  "À ceci près que": {
+    scene: "C'était la maison de leurs rêves, à ceci près qu'elle était à vendre au voisin.",
+    origine: "Près marque ici l'écart : tout est pareil, sauf « ceci ».",
+  },
+  "Dans le collimateur": {
+    scene: "Après la troisième craie disparue, il était dans le collimateur de la prof.",
+    origine: "Le collimateur est l'instrument qui aide à viser. Le mot vient d'une erreur de lecture : collimare, pour collineare, « aligner ».",
+  },
+  "À son insu": {
+    scene: "Il a traversé la ville avec un « Embrassez-moi » dans le dos, à son insu. La journée lui a paru très chaleureuse.",
+    origine: "De savoir : insu veut dire « non su ».",
+  },
+  "Sans préavis": {
+    scene: "La chaudière est partie sans préavis, en janvier, comme elles font toutes.",
+    origine: "De pré-, « avant », et avis. Le préavis est l'avertissement obligatoire avant de quitter un emploi ou un logement.",
+  },
+  "Préconiser": {
+    scene: "Le médecin préconisait du repos. Les enfants préconisaient autre chose.",
+    origine: "Du latin praeco, « crieur public ». Celui qui préconisait annonçait la chose à toute la place.",
+  },
+  "Gratifiant": {
+    scene: "Enlever le film plastique d'un appareil neuf : il n'y a pas de geste plus gratifiant.",
+    origine: "Du latin gratificari, « faire plaisir », de gratus, « agréable ».",
+  },
+  "Contorsionniste": {
+    scene: "Passer entre la voiture et le mur sans toucher la peinture : ce matin-là, il fut contorsionniste.",
+    origine: "Du latin contorquere, « tordre ». Chez Orwell, il faut la même souplesse, mais dans la tête.",
+  },
+  "Infaillible": {
+    scene: "Il avait un remède infaillible contre le hoquet. Il en était à sa quatrième démonstration, hoquet compris.",
+    origine: "Du latin fallere, « tromper », comme faute, faux et faillir.",
+  },
+  "Subsidiaire": {
+    scene: "Question subsidiaire du concours : combien de haricots dans le bocal ? Quelqu'un les avait comptés, un par un, à la maison.",
+    origine: "Du latin subsidium, « réserve, renfort » : les troupes qui attendent derrière. Subside vient de là.",
+  },
+  "Inavouable": {
+    scene: "Il avait un secret inavouable : il préférait les frites molles.",
+    origine: "D'avouer, du latin advocare, « appeler auprès de soi », comme avocat.",
+  },
+  "Laxisme": {
+    scene: "On accusait la grand-mère de laxisme. Les petits-enfants ont pris sa défense, la bouche pleine.",
+    origine: "Du latin laxus, « relâché, lâche ». Le laxatif relâche aussi, à sa façon.",
+  },
+  "Lame de fond": {
+    scene: "Une première personne a applaudi, seule. Puis toute la salle, comme une lame de fond.",
+    origine: "En mer, la lame est la vague. Celle-ci ne prévient pas, car elle monte du fond.",
+  },
+  "Aiguillonner": {
+    scene: "La jalousie l'aiguillonnait : le voisin courait dix kilomètres, il en courut onze, et se tut deux jours.",
+    origine: "L'aiguillon était le bâton pointu qui faisait avancer les bœufs.",
+  },
+  "Envers et contre tout": {
+    scene: "Elle a soutenu envers et contre tout que l'on tournait à gauche. La mer était à droite.",
+    origine: "Envers veut dire ici « face à » : on fait face, et on résiste. On dit aussi « envers et contre tous ».",
+  },
+  "Propice à": {
+    scene: "Le hamac était propice à la réflexion. Elle durait en général deux heures, et ronflait un peu.",
+    origine: "Du latin propitius, « favorable », en parlant des dieux.",
+  },
+  "Somnolence": {
+    scene: "« Peut provoquer une somnolence », prévenait la notice. Il n'a pas pu la finir.",
+    origine: "Du latin somnus, « sommeil ». Somnambule et insomnie dorment, ou pas, dans la même famille.",
+  },
+  "Engouement": {
+    scene: "L'engouement pour le pain maison a duré deux mois. Le levain, oublié au frigo, attend une explication.",
+    origine: "D'engouer, « étouffer en avalant trop vite » : on se passionne jusqu'à s'étrangler.",
+  },
+  "Infatigable": {
+    scene: "Infatigable, le robot aspirateur a nettoyé le même carré de tapis pendant une heure.",
+    origine: "Du latin fatigare, « épuiser ».",
+  },
+  "Monolithique": {
+    scene: "Son opinion était monolithique. On pouvait tourner autour, l'admirer, mais pas y entrer.",
+    origine: "Du grec monos, « seul », et lithos, « pierre », comme lithographie et néolithique.",
+  },
+  "Rêche": {
+    scene: "Le pull de laine était si rêche qu'il le portait par affection pour sa marraine, et par-dessus deux chemises.",
+    origine: "D'origine francique, « rude, raide ».",
+  },
+  "Efflorescence": {
+    scene: "Chez Orwell, Winston regarde la lavandière aux bras rouges : elle a eu son année d'efflorescence, et il la trouve encore belle.",
+    origine: "Du latin efflorescere, « fleurir ». En chimie, c'est la poudre blanche qui « fleurit » sur les murs humides.",
+  },
+  "Églantine": {
+    scene: "Une églantine dans la haie dure deux jours. Elle a ouvert un mercredi, et il est passé le jeudi.",
+    origine: "De l'ancien aiglent, du latin aculeus, « aiguillon ». Ses fruits sont les gratte-cul, ce que le poème oublie de dire.",
+  },
+  "Ravauder": {
+    scene: "Chez Orwell, elle a lavé, ravaudé, cuisiné, balayé trente ans, pour ses enfants puis ses petits-enfants. Et elle chante.",
+    origine: "D'origine discutée, peut-être de la famille de ravaler, « rabattre ».",
+  },
+  "Sans désemparer": {
+    scene: "Il a parlé trois heures sans désemparer. Au téléphone, on avait raccroché depuis longtemps.",
+    origine: "Désemparer voulait dire « quitter la place ». Un navire désemparé, lui, a perdu ses mâts.",
+  },
+  "Vaillant": {
+    scene: "Vaillant, il est allé voir quel était ce bruit à la cave. Il est remonté encore plus vaillamment.",
+    origine: "Ancien participe de valoir : celui qui vaut quelque chose. « Sans un sou vaillant » en vient aussi.",
+  },
+  "Pommette": {
+    scene: "Ses pommettes trahissaient tout : le froid, le vin, et le prénom qu'on venait de prononcer.",
+    origine: "Diminutif de pomme, pour la forme ronde et la couleur.",
+  },
+  "Flageoler": {
+    scene: "Ses jambes flageolaient avant de monter sur scène. Le public a cru à une chorégraphie.",
+    origine: "D'origine discutée, peut-être de flageolet : des jambes minces comme la petite flûte. Le haricot n'y est pour rien.",
+  },
+  "Fuser": {
+    scene: "« Des questions ? » Rien. « Pas de devoirs ? » Les réponses ont fusé.",
+    origine: "Du latin fusus, « répandu ». Mais on y entend surtout la fusée, qui part en sifflant.",
+  },
+  "Matraque": {
+    scene: "Chez Orwell, l'homme en noir fait danser sa matraque entre le pouce et l'index. Il n'a pas besoin de parler.",
+    origine: "De l'arabe matraq, « gourdin ». Le matraquage publicitaire frappe moins fort, mais plus souvent.",
+  },
+  "Tortillon": {
+    scene: "Chez Orwell, le presse-papier se brise, et le corail n'est plus qu'un petit tortillon rose sur le tapis. Il avait l'air si grand dans le verre.",
+    origine: "De tortiller, « tordre ».",
+  },
+  "Cockney": {
+    scene: "Chez Orwell, le vieux brocanteur a perdu son accent cockney en une nuit. C'est à cela que Winston comprend.",
+    origine: "De l'anglais cokeney, « œuf de coq », surnom moqueur donné aux gens de la ville par ceux de la campagne.",
+  },
+  "De droit commun": {
+    scene: "Chez Orwell, les prisonniers de droit commun rient, crient et volent leurs gardiens. Les politiques, eux, se taisent.",
+    origine: "Le droit commun est la règle générale, celle qui vaut pour tous.",
+  },
+  "Bec et ongles": {
+    scene: "Elle a défendu sa place de parking bec et ongles, à pied, en attendant que son mari trouve la voiture.",
+    origine: "Image de l'oiseau de proie, qui n'a que ces deux armes-là, et s'en contente.",
+  },
+  "Judas": {
+    scene: "Il a regardé par le judas. De l'autre côté, sa belle-mère regardait aussi.",
+    origine: "De Judas, l'apôtre qui trahit Jésus : la porte elle-même vous trahit. Le nom commun s'écrit sans majuscule.",
+  },
+  "Les ficelles du métier": {
+    scene: "Le vieux plombier lui a appris les ficelles du métier. La première : soupirer avant d'annoncer le prix.",
+    origine: "Les ficelles sont celles du marionnettiste. Le public voit danser, l'artisan voit les fils.",
+  },
+  "Va-et-vient": {
+    scene: "Le va-et-vient vers le frigo a duré toute la nuit. Rien de nouveau n'y est apparu.",
+    origine: "Deux verbes figés en un nom : il va, et il vient. Le pluriel ne change pas.",
+  },
+  "Poivrot": {
+    scene: "Le poivrot du quartier saluait les réverbères par leur prénom. Il ne s'est jamais trompé.",
+    origine: "De poivre, qui désignait l'eau-de-vie en argot, parce qu'elle pique. La fin est la même que dans vieillot, pas dans taureau : -ot.",
+  },
+  "Épave": {
+    scene: "Ce dimanche-là, il était une épave sur le canapé. Les secours sont arrivés sous la forme d'un croissant.",
+    origine: "Du latin expavidus, « effrayé » : c'était d'abord l'animal affolé qui s'est perdu. Ensuite, tout ce que personne ne réclame.",
+  },
+  "Chignon": {
+    scene: "Son chignon tenait grâce à onze épingles et un crayon. Le crayon, elle l'a cherché tout l'après-midi.",
+    origine: "D'abord la nuque, de l'ancien chaaignon, de la famille de chaîne. La coiffure a pris le nom de l'endroit. Se crêper le chignon : se battre.",
+  },
 };
