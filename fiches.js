@@ -16770,4 +16770,433 @@ const fiches = {
     scene: "La lettre disait « Cher Paul », mais sous la rature, on lisait très bien « Mon amour ».",
     origine: "De rature, d'une famille qui veut dire « racler » : sur le parchemin, on grattait l'erreur au couteau.",
   },
+  // Série 52 : note du 2026-12-25 (Stendhal ; expressions)
+  "Année sabbatique": {
+    scene: "Il a pris une année sabbatique pour écrire un roman. Au bout de douze mois, il avait un titre, et un très beau bronzage.",
+    origine: "De l'hébreu shabbat, « repos ». Dans la Bible, on laissait la terre se reposer une année sur sept.",
+  },
+  "Discourir": {
+    scene: "Il a discouru une demi-heure sur l'art d'écouter. Personne n'a pu placer un mot.",
+    origine: "Du latin discurrere, « courir çà et là ». La parole va dans tous les sens, et l'auditoire cherche la sortie.",
+  },
+  "En découdre": {
+    scene: "Les deux grand-mères étaient prêtes à en découdre. L'enjeu : qui ferait la bûche.",
+    origine: "Découdre, c'est défaire les coutures. On le disait du sanglier qui ouvre d'un coup de défense le ventre d'un chien.",
+  },
+  "Polynôme": {
+    scene: "Prenez 352 : trois centaines, cinq dizaines, deux unités. Remplacez dix par x, et vous avez 3x² + 5x + 2. Vous écriviez des polynômes depuis l'école sans le savoir.",
+    origine: "Du grec polus, « plusieurs », sur le modèle de binôme : plusieurs termes au lieu de deux.",
+  },
+  "Traquer": {
+    scene: "Elle traquait la moindre faute dans ses messages. Il a fini par n'envoyer que des photos.",
+    origine: "D'un ancien mot, trac, « piste » : c'est le terrain que les chasseurs battent pour rabattre le gibier.",
+  },
+  "Battre en retraite": {
+    scene: "Il est entré dans la cuisine pour donner un conseil. Sa mère a levé la louche. Il a battu en retraite.",
+    origine: "Dans l'armée, on battait la retraite au tambour, pour rappeler les soldats.",
+  },
+  "Mysticisme": {
+    scene: "Il parlait du lever du soleil avec un tel mysticisme que personne n'a osé lui dire que c'était le lampadaire.",
+    origine: "Du grec mustikos, « relatif aux mystères », ces cérémonies où l'initié devait garder la bouche close.",
+  },
+  "Selon ses dires": {
+    scene: "Selon ses dires, il courait dix kilomètres chaque matin. Selon ses chaussures, non.",
+    origine: "Dire est ici un nom. On confirme les dires de quelqu'un, ou on les vérifie, ce qui est moins poli.",
+  },
+  "Marial": {
+    scene: "Une apparition mariale, criait-on derrière l'église. C'était le drap de la sacristie, et il séchait bien.",
+    origine: "De Marie. Un sanctuaire marial lui est consacré : Lourdes est le plus connu en France.",
+  },
+  "Valdinguer": {
+    scene: "Le chat voulait juste s'étirer. Le vase, la lampe et le dossier de six mois de travail ont valdingué.",
+    origine: "De dinguer, « rebondir avec bruit ». Envoyer dinguer et envoyer valdinguer font le même vacarme.",
+  },
+  "Giratoire": {
+    scene: "Au sixième tour du sens giratoire, les enfants ont compris que papa ne savait pas où sortir.",
+    origine: "Du latin gyrare, « tourner », du grec guros, « cercle », comme gyroscope et gyrophare.",
+  },
+  "Lore": {
+    scene: "Le jeu se finit en dix heures. Son frère en a passé quarante à lui expliquer le lore.",
+    origine: "Mot anglais ancien, « savoir, enseignement ». On le retrouve dans folklore : le savoir du peuple.",
+  },
+  "Mérovingien": {
+    scene: "Dans la tombe du roi mérovingien Childéric, on trouva des centaines d'abeilles d'or. Douze siècles après sa mort, Napoléon en fit coudre sur son manteau.",
+    origine: "De Mérovée, ancêtre à demi légendaire de Clovis.",
+  },
+  "Kamoulox": {
+    scene: "« Je prends le bus, je pose un hibou, et je gagne la réunion. » Le compte rendu de ce matin était un pur kamoulox.",
+    origine: "Du faux jeu télévisé inventé par les humoristes Kad et Olivier, dont personne ne peut comprendre les règles, puisqu'il n'y en a pas.",
+  },
+  "Anubis": {
+    scene: "Anubis surveille la pesée du cœur : sur l'autre plateau, une plume. On espère toujours avoir eu la main légère.",
+    origine: "Nom grec de l'égyptien Inpou. Les chacals rôdaient autour des tombes : on a préféré en faire des gardiens.",
+  },
+  "Chacal": {
+    scene: "Quand l'oncle est mort, les chacals sont venus. L'un d'eux a demandé si la commode était prise.",
+    origine: "Du turc çakal, venu du persan. Mauvaise réputation : le chacal chasse aussi très bien tout seul.",
+  },
+  "Faire la jonction": {
+    scene: "Deux équipes creusaient, une de chaque côté. Quand elles ont fait la jonction, il y avait onze centimètres d'écart, et du champagne.",
+    origine: "Du latin jungere, « joindre », comme joug, conjoint et conjonction.",
+  },
+  "Dare-dare": {
+    scene: "Il est rentré dare-dare : il avait vu, sur la caméra, le chien ouvrir le frigo.",
+    origine: "D'origine obscure. Le mot se dépêche tellement qu'il s'écrit deux fois.",
+  },
+  "Rétroactif": {
+    scene: "« À partir d'aujourd'hui, chacun lave son assiette. » Il demanda si c'était rétroactif, et montra l'évier.",
+    origine: "Du latin retro, « en arrière », et agere, « agir ». En principe, une loi ne l'est pas : on ne punit pas hier avec le texte de demain.",
+  },
+  "Radiesthésie": {
+    scene: "Grâce à la radiesthésie, il a trouvé de l'eau au fond du jardin. Il pleuvait depuis trois jours.",
+    origine: "Du latin radius, « rayon », et du grec aisthêsis, « sensation », comme esthétique. Les expériences contrôlées n'ont pas confirmé ce don.",
+  },
+  "Médiumnique": {
+    scene: "La séance médiumnique fut brève. « Esprit, es-tu là ? » Trois coups. C'était le livreur.",
+    origine: "Du latin medium, « milieu » : celui qui se tient entre deux mondes. On écrit bien -mn-, comme dans calomnie.",
+  },
+  "Décliner son identité": {
+    scene: "« Déclinez votre identité. » Il a hésité. À force de mots de passe, il ne savait plus laquelle.",
+    origine: "Décliner, c'est énumérer dans l'ordre, comme les cas en latin. Décliner une invitation, c'est la refuser ; décliner tout court, c'est baisser.",
+  },
+  "Pendule": {
+    scene: "Le pendule disait oui, la pendule disait midi. Il a cru la seconde et s'est mis à table.",
+    origine: "Du latin pendulus, « qui pend ». L'horloge a pris le nom de la pièce qui se balançait dans son ventre.",
+  },
+  "Clivage": {
+    scene: "La famille connaît un clivage profond : ceux qui disent pain au chocolat, et le côté de Toulouse.",
+    origine: "Du néerlandais klieven, « fendre ». Les diamantaires clivent la pierre d'un coup sec, là où elle accepte de s'ouvrir.",
+  },
+  "Panache": {
+    scene: "Il a raté la marche, exécuté un tour complet et salué la salle. Avec panache.",
+    origine: "De l'italien pennacchio, de penna, « plume ». C'est le dernier mot de Cyrano de Bergerac.",
+  },
+  "Échiquier politique": {
+    scene: "Autour du poulet, on avait tout l'échiquier politique. Au fromage, on a proposé de vrais échecs, pour se calmer.",
+    origine: "L'échiquier est le plateau aux soixante-quatre cases. Chacun y a sa place, et tous veulent en changer.",
+  },
+  "Polysémique": {
+    scene: "« Je vole. » L'oiseau et le cambrioleur sont d'accord : le verbe est polysémique.",
+    origine: "Du grec polus, « plusieurs », et sêma, « signe », comme sémaphore et sémantique.",
+  },
+  "Les tenants et les aboutissants": {
+    scene: "Avant de prêter la tondeuse, elle a voulu connaître les tenants et les aboutissants. Le voisin est reparti avec un râteau.",
+    origine: "Terme de notaire : les terres qui tiennent à un domaine par les côtés, et celles auxquelles il aboutit.",
+  },
+  "Libertinage": {
+    scene: "Dans les lettres de sa grand-tante, on croyait trouver du libertinage. On a trouvé une recette, et une seule phrase soulignée deux fois.",
+    origine: "Du latin libertinus, « affranchi ». Avant l'alcôve, le libertin fréquentait les livres défendus : il doutait de la religion.",
+  },
+  "Angélique": {
+    scene: "Il dormait avec un air angélique. Le mur, lui, portait encore le feutre vert.",
+    origine: "Du grec angelos, « messager ». La tige verte dans le cake s'appelle ainsi pour ses vertus supposées miraculeuses.",
+  },
+  "Altérer": {
+    scene: "Chez Stendhal, la voix de Julien est altérée par la peur. Il ne s'agit pourtant que de prendre une main.",
+    origine: "Du latin alter, « autre » : rendre autre. Le sens de soif survit dans désaltérer, qui ramène à l'état normal.",
+  },
+  "Affliger": {
+    scene: "La nouvelle l'affligea sincèrement : le boulanger fermait en août.",
+    origine: "Du latin affligere, « frapper contre, abattre ». Le chagrin est un coup.",
+  },
+  "Opter pour": {
+    scene: "Après vingt minutes devant la carte de soixante pizzas, il a opté pour la quatre fromages, comme toujours.",
+    origine: "Du latin optare, « choisir, souhaiter », comme option et adopter.",
+  },
+  "Se munir de": {
+    scene: "Munissez-vous d'un parapluie, disait la météo. Il s'est muni de lunettes de soleil, par principe.",
+    origine: "Du latin munire, « fortifier », comme munition : on se remplit l'arsenal, même s'il s'agit d'un sandwich.",
+  },
+  "Nuire à": {
+    scene: "Le tabac nuit à la santé, l'oncle Paul à l'ambiance.",
+    origine: "Du latin nocere, qui a donné nocif et innocent : celui qui ne nuit pas.",
+  },
+  "Mondain": {
+    scene: "Chez Stendhal, le vieux curé voit briller chez Julien un feu tout mondain. Pour un futur prêtre, il y a là de quoi s'inquiéter.",
+    origine: "Du latin mundus, « monde ». Pour l'Église, le monde commence à la porte ; pour les mondains, il s'arrête au salon.",
+  },
+  "Lévite": {
+    scene: "Julien a l'habit du jeune lévite et, dans son matelas, le portrait de Napoléon. L'un des deux est un déguisement.",
+    origine: "De la tribu de Lévi, chargée du culte dans la Bible.",
+  },
+  "Séminariste": {
+    scene: "Le séminariste connaissait le latin, le grec, et l'heure exacte à laquelle le cuisinier s'endormait.",
+    origine: "De séminaire, du latin seminarium, « pépinière » : un lieu où l'on fait pousser des graines, semen.",
+  },
+  "Cauteleux": {
+    scene: "« Cela dépend », répondit-il, cauteleux. On lui avait demandé l'heure.",
+    origine: "Du latin cautela, « prudence », cousin de caution. En français, la précaution y a pris un air de renard.",
+  },
+  "Compassé": {
+    scene: "Chez Stendhal, Julien veut jouer le séducteur et devient compassé, presque ridicule. Dès qu'il oublie son rôle, il plaît.",
+    origine: "De compasser, « mesurer au compas ». Chaque geste a l'air tracé d'avance.",
+  },
+  "Raccommoder": {
+    scene: "Elle raccommodait les chaussettes et les ménages. Pour les seconds, il fallait plus de fil.",
+    origine: "D'accommoder, du latin commodus, « convenable » : remettre en état de convenir.",
+  },
+  "Buis": {
+    scene: "Il avait taillé le buis en forme de cygne. Tout le monde a félicité le canard.",
+    origine: "Du latin buxus. Son bois dur servait à faire de petits coffrets : boîte est de la même famille.",
+  },
+  "Gaze": {
+    scene: "Chez Stendhal, on chasse le papillon avec des capuchons de gaze claire. Pendant ce temps, personne ne remarque qui attrape qui.",
+    origine: "Peut-être de la ville de Gaza, réputée pour ses étoffes. Avec un e : sans lui, on chasse au gaz.",
+  },
+  "Lépidoptère": {
+    scene: "« J'ai des lépidoptères dans le ventre », lui dit-il. Elle était entomologiste : ils se marièrent.",
+    origine: "Du grec lepis, « écaille », et pteron, « aile ». La poudre qui reste sur les doigts, ce sont ses écailles.",
+  },
+  "À ravir": {
+    scene: "Ce chapeau lui allait à ravir. C'est pourquoi sa sœur l'a ravi.",
+    origine: "De ravir, « enlever de force », puis « enchanter » : la beauté vous emporte.",
+  },
+  "Sublime": {
+    scene: "« C'est sublime », dit-il devant la toile blanche. On n'avait pas encore accroché le tableau.",
+    origine: "Du latin sublimis, « élevé dans les airs ». En chimie, sublimer, c'est passer du solide au gaz sans se mouiller.",
+  },
+  "Encourir": {
+    scene: "En réveillant le bébé, on encourt jusqu'à trois heures de promenade.",
+    origine: "Du latin incurrere, « courir sur ». Un seul r à l'infinitif, deux au futur : il encourra.",
+  },
+  "Retremper": {
+    scene: "Chez Stendhal, Julien ouvre son livre favori avant l'épreuve, et retrempe son âme. L'épreuve : tenir une main jusqu'à dix heures.",
+    origine: "De l'acier : on le chauffe, on le plonge dans l'eau froide, et il en sort plus dur. D'où un caractère bien trempé.",
+  },
+  "Convulsif": {
+    scene: "Un rire convulsif l'a pris à la minute de silence. Il a duré plus longtemps qu'elle.",
+    origine: "Du latin convellere, « arracher, secouer ».",
+  },
+  "Anéantir": {
+    scene: "« Il n'y a plus de dessert. » Il en fut anéanti, puis il mangea celui de sa sœur.",
+    origine: "De néant : réduire à rien.",
+  },
+  "De grâce": {
+    scene: "« De grâce, monsieur, modérez-vous ! » L'autre se modéra, et ne cria plus que d'une oreille à l'autre.",
+    origine: "La grâce est la faveur qu'on accorde sans la devoir : on la demande au roi, à Dieu, ou au voisin du dessus.",
+  },
+  "Un souverain mépris": {
+    scene: "Le serveur posa le ketchup à côté de l'entrecôte avec un souverain mépris.",
+    origine: "Du latin superanus, « qui est au-dessus ». Un remède souverain est aussi au-dessus des autres.",
+  },
+  "Obligeant": {
+    scene: "Fort obligeant, il lui montra le chemin de la gare. C'était celui de la mairie, mais dit si gentiment.",
+    origine: "D'obliger, « rendre service » : on lie l'autre par la reconnaissance. Désobligeant est resté bien plus fréquent.",
+  },
+  "S'acquitter de": {
+    scene: "Chargé d'arroser les plantes, il s'en est acquitté. Même des plantes en plastique.",
+    origine: "De quitte : une fois la chose faite, on ne doit plus rien.",
+  },
+  "En proie à": {
+    scene: "En proie au doute, il est redescendu vérifier la porte. Elle était fermée. Et le gaz ?",
+    origine: "La proie est ce que le fauve tient. Ici, le fauve est un sentiment, et il ne lâche pas.",
+  },
+  "Tempérer": {
+    scene: "« C'est le plus beau jour de ma vie », dit le marié. Il tempéra en voyant l'addition.",
+    origine: "Du latin temperare, « mélanger comme il faut ». De là viennent la température, la tempérance et le climat tempéré.",
+  },
+  "Cuisant": {
+    scene: "Défaite cuisante aux échecs. Son adversaire avait sept ans, et un goûter à finir.",
+    origine: "De cuire : la peau cuit après le coup de soleil, l'orgueil après la partie.",
+  },
+  "La goutte d'eau qui fait déborder le vase": {
+    scene: "Il avait tout supporté : le retard, la pluie, la musique. Le bonnet à pompon obligatoire fut la goutte d'eau.",
+    origine: "Le vase était déjà plein, et l'on accuse la goutte. Les Anglais disent la dernière paille, celle qui brise le dos du chameau.",
+  },
+  "À la nuit close": {
+    scene: "Chez Stendhal, tout arrive au jardin à la nuit close. Le jour, on parle ; la nuit, les mains ont le champ libre.",
+    origine: "Clos est le participe de clore, « fermer » : la nuit s'est refermée comme une porte.",
+  },
+  "Frémir": {
+    scene: "L'eau du thé frémit, le lecteur aussi : dans les deux cas, il est temps d'agir.",
+    origine: "Du latin fremere, « gronder ». Une eau frémissante murmure avant de bouillir.",
+  },
+  "Gens de rien": {
+    scene: "Chez Stendhal, le maire tonne contre les gens de rien qui s'enrichissent. Au même instant, dans l'ombre, l'un d'eux tient la main de sa femme.",
+    origine: "Rien vient du latin rem, « chose ». Des gens de rien étaient donc quelque chose, au moins pour la grammaire.",
+  },
+  "Poignant": {
+    scene: "Le discours du témoin était poignant. Il avait surtout oublié ses notes, et cela s'entendait.",
+    origine: "Ancien participe de poindre, « piquer » : ce qui est poignant vous pique au cœur. Le poing n'y est pour rien.",
+  },
+  "Mettre le marché à la main": {
+    scene: "« L'augmentation, ou je pars. » Il lui mettait le marché à la main. On lui mit son manteau dans l'autre.",
+    origine: "Le marché est l'accord. On le tend à l'autre : prenez-le, ou laissez-le.",
+  },
+  "Débauche": {
+    scene: "Une débauche de guirlandes : on voyait le salon depuis la commune voisine.",
+    origine: "De débaucher, « détourner de son travail ». L'employeur embauche, le vin débauche.",
+  },
+  "Écriteau": {
+    scene: "L'écriteau disait « Attention à la marche ». Il l'a lu en entier, le nez dedans, et a manqué la marche.",
+    origine: "D'écrit, avec un suffixe de petit objet. On en accrochait autrefois au cou des condamnés.",
+  },
+  "Populace": {
+    scene: "« Je ne me mêle pas à la populace », dit-elle dans la file des soldes, en jouant du coude.",
+    origine: "De l'italien popolaccio, de popolo, « peuple », avec une terminaison qui fait la grimace.",
+  },
+  "Se contraindre": {
+    scene: "Il se contraignit à sourire. La photo est là, sur le buffet : tout le monde demande s'il avait mal aux dents.",
+    origine: "Du latin constringere, « serrer ensemble ». La nature, elle, revient dès qu'on desserre.",
+  },
+  "Persienne": {
+    scene: "Derrière les persiennes à demi fermées, la voisine ne regardait pas. Elle vous dira même à quelle heure elle n'a pas regardé.",
+    origine: "De l'ancien adjectif persien, « de Perse » : la mode en passait pour orientale. Les Lettres persanes, elles, ont pris un a.",
+  },
+  "Sérénité": {
+    scene: "Elle a accueilli le retard du train avec sérénité. Elle allait chez sa belle-sœur.",
+    origine: "Du latin serenus, qui se disait du ciel sans nuages.",
+  },
+  "Céleste": {
+    scene: "Une voix céleste monta de la salle de bains. Puis l'eau chaude s'arrêta, et la voix redescendit sur terre.",
+    origine: "Du latin caelum, « ciel ». Un corps céleste est une étoile ou une planète, malgré ce qu'en pensent les poètes.",
+  },
+  "Expirer": {
+    scene: "« Inspirez, expirez », disait le professeur. Son abonnement, pris au mot, avait expiré la veille.",
+    origine: "Du latin exspirare, « souffler au-dehors ». Chez Stendhal, un sourire peut aussi expirer sur les lèvres.",
+  },
+  "À l'improviste": {
+    scene: "Ses parents sont arrivés à l'improviste. Il a eu quarante secondes et un placard.",
+    origine: "De l'italien improvvisto, « imprévu », de la famille d'improviser.",
+  },
+  "Adjudication": {
+    scene: "À l'adjudication du presbytère, il s'est gratté l'oreille. Il possède maintenant un clocher.",
+    origine: "Du latin adjudicare, « attribuer par jugement ». Dans la salle, le dernier mot est au marteau : adjugé !",
+  },
+  "Pécule": {
+    scene: "Trois étés de cueillette lui avaient fait un pécule. Une seule paire de baskets l'a remis à la cueillette.",
+    origine: "Du latin peculium, la petite fortune laissée à l'esclave, de pecus, « bétail » : la richesse avait des pattes. Pécuniaire est de la famille.",
+  },
+  "Avoir le feu sacré": {
+    scene: "À soixante-dix ans, il ouvrait encore le théâtre chaque matin. Huit spectateurs, mais le feu sacré.",
+    origine: "À Rome, les Vestales veillaient sur un feu qui ne devait jamais s'éteindre.",
+  },
+  "Cure": {
+    scene: "Le curé a quitté la cure pour faire une cure. Le remplaçant n'a rien compris au mot laissé sur la porte.",
+    origine: "Du latin cura, « soin ». Le curé soigne les âmes, la cure les rhumatismes. « N'en avoir cure », c'est ne pas s'en soucier.",
+  },
+  "Médiocrité": {
+    scene: "Chez Stendhal, Fouqué offre à Julien une vie tranquille et de l'argent. Julien compare avec ses rêves de gloire, et y voit de la médiocrité.",
+    origine: "Du latin mediocris, « moyen ». Horace vantait la médiocrité dorée : ni trop, ni trop peu. Le mot a perdu sa dorure.",
+  },
+  "Bassesse": {
+    scene: "Il aurait fait toutes les bassesses pour ce poste. Il en a fait six, et l'on a nommé quelqu'un d'autre.",
+    origine: "De bas. La courbette commence par le dos et finit par le caractère.",
+  },
+  "Indisposé": {
+    scene: "Madame est indisposée, dit le domestique. Par la fenêtre, on la voyait valser.",
+    origine: "Du latin dispositus, « bien rangé » : quelque chose, à l'intérieur, n'est plus à sa place.",
+  },
+  "Bas à jour": {
+    scene: "Chez Stendhal, Mme de Rênal met des bas à jour et des souliers arrivés de Paris. Le mari voit la dépense, l'amie voit l'amour.",
+    origine: "Le jour est ici l'ouverture par où passe la lumière. La broderie à jours et la mise à jour n'ont pas le même tailleur.",
+  },
+  "Maussade": {
+    scene: "Temps maussade, chat maussade, café froid. Il s'est recouché, et le dimanche s'est très bien passé de lui.",
+    origine: "De mal et de l'ancien sade, « agréable », du latin sapidus, « qui a du goût ». Le maussade a donc, au sens propre, mauvais goût.",
+  },
+  "Ignoble": {
+    scene: "La soupe était ignoble. Il en a repris, car la cuisinière le regardait.",
+    origine: "Du latin ignobilis, « qui n'est pas noble ». C'était d'abord une affaire de naissance, puis de conduite, puis de soupe.",
+  },
+  "Aisance": {
+    scene: "Il dansait avec aisance. C'est en s'asseyant qu'il est tombé.",
+    origine: "D'aise. Les lieux d'aisances étaient, par politesse, les toilettes : on y était, en effet, soulagé.",
+  },
+  "Laisser-aller": {
+    scene: "Cravate de travers, chaussons au bureau : le laisser-aller gagnait. La productivité aussi, personne ne se l'expliquait.",
+    origine: "Deux infinitifs soudés par un trait d'union. On les laisse aller, et ils ne reviennent pas ranger.",
+  },
+  "Importun": {
+    scene: "Le visiteur importun est resté debout deux heures, « juste une minute ». Il avait gardé son manteau.",
+    origine: "Du latin importunus, « difficile à aborder », le contraire d'opportun, qui se disait du vent qui pousse vers le port.",
+  },
+  "Gaucherie": {
+    scene: "Chez Stendhal, Julien se croit perdu par sa gaucherie. Mme de Rênal, elle, y voit justement ce qui manque aux autres : la candeur.",
+    origine: "De gauche, qui a d'abord voulu dire « de travers ». Les gauchers n'ont rien fait pour mériter cela.",
+  },
+  "Délibérer": {
+    scene: "Le jury a délibéré quatre heures. Dont trois sur le choix du restaurant.",
+    origine: "Du latin deliberare, qu'on rattache à libra, « balance » : on pèse le pour et le contre.",
+  },
+  "Entrer dans les ordres": {
+    scene: "Après sa troisième rupture de l'année, il a parlé d'entrer dans les ordres. On lui a rappelé l'heure du lever.",
+    origine: "L'ordre est le sacrement qui fait les prêtres, et aussi le groupe religieux : ordre des Franciscains, des Bénédictins.",
+  },
+  "Gratuitement": {
+    scene: "Il l'a insulté gratuitement. À ce prix-là, l'autre a demandé la version complète.",
+    origine: "Du latin gratuitus, « donné par faveur ». Une accusation gratuite ne coûte rien à celui qui la fait.",
+  },
+  "Penchant": {
+    scene: "Il avait un penchant pour la sieste. À quinze heures, cela se voyait : il penchait.",
+    origine: "De pencher. La tour de Pise a un penchant ; elle a eu la sagesse de s'arrêter avant la chute.",
+  },
+  "Ne pas savoir à quel saint se vouer": {
+    scene: "L'imprimante clignotait. Il avait tout essayé et ne savait plus à quel saint se vouer. Il n'y a pas de saint pour les imprimantes.",
+    origine: "Chaque saint avait sa spécialité : Antoine pour les objets perdus, Apolline pour les dents. Encore faut-il le bon guichet.",
+  },
+  "Être à mille lieues de": {
+    scene: "Il était à mille lieues de se douter de la fête surprise. Il rentra donc en chantant, et en caleçon.",
+    origine: "La lieue valait environ quatre kilomètres, une heure de marche. Rien à voir avec un lieu, ni avec le poisson.",
+  },
+  "Feinte": {
+    scene: "Il a regardé à gauche, tiré à droite. Magnifique feinte : même le ballon s'y est trompé.",
+    origine: "De feindre, du latin fingere, « modeler », comme fiction et figurine.",
+  },
+  "Renier": {
+    scene: "Dans l'Évangile, Pierre renie Jésus trois fois avant le chant du coq. Au collège, il a suffi que sa mère l'appelle « mon poussin » devant la grille.",
+    origine: "De nier, du latin negare, « dire non ». Un renégat est, mot pour mot, celui qui a renié.",
+  },
+  "Sans rémission": {
+    scene: "Chez Stendhal, Mme de Rênal se croit damnée sans rémission. Chez nous, on dit cela d'une tache de vin.",
+    origine: "Du latin remittere, « renvoyer, relâcher ». La maladie en rémission relâche sa prise.",
+  },
+  "Don Juan": {
+    scene: "Il se prenait pour un don Juan. Son carnet comptait un numéro, celui du plombier.",
+    origine: "Personnage né en Espagne au XVIIe siècle, chez Tirso de Molina. Molière puis Mozart l'ont envoyé brûler en musique.",
+  },
+  "Hideux": {
+    scene: "Le vase était hideux. On ne le sortait que pour les visites de celle qui l'avait offert, et il refusait de tomber.",
+    origine: "D'un ancien mot, hisde, « horreur, frayeur ». Le hideux fait donc peur avant de déplaire.",
+  },
+  "De point en point": {
+    scene: "Il a suivi la notice de point en point. Il reste une porte, et l'armoire est finie.",
+    origine: "On avance d'un point au suivant, comme la couturière. On dit aussi point par point.",
+  },
+  "Disproportion": {
+    scene: "Une forêt de cheveux, une petite barrette : il y avait disproportion. La barrette a tenu huit secondes.",
+    origine: "Du latin proportio, « rapport ». Chez Stendhal, Mme de Rênal ne la craint que dans un sens : celui des âges.",
+  },
+  "Savoir-vivre": {
+    scene: "Le savoir-vivre veut qu'on laisse la dernière part. Elle est restée là toute la soirée, à nous regarder.",
+    origine: "Deux infinitifs joints par un trait d'union. Le nom ne prend jamais d's, même quand il manque à plusieurs.",
+  },
+  "Présence d'esprit": {
+    scene: "Le nom lui échappait. Il eut la présence d'esprit de demander : « Et ça s'écrit comment ? » C'était Petit.",
+    origine: "L'esprit est là quand on l'appelle. Chez les autres, il arrive dans l'escalier, avec la réponse parfaite.",
+  },
+  "Faire grand cas de": {
+    scene: "Il faisait grand cas de l'avis du chat. Celui-ci n'aimait pas le nouveau fiancé.",
+    origine: "Du latin casus, « événement ». Ce dont on ne fait aucun cas n'a, pour ainsi dire, pas eu lieu.",
+  },
+  "Offusquer": {
+    scene: "« Vous faites plus jeune de dos. » Elle s'en est offusquée, de face.",
+    origine: "Du latin fuscus, « sombre » : offusquer, c'était cacher la lumière. L'esprit offusqué était un esprit obscurci, et c'est encore le sens chez Stendhal.",
+  },
+  "Refouler": {
+    scene: "Il a refoulé son envie de chanter pendant trente ans. Le karaoké de la mairie a payé pour tout le monde.",
+    origine: "De fouler, « presser sous le pied ». Freud a montré que ce qu'on pousse par la porte revient par le rêve.",
+  },
+  "Humilité": {
+    scene: "« En toute humilité, je suis le meilleur. » On a retenu surtout la seconde moitié.",
+    origine: "Du latin humilis, « près du sol », de humus, « terre ». Homme est peut-être de la même poignée de terre.",
+  },
+  "Comprendre à demi-mot": {
+    scene: "Elle regarda la pendule, bâilla, mit son pyjama. Il comprit enfin à demi-mot, et demanda s'il restait du café.",
+    origine: "Une moitié suffit à qui écoute. Demi ne change pas devant le nom : des demi-mots.",
+  },
+  "Vil": {
+    scene: "« Vil flatteur ! » dit-elle, en lui demandant de répéter.",
+    origine: "Du latin vilis, « à bas prix ». Acheter à vil prix, c'est faire une bonne affaire, pas une mauvaise action.",
+  },
 };
