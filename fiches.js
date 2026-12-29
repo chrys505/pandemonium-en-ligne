@@ -18426,4 +18426,181 @@ const fiches = {
     scene: "« Un soupçon de rhum », disait la recette. Après dessert, c'était devenu une certitude.",
     origine: "Du latin suspicere, « regarder par en dessous ».",
   },
+  // Série 56 : note du 2026-12-29 (expressions, philosophie, sciences)
+  "Dénicher": {
+    scene: "Il a déniché une lampe des années trente au fond d'une brocante. Sa mère l'y avait déposée la semaine d'avant.",
+    origine: "De nid, par nicher. L'enfant dénichait les merles, l'adulte déniche les bonnes adresses. Les merles préfèrent l'adulte.",
+  },
+  "Niche": {
+    scene: "Il vendait des chapeaux pour théières. C'était une niche. Il y dormait seul, mais au chaud.",
+    origine: "De nicher, du latin nidus, « nid ». Un mot de niche, c'est un mot que peu de gens emploient. À force d'en parler, on l'expulse de sa niche.",
+  },
+  "Ne pas en croire ses oreilles": {
+    scene: "« Tu avais raison », dit-elle. Il n'en crut pas ses oreilles, et la fit répéter. Ce fut l'erreur.",
+    origine: "Les yeux ont la même expression. On soupçonne ses sens avant de soupçonner le monde.",
+  },
+  "Fou à lier": {
+    scene: "Traverser la France pour une paire de chaussettes assorties ? Elle était folle à lier. Et très bien chaussée.",
+    origine: "On attachait autrefois les malades agités. On l'entend parfois « folle alliée », ce qui ferait une très bonne amie.",
+  },
+  "Dingo": {
+    scene: "« Tu es dingo ! » Le chien australien, au fond de l'enclos, leva la tête : enfin quelqu'un qui connaissait son nom.",
+    origine: "Le fou vient de dingue, d'origine discutée. Le chien vient d'une langue aborigène de la région de Sydney. Ils ne se sont jamais rencontrés.",
+  },
+  "Houleux": {
+    scene: "La réunion de copropriété fut houleuse. Au point sur le vélo du deuxième, trois personnes quittèrent le navire.",
+    origine: "De houle, le mouvement long de la mer. La salle monte, descend, et l'ordre du jour a le mal de mer.",
+  },
+  "Coup de com": {
+    scene: "Le boulanger annonça une baguette de cent mètres. Simple coup de com : il manquait le four, et la rue tournait.",
+    origine: "Com est l'abrégé de communication. Le coup est celui du joueur : bien tiré, on ne voit que lui.",
+  },
+  "Monochrome": {
+    scene: "Tout était beige : les murs, le tapis, le chien. Dans cet appartement monochrome, on perdit deux fois le chien.",
+    origine: "Du grec monos, « seul », et khrôma, « couleur ». Yves Klein en a peint de célèbres, d'un bleu qui porte son nom.",
+  },
+  "Complicité": {
+    scene: "Un regard suffit : ils quittèrent la soirée ensemble, sans un mot. C'est de la complicité. Le fromage dans son sac aussi.",
+    origine: "Du latin complex, « uni à », de plectere, « plier, tresser ». Deux fils tressés, que ce soit pour rire ou pour voler.",
+  },
+  "Fluide": {
+    scene: "La conversation était fluide. Le vin aussi, et l'on ne sut jamais lequel portait l'autre.",
+    origine: "Du latin fluere, « couler », comme fleuve, affluent et influence.",
+  },
+  "Sénèque": {
+    scene: "Sénèque écrivait que le bonheur se passe de richesses. Il était l'un des hommes les plus riches de Rome, et avait prévu l'objection : le sage peut en avoir, à condition de savoir la perdre.",
+    origine: "Né à Cordoue, il fut le précepteur de Néron. Son élève finit par lui ordonner de mourir. Il obéit, avec calme.",
+  },
+  "Faire foi": {
+    scene: "« Le cachet de la poste faisant foi. » Il courut donc jusqu'à la boîte, la lettre à la main. Le timbre était resté sur la table.",
+    origine: "Du latin fides, « confiance ». On fait foi, on ajoute foi, on perd la foi : la première seule se tamponne.",
+  },
+  "Octroyer": {
+    scene: "Il s'octroya une pause. Il n'avait pas commencé, mais il sentait que cela viendrait.",
+    origine: "Du latin auctorare, de auctor, « garant », comme autoriser. L'octroi fut d'abord un droit accordé, puis une taxe.",
+  },
+  "Primesautier": {
+    scene: "D'un élan primesautier, elle embrassa le facteur. Il apportait un recommandé. Il en apporte beaucoup depuis.",
+    origine: "De l'ancien de prime saut, « du premier bond ». Le mot saute encore, et retombe toujours sur ses pieds.",
+  },
+  "Jacter": {
+    scene: "Il ne jacte pas avec n'importe qui. Avec le perroquet, si : lui au moins répète fidèlement.",
+    origine: "De jaquette, nom régional de la pie. Jacasser vient du même nid.",
+  },
+  "Être avare de": {
+    scene: "Il était avare de compliments. « C'est mangeable », dit-il un soir. Elle l'a noté sur le calendrier.",
+    origine: "Du latin avarus, de avere, « désirer vivement ». On peut être avare de mots et prodigue de soupirs.",
+  },
+  "Imputation": {
+    scene: "« Tu as fini la confiture. » L'imputation était grave. La cuillère, dans sa poche, se taisait.",
+    origine: "Du latin imputare, « porter en compte ». Le comptable impute une dépense, le procureur un crime. Les deux font l'addition.",
+  },
+  "À géométrie variable": {
+    scene: "Il avait une ponctualité à géométrie variable : stricte pour les autres, souple pour lui.",
+    origine: "De l'aviation : certains avions changent l'angle de leurs ailes en vol. Avec les principes, on s'écrase moins vite, mais on s'écrase.",
+  },
+  "Escroc": {
+    scene: "L'escroc lui vendit le pont. Elle lui demanda le prix du péage, et garda la monnaie.",
+    origine: "De l'italien scrocco, « fait de vivre aux crochets d'autrui ». Le c final ne se prononce pas : il a filé.",
+  },
+  "Mimique": {
+    scene: "D'une mimique, elle lui signala une tache au menton. Il répondit par la même. Ils grimacèrent ainsi jusqu'au fromage.",
+    origine: "Du grec mimikos, de mimos, « imitateur ». Deux amis qui se voient trop finissent par échanger leurs mimiques.",
+  },
+  "Tournure d'esprit": {
+    scene: "Devant un verre à moitié plein, il demandait qui avait bu l'autre moitié. C'était sa tournure d'esprit.",
+    origine: "De tourner, comme le potier : chaque esprit a pris sa forme au tour. Il en garde parfois une petite fêlure.",
+  },
+  "Pâquerette": {
+    scene: "« Au ras des pâquerettes », dit-on d'une plaisanterie très basse. Les pâquerettes n'ont pourtant rien dit.",
+    origine: "De Pâques, la saison où elle fleurit. La marguerite est plus grande, et répond aux questions d'amour.",
+  },
+  "Baobab": {
+    scene: "Le Petit Prince arrachait les baobabs tout petits. C'est aussi ce qu'on fait avec les mauvaises habitudes, mais elles sont moins belles.",
+    origine: "Sans doute de l'arabe bu hibab, « le fruit aux nombreuses graines ». Certains ont plus de mille ans.",
+  },
+  "Goulu": {
+    scene: "Le bébé goulu termina la purée, la cuillère et une partie du bavoir.",
+    origine: "De goule, forme ancienne de gueule. Le gourmand goûte, le glouton engloutit, et le goulu n'a pas le temps de choisir.",
+  },
+  "Brouillon": {
+    scene: "« Je valide le brouillon ou tu veux un deuxième essai ? » Il choisit le brouillon : c'était le seul qui lui ressemblait.",
+    origine: "De brouiller, « mêler ». Les brouillons de Proust débordaient de paperolles collées : le désordre aussi a ses chefs-d'œuvre.",
+  },
+  "Mythe de la caverne": {
+    scene: "Enchaînés face au mur, ils commentent les ombres. L'un sort, voit le soleil, revient le leur dire. On le prend pour un fou. Il avait pourtant une très belle photo.",
+    origine: "Au livre VII de La République. Platon y fait parler Socrate. C'est l'image de l'éducation : apprendre fait d'abord mal aux yeux.",
+  },
+  "Étiologie": {
+    scene: "« J'ai mal à la tête. » L'étiologie fut vite établie : elle se prénommait Rosé, et il en restait un fond.",
+    origine: "Du grec aitia, « cause », et logos, « discours ». À ne pas confondre avec l'éthologie, qui étudie le comportement des animaux.",
+  },
+  "Iatrogène": {
+    scene: "Le sirop contre la toux donnait des vertiges. Il prit un cachet contre les vertiges, qui le fit tousser. L'affaire devenait iatrogène.",
+    origine: "Du grec iatros, « médecin », comme pédiatre et psychiatre, et de -gène, « qui produit ». Le nom est iatrogénie.",
+  },
+  "Asymptote": {
+    scene: "Il se rapprochait du ménage comme d'une asymptote : chaque samedi un peu plus près, et jamais dedans.",
+    origine: "Du grec asumptôtos, « qui ne tombe pas ensemble ». C'est la plus belle histoire d'amour impossible du programme de maths.",
+  },
+  "Dérivée": {
+    scene: "La position, c'est où l'on est. Sa dérivée, c'est à quelle vitesse on file. Le gendarme, lui, ne s'intéresse qu'à la dérivée.",
+    origine: "Du latin derivare, « détourner un cours d'eau », de rivus, « ruisseau ». Une fonction coule d'une autre.",
+  },
+  "Intégrale": {
+    scene: "L'aire sous la courbe se calcule par une intégrale. Celle de Brassens s'écoute, et l'on obtient aussi un dimanche entier.",
+    origine: "Du latin integer, « entier ». Le signe ∫ est un S étiré, pour summa : Leibniz a tiré sur la somme.",
+  },
+  "Parentèle": {
+    scene: "Au mariage, toute la parentèle était là. Un inconnu embrassa quarante personnes. Il s'était trompé de salle, mais personne n'osa vérifier.",
+    origine: "Du latin parentela, de parens, « parent ». À ne pas confondre avec la patientèle du médecin, même si l'on y tousse autant.",
+  },
+  "Souverain pontife": {
+    scene: "Le souverain pontife salua la foule. Au premier rang, une petite fille lui répondit, et lui demanda où était sa voiture en verre.",
+    origine: "Du latin pontifex, peut-être « faiseur de ponts » : un titre des prêtres de Rome, bien avant le christianisme.",
+  },
+  "Zeptoseconde": {
+    scene: "« Qui veut du gâteau ? » La réponse mit une zeptoseconde. La lumière, pendant ce temps, n'avait même pas traversé un atome.",
+    origine: "Le préfixe zepto- vaut dix puissance moins vingt et un. Il rappelle sept, car c'est mille à la puissance moins sept.",
+  },
+  "Convier": {
+    scene: "Il convia douze amis et acheta six chaises. On vit tout de suite qui était venu pour lui, et qui pour s'asseoir.",
+    origine: "D'un latin populaire convitare, proche de convivium, « repas ». Les convives sont donc ceux qu'on convie, l'oreille avait raison.",
+  },
+  "Pinte": {
+    scene: "« Une pinte », dit-il. On lui annonça le prix. Il demanda si le verre était compris.",
+    origine: "Peut-être d'un mot latin pour « peinte » : la mesure était marquée d'un trait. En France, le demi, lui, ne fait qu'un quart de litre.",
+  },
+  "Ristourne": {
+    scene: "« Pour vous, une petite ristourne. » Il avait d'abord monté le prix. La ristourne redescendait seulement prendre l'air.",
+    origine: "De l'italien ristorno, un terme d'assurance maritime : l'argent retourne d'où il vient, au moins en partie.",
+  },
+  "Nécessiteux": {
+    scene: "La quête pour les nécessiteux rapporta huit euros et un bouton. Le bouton revenait chaque année.",
+    origine: "Du latin necessitas, « nécessité ». Nécessiteux se dit des personnes ; une pause, elle, est seulement nécessaire.",
+  },
+  "Procuration": {
+    scene: "Il vivait par procuration : sa sœur voyageait, il regardait les photos et prenait les coups de soleil.",
+    origine: "Du latin procurare, « s'occuper de pour un autre », comme procureur. On vote par procuration, on ne digère jamais ainsi.",
+  },
+  "Procréation": {
+    scene: "Au mot « procréation », la classe entière étudia le plafond. Seul le poisson rouge continua, dans son bocal, à regarder la prof.",
+    origine: "Du latin procreare, « engendrer ». On parle de procréation médicalement assistée, ou PMA. La « procuration assistée » reste à inventer.",
+  },
+  "Embrayage": {
+    scene: "Première leçon : il lâcha l'embrayage d'un coup. La voiture bondit, cala, et le moniteur demanda une minute de silence.",
+    origine: "D'embrayer, de braie, une pièce mobile des moulins à vent. En conversation aussi, on embraye, et l'on cale.",
+  },
+  "Patiner": {
+    scene: "Les roues patinaient dans la boue, la discussion aussi. On mit une planche sous les roues.",
+    origine: "De patin, de la famille de patte. La patine des vieux meubles vient d'un autre mot, italien celui-là.",
+  },
+  "Consonne": {
+    scene: "Enrhumé, il perdait ses consonnes une à une. À la fin de la phrase, il ne servait plus qu'un velouté de voyelles.",
+    origine: "Du latin consonare, « sonner avec » : elle a besoin d'une voyelle à ses côtés. C'est une grande timide.",
+  },
+  "Analogie": {
+    scene: "« L'électricité, c'est comme l'eau dans un tuyau. » L'analogie est belle, à condition de ne pas passer la serpillière.",
+    origine: "Du grec analogia, « proportion ». Toute analogie roule bien au début ; il faut seulement savoir à quel moment descendre.",
+  },
 };
