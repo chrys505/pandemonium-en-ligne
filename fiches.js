@@ -18603,4 +18603,93 @@ const fiches = {
     scene: "« L'électricité, c'est comme l'eau dans un tuyau. » L'analogie est belle, à condition de ne pas passer la serpillière.",
     origine: "Du grec analogia, « proportion ». Toute analogie roule bien au début ; il faut seulement savoir à quel moment descendre.",
   },
+  // Série 57 : note du 2026-12-30 (Stendhal, Hugo ; complément)
+  "Âpre": {
+    scene: "La négociation fut âpre : elle voulait la fenêtre, lui aussi. Le train, pendant ce temps, était parti.",
+    origine: "Du latin asper, « rugueux », comme aspérité et exaspérer. L'accent circonflexe garde la place du s.",
+  },
+  "Savoir-faire": {
+    scene: "La grand-mère mesurait la farine à l'œil. Son savoir-faire tenait dans une phrase : « Tu verras bien. »",
+    origine: "Deux verbes devenus un nom, qui ne prend jamais de s. Le savoir-vivre habite à côté, et lui prête du sucre.",
+  },
+  "Manouvrier": {
+    scene: "Chez Stendhal, bien des séminaristes ont été manouvriers avant d'être latinistes. Ils regardent le dîner avec une foi intacte.",
+    origine: "Du latin manus, « main », et operarius, « ouvrier ». Manœuvre est de la même équipe.",
+  },
+  "Influer sur": {
+    scene: "La lune influe sur les marées. Sur le voisin du dessus, on cherche encore.",
+    origine: "Du latin influere, « couler dans » : on croyait qu'un fluide coulait des astres. On influe sur, mais on influence quelqu'un.",
+  },
+  "Routinier": {
+    scene: "Très routinier, il commandait toujours le même plat. Le jour où la carte changea, il demanda des nouvelles de la famille.",
+    origine: "De routine, petite route : le chemin que les pieds connaissent mieux que la tête. Hugo raille la « théorie routinière » de l'exemple.",
+  },
+  "Pitoyable": {
+    scene: "Son excuse était pitoyable : un chien avait mangé le devoir. Il avait un poisson.",
+    origine: "De pitié. Impitoyable a gardé le vieux sens : c'est celui qui n'a pas de pitié, non celui qui n'en fait pas.",
+  },
+  "Bagne": {
+    scene: "« Ce bureau, c'est le bagne », soupira-t-il devant la machine à café. Jean Valjean, dix-neuf ans de Toulon, n'a pas commenté.",
+    origine: "De l'italien bagno, « bain » : des prisonniers auraient été enfermés dans un ancien établissement de bains.",
+  },
+  "Rauque": {
+    scene: "Au lendemain du karaoké, il commanda un café d'une voix rauque. Le serveur, qui y était aussi, répondit par gestes.",
+    origine: "Du latin raucus, « enroué », comme s'enrouer. Chez Hugo, ce sont les verrous qui s'éveillent enroués.",
+  },
+  "Entrevoir": {
+    scene: "Il entrevit la solution. Puis quelqu'un parla du déjeuner, et la solution s'éloigna par politesse.",
+    origine: "D'entre et voir : voir entre deux portes. Une entrevue est pourtant un rendez-vous où l'on se voit en entier.",
+  },
+  "Corridor": {
+    scene: "L'hôtel avait un corridor si long que le petit déjeuner y arrivait à l'heure du goûter.",
+    origine: "De l'italien corridore, de correre, « courir ». C'est justement ce qu'on interdit d'y faire.",
+  },
+  "Cloison": {
+    scene: "À travers la cloison, il suivait la série des voisins. Quand ils partirent en vacances, il perdit le fil de l'intrigue.",
+    origine: "Du latin clausus, « fermé », comme clore et cloître. Cloisonner, c'est empêcher les idées d'aller voir les voisines.",
+  },
+  "Toge": {
+    scene: "Pour la soirée romaine, il vint drapé dans une toge à petites fleurs. Le lit, chez lui, était nu.",
+    origine: "Du latin toga, de tegere, « couvrir », comme toit et protéger. Chez Hugo, les toges rouges évoquent déjà le sang.",
+  },
+  "En fer à cheval": {
+    scene: "On disposa les tables en fer à cheval. Tout le monde se voyait, ce qui gâcha plusieurs siestes.",
+    origine: "Le fer porte bonheur, dit-on, pointes en haut. Dans une cour d'assises, la même forme rassure beaucoup moins.",
+  },
+  "Mauvais sujet": {
+    scene: "« C'est un mauvais sujet », dit la tante. Toutes les cousines demandèrent où il habitait.",
+    origine: "Le sujet était celui du roi, soumis à son pouvoir. Le mauvais ne se soumettait pas. À l'examen, l'expression garde tout son sens.",
+  },
+  "Par-delà": {
+    scene: "Par-delà les toits, on voyait la mer. Il fallait monter sur la baignoire, et l'annonce ne le disait pas.",
+    origine: "De par et delà, unis d'un trait. Nietzsche a mis l'expression en titre : Par-delà bien et mal.",
+  },
+  "Indisposition": {
+    scene: "Une indisposition l'empêcha de venir au déménagement. Elle se dissipa vers dix-neuf heures, avec l'arrivée des pizzas.",
+    origine: "Du latin disponere, « mettre en ordre » : le corps est un peu dérangé. Le théâtre l'annonce au micro, et l'on tremble pour la soprano.",
+  },
+  "À loisir": {
+    scene: "Coincé dans l'ascenseur, il put étudier à loisir la notice de sécurité. Il la récite encore à Noël.",
+    origine: "De l'ancien verbe loisir, « être permis », du latin licere, comme licence. Le loisir est donc une permission.",
+  },
+  "Décent": {
+    scene: "« Tu es décent ? » cria-t-elle derrière la porte. Il réfléchit un peu trop longtemps.",
+    origine: "Du latin decere, « convenir ». Hugo accuse les beaux discours de rendre la guillotine décente.",
+  },
+  "Écroulement": {
+    scene: "Il retira la conserve du bas. L'écroulement dura quatre secondes, et sa honte jusqu'à la caisse.",
+    origine: "De crouler, avec é- pour la chute. Chez Hugo, c'est « l'écroulement du passé » : roi, prêtre, bourreau, pierre après pierre.",
+  },
+  "Confesseur": {
+    scene: "Son coiffeur savait tout. C'était un confesseur avec des ciseaux, et l'on repartait absous sur les côtés.",
+    origine: "Du latin confiteri, « avouer ». Chez Stendhal, le choix du confesseur est un piège : Julien prend le mauvais camp.",
+  },
+  "Bravoure": {
+    scene: "Avec bravoure, il goûta le plat de son beau-frère. On cita son nom au dessert.",
+    origine: "De l'italien bravura, de bravo, « courageux ». Au théâtre, le morceau de bravoure est celui où l'on attend l'artiste, bras croisés.",
+  },
+  "Corpus debile": {
+    scene: "Chez Stendhal, Julien s'évanouit, et l'abbé Pirard conclut : « Corpus debile. » À la salle de sport, le coach l'a dit en français, et plus fort.",
+    origine: "Le latin debilis veut dire « faible ». Débile a longtemps gardé ce sens, avant de monter du corps à la tête.",
+  },
 };
