@@ -19069,4 +19069,365 @@ const fiches = {
     scene: "Le discours du témoin les émut tous. Il s'était trompé de prénom, mais avec une telle sincérité.",
     origine: "Du latin emovere, « mettre en mouvement ». Il s'émeut, ils s'émeuvent : l'émotion bouscule jusqu'à la conjugaison.",
   },
+  // Série 59 : note du 2026-12-31 (Hugo, Stendhal ; expressions)
+  "Les chiens aboient, la caravane passe": {
+    scene: "« Ton chapeau est ridicule », lança la rue entière. Il passa. Le chapeau, lui, s'envola au carrefour.",
+    origine: "Proverbe venu d'Orient, connu en arabe et en turc. La caravane est ici une file de chameaux, pas celle du camping des Flots bleus.",
+  },
+  "En son sein": {
+    scene: "La chorale comptait en son sein un seul homme qui chantait juste. Il a fini par partir, pour l'harmonie.",
+    origine: "Du latin sinus, « pli, creux », celui de la toge où l'on tenait un enfant ou une bourse. Le sinus des mathématiques est son cousin.",
+  },
+  "À l'article de la mort": {
+    scene: "Il avait trente-sept huit. Il se déclara à l'article de la mort, et demanda du bouillon.",
+    origine: "Du latin in articulo mortis. L'articulus est une petite jointure, un moment précis : la charnière entre deux mondes.",
+  },
+  "En deux temps, trois mouvements": {
+    scene: "« C'est monté en deux temps, trois mouvements », dit-il de l'armoire. Au quatrième mouvement, elle se démonta.",
+    origine: "Vient des exercices militaires, où l'on maniait le fusil par temps et mouvements comptés.",
+  },
+  "Congruence": {
+    scene: "Il donnait une conférence sur le silence. Par congruence, il aurait dû s'arrêter à « bonjour ».",
+    origine: "Du latin congruere, « s'accorder ». L'incongru, lui, ne s'accorde avec rien. Le psychologue Carl Rogers en a fait un mot clef.",
+  },
+  "Balbutiements": {
+    scene: "Aux balbutiements de l'aviation, on volait douze secondes. Le discours d'inauguration, lui, a toujours duré une heure.",
+    origine: "Du latin balbus, « bègue ». Une science en est « à ses balbutiements » : elle a trouvé le mot, pas encore la phrase.",
+  },
+  "Agréger": {
+    scene: "Sous le canapé, la poussière s'était agrégée. On lui a donné un prénom.",
+    origine: "Du latin grex, « troupeau », comme grégaire et congrégation. L'agrégé a rejoint le troupeau des professeurs, sur concours.",
+  },
+  "Gravé dans le marbre": {
+    scene: "« La date est gravée dans le marbre », dit-il de la réunion. Elle a été déplacée quatre fois. C'était du marbre à roulettes.",
+    origine: "Les Romains gravaient leurs lois. On dit aussi gravé dans le roc. Surtout à la négative : ce n'est pas gravé dans le marbre.",
+  },
+  "Immunisé": {
+    scene: "Après trente ans de réunions, il était immunisé. On pouvait dire « synergie » devant lui, sans rougeur ni fièvre.",
+    origine: "Du latin immunis, « exempté de charge », de munus, « fonction, impôt ». Avant le microbe, on échappait au percepteur.",
+  },
+  "Logistique": {
+    scene: "Trois enfants, deux vélos, une voiture, un chat : partir pour le week-end relevait de la logistique militaire. On a oublié le chat, qui avait tout prévu.",
+    origine: "Du grec logistikos, « relatif au calcul ». L'armée en a fait l'art de déplacer et de nourrir les troupes.",
+  },
+  "Losange": {
+    scene: "Chez Hugo, le soleil dessine par terre les losanges des fenêtres, dans la salle où l'on juge un homme. La lumière n'est au courant de rien.",
+    origine: "Origine incertaine, peut-être gauloise, d'un mot pour « dalle ». Un carré est un losange ; l'inverse demande des preuves.",
+  },
+  "Assesseur": {
+    scene: "Au bureau de vote, l'assesseur dit « a voté » huit cents fois. Le soir, sa femme lui passa le sel. « A voté », dit-il.",
+    origine: "Du latin assidere, « être assis auprès », comme assidu. Son travail commence par une chaise.",
+  },
+  "Se faire jour": {
+    scene: "Un doute se fit jour : si c'était lui le conducteur, qui était au volant ? Il se rappela que c'était un train.",
+    origine: "Le jour est ici la lumière, ou l'ouverture qui la laisse passer. La vérité creuse son trou, et sort la tête.",
+  },
+  "Se ruer": {
+    scene: "Le buffet ouvrit. On se rua. Un philosophe, resté en arrière, eut les olives.",
+    origine: "Du latin ruere, « tomber, s'écrouler ». La ruée vers l'or a gardé l'élan, et la ruade du cheval, la secousse.",
+  },
+  "Fracas": {
+    scene: "Il voulut quitter la cuisine sans bruit, avec la pile d'assiettes. La porte s'ouvrit dans l'autre sens, et le fracas fit le reste.",
+    origine: "De l'italien fracassare, « briser ». Perte et fracas vont ensemble quand on met quelqu'un dehors.",
+  },
+  "Préjuger": {
+    scene: "Sans préjuger de la qualité du plat, il posa discrètement une pizza dans le four.",
+    origine: "Du latin prae, « avant », et judicare, « juger ». Le préjugé est un verdict rendu pendant que les témoins se garent.",
+  },
+  "Galérien": {
+    scene: "« Une vie de galérien », soupira-t-il en pédalant sur la barque en forme de cygne. Elle barrait, en mangeant une glace.",
+    origine: "De galère, du grec byzantin galea. Les galères du roi ont disparu au dix-huitième siècle, la galère du lundi rame toujours.",
+  },
+  "Garde-chiourme": {
+    scene: "À la piscine, le garde-chiourme siffla. Soixante enfants cessèrent de courir, et un monsieur cessa de respirer.",
+    origine: "La chiourme était la troupe des rameurs, d'un mot italien venu du grec keleusma, le chant qui donnait la cadence.",
+  },
+  "Se pourvoir en cassation": {
+    scene: "Privé de dessert, il annonça qu'il se pourvoyait en cassation. Grand-mère siégea aussitôt, et cassa le jugement avec une cuillère.",
+    origine: "Casser, c'est annuler. La Cour ne rejuge pas les faits, elle vérifie le droit. Chez Hugo, l'attente du pourvoi dure six semaines : c'est tout le livre.",
+  },
+  "Aumônier": {
+    scene: "Chez Hugo, l'aumônier récite sa consolation comme une leçon. Il a vu tant de condamnés que celui-ci ressemble au suivant.",
+    origine: "D'aumône : il distribuait les dons d'un grand seigneur. L'aumônière, elle, est une bourse, ou une crêpe nouée.",
+  },
+  "Rouscailler bigorne": {
+    scene: "À Bicêtre, on apprend au condamné à « rouscailler bigorne ». On lui a pris ses mots, il hérite de ceux des autres.",
+    origine: "Dans la langue des voleurs, bigorne désigne l'argot même. Rouscailler a survécu : il veut dire « râler », et se pratique sans dictionnaire.",
+  },
+  "Raisiné": {
+    scene: "« Il y a du raisiné sur le trimar », cite Hugo : du sang sur le chemin. On ne regarde plus la tartine de la même façon.",
+    origine: "De raisin, pour la couleur. L'argot cuisine avec ce qu'il a, et la métaphore tache.",
+  },
+  "Trimar": {
+    scene: "Sur le trimar, il usa trois paires de souliers et une seule chanson.",
+    origine: "Peut-être de la famille de trimer, qui a voulu dire « marcher beaucoup ». Le trimardeur allait d'un travail à l'autre, avec son baluchon.",
+  },
+  "Cachemire": {
+    scene: "Son pull en cachemire passa à soixante degrés. Il va très bien au cochon d'Inde.",
+    origine: "Du nom du Cachemire, région de l'Himalaya. En argot de Bicêtre, un « cachemire d'osier » est une hotte de chiffonnier : même la misère a ses élégances.",
+  },
+  "Chiffonnier": {
+    scene: "Ils se battirent comme des chiffonniers pour un chiffonnier. Il manquait un tiroir. C'est elle qui l'avait.",
+    origine: "De chiffon. Avec leur hotte et leur crochet, ils fouillaient les tas la nuit, et vendaient les chiffons pour en faire du papier.",
+  },
+  "Poudreux": {
+    scene: "Hugo compare l'argot à une liasse de haillons poudreux qu'on vous secouerait au visage. On tousse, puis on écoute.",
+    origine: "De poudre, du latin pulvis, « poussière ». La poudreuse des skieurs est de la même famille, mieux logée.",
+  },
+  "Liasse": {
+    scene: "Il sortit une liasse. On fit silence. C'étaient des bons de réduction.",
+    origine: "De lier. Une feuille seule n'est rien, une liasse vous fait appeler monsieur.",
+  },
+  "Monotone": {
+    scene: "Pour l'endormir, elle lui lut la notice du lave-vaisselle d'une voix monotone. Au chapitre du sel, il pleurait d'ennui, mais ne dormait pas.",
+    origine: "Du grec monos, « seul », et tonos, « ton ». Verlaine en a fait un automne : « D'une langueur monotone ».",
+  },
+  "Autopsie": {
+    scene: "On fit l'autopsie du réveillon. Cause de la défaillance : la deuxième bûche. L'heure exacte reste discutée.",
+    origine: "Du grec autos, « soi-même », et opsis, « vue » : voir de ses propres yeux. Chez Hugo, le condamné tente une « autopsie intellectuelle » : la sienne, de son vivant.",
+  },
+  "Passe-droit": {
+    scene: "Il obtint par passe-droit une table près de la fenêtre. Elle donnait sur les poubelles : le règlement avait ses raisons.",
+    origine: "Au dix-septième siècle, on passait par-dessus le droit d'un autre. Au pluriel : des passe-droits.",
+  },
+  "Substitut": {
+    scene: "Le substitut requit, brillamment. Le café de la buvette, substitut lui aussi, fut moins convaincant.",
+    origine: "Du latin substituere, « mettre à la place ». La chicorée fait le même métier que lui, sans la robe.",
+  },
+  "Cabanon": {
+    scene: "À Marseille, on va au cabanon le dimanche, pour l'anisette. À Bicêtre, on y entrait aussi, mais on n'emportait pas les boules.",
+    origine: "De cabane, du provençal cabana. « Bon pour le cabanon » voulait dire « fou à enfermer ».",
+  },
+  "Minute": {
+    scene: "« Une minute », dit le notaire. Il parlait du document : l'attente dura jusqu'au jeudi.",
+    origine: "Du latin minutus, « petit » : l'original était écrit en petites lettres, la copie en grosses. C'est la grosse qu'on payait, à la page.",
+  },
+  "Chaufferette": {
+    scene: "Chez Hugo, une vieille mère ne demande plus qu'un peu de cendre chaude dans sa chaufferette. Le condamné lui a tout pris d'autre.",
+    origine: "De chauffer, avec un double diminutif : une petite chose, pour une petite chaleur.",
+  },
+  "Coutil": {
+    scene: "Il acheta un pantalon de coutil, solide comme une tente. À la plage, deux enfants voulurent y entrer.",
+    origine: "De couette, l'ancien nom du lit de plumes. Le l final ne se prononce pas : on dit « couti ».",
+  },
+  "Obscène": {
+    scene: "Le perroquet du pharmacien chantait un couplet obscène, avec une diction parfaite. La clientèle venait de loin.",
+    origine: "Du latin obscenus, « de mauvais augure », puis « indécent ». On l'a rapproché de la scène, ce qu'on n'y montre pas : l'idée est belle, sans preuve.",
+  },
+  "Ne pas désemplir": {
+    scene: "Le café ne désemplissait pas. C'était le seul chauffé de la rue, et le patron croyait à son talent.",
+    origine: "De dés- et emplir. Le verbe ne vit guère qu'à la négative : personne ne dit qu'un café désemplit, surtout pas le patron.",
+  },
+  "Visionnaire": {
+    scene: "En 1998, visionnaire, il prédit la mort du téléphone. Il a aussi prédit le retour du pantalon à pinces, avec raison, deux fois.",
+    origine: "De vision, du latin videre, « voir ». Jadis on s'en moquait, aujourd'hui on l'invite sur scène avec un micro à l'oreille.",
+  },
+  "Tintement": {
+    scene: "Au tintement de la cuillère sur le verre, tous se turent. L'oncle voulait seulement mélanger son sucre. Il dut faire un discours.",
+    origine: "De tinter, du latin tinnire. À ne pas confondre avec teinter : l'un sonne, l'autre colore.",
+  },
+  "Éponyme": {
+    scene: "Macbeth est le héros éponyme de Macbeth. Chez Dupont et Fils, seul le père est éponyme, et le fils y pense tous les matins.",
+    origine: "Du grec epônumos, de epi, « sur », et onoma, « nom ». L'éponyme donne le nom, il ne le reçoit pas : l'erreur inverse est courante.",
+  },
+  "Trousseau": {
+    scene: "Elle entra en ménage avec un trousseau de douze draps. Le gardien entra avec le sien, et pesait le même poids.",
+    origine: "De trousse, « paquet », de trousser. On y attache ce qui ferme, ou ce qu'on borde.",
+  },
+  "Bonne fortune": {
+    scene: "Il parlait de ses bonnes fortunes avec mystère. La dernière était un billet de dix euros dans une poche d'hiver.",
+    origine: "Du latin fortuna, « le sort ». Chez Hugo, le ferrage des forçats passe pour une bonne fortune : à Bicêtre, on se distrait de peu.",
+  },
+  "S'agglutiner": {
+    scene: "Les passagers s'agglutinèrent à la porte une heure avant l'embarquement. L'avion attendit, assis.",
+    origine: "Du latin gluten, « colle », le même que celui du pain. Le riz trop cuit pratique aussi.",
+  },
+  "Levant": {
+    scene: "La chambre regardait le levant. À cinq heures quarante, le soleil entrait sans frapper, et trouvait quelqu'un sous l'oreiller.",
+    origine: "De lever. En face, le couchant ou le ponant. Le levain porte la même idée : la pâte se lève.",
+  },
+  "Flamboyer": {
+    scene: "Ses yeux flamboyèrent : quelqu'un avait touché au thermostat.",
+    origine: "De flambe, forme ancienne de flamme. Le gothique flamboyant a des fenêtres en forme de flammes, et de très hauts frais de chauffage.",
+  },
+  "Trapu": {
+    scene: "Un petit homme trapu porta seul le réfrigérateur. Les trois grands lui tinrent la porte.",
+    origine: "D'un ancien mot trape, « ramassé », d'origine obscure. Au lycée, un exercice trapu vous barre aussi le couloir.",
+  },
+  "Carcan": {
+    scene: "Il dénonçait le carcan des conventions, en cravate. On lui fit remarquer le nœud.",
+    origine: "Du latin médiéval carcannum, d'origine obscure. On exposait le condamné attaché au poteau par le cou, sur la place.",
+  },
+  "À point nommé": {
+    scene: "La sonnette retentit à point nommé : elle venait de demander ce qu'il pensait de sa coiffure. C'était pour les calendriers. Il en prit six.",
+    origine: "Nommé veut dire « fixé, désigné » : à l'endroit et à l'heure dits. Le hasard, parfois, prend rendez-vous.",
+  },
+  "Sayon": {
+    scene: "Chez Hugo, les forçats posent leurs sayons sur le pavé mouillé pour changer d'habit. Il pleut justement.",
+    origine: "De saie, le manteau des Gaulois, du latin sagum. Les Romains s'en moquèrent, puis l'adoptèrent : il faisait froid.",
+  },
+  "Charnière": {
+    scene: "L'année fut charnière : il changea de métier, de ville, et enfin la charnière du placard.",
+    origine: "De l'ancien charne, du latin cardo, « gond », comme cardinal : les points autour desquels tout tourne.",
+  },
+  "Enclume": {
+    scene: "Entre sa mère et sa femme, il se sentait entre le marteau et l'enclume. Elles s'entendaient très bien : c'était lui, le fer.",
+    origine: "Du latin incudo. Vous en avez une dans chaque oreille : c'est un osselet, à côté du marteau. Dans les dessins animés, elle tombe.",
+  },
+  "River": {
+    scene: "Le regard rivé à l'écran, il répondit « oui » à trois questions. Ils ont maintenant un cheval.",
+    origine: "De rive, « bord » : on rabat le bord du clou. River son clou à quelqu'un, c'est le faire taire pour de bon.",
+  },
+  "Asséner": {
+    scene: "« C'est comme ça », asséna-t-il. Puis il demanda, plus bas, comment c'était.",
+    origine: "De l'ancien sen, « direction, sens » : bien viser avant de frapper. On écrit aussi assener.",
+  },
+  "Récalcitrant": {
+    scene: "Devant la baignoire, le chien se montra récalcitrant. À la fin, deux personnes étaient propres.",
+    origine: "Du latin recalcitrare, « ruer », de calx, « talon ». C'est la mule qui parle, avec le pied.",
+  },
+  "Plaintif": {
+    scene: "D'une voix plaintive, il demanda s'il restait du gâteau. La réponse eut des miettes au coin des lèvres.",
+    origine: "De plainte, du latin plangere, « se frapper la poitrine ». Les Anciens se plaignaient avec les mains.",
+  },
+  "Pain bis": {
+    scene: "Jadis, le riche voulait du pain blanc, et laissait le pain bis au forçat. Il le paie maintenant six euros, tranché, dans un sac en papier.",
+    origine: "Bis veut dire « gris-brun », et se prononce « bi ». La bise, elle, est un vent, ou une joue : aucune n'est comestible.",
+  },
+  "Palpitant": {
+    scene: "Le roman était si palpitant qu'il manqua son arrêt, puis le terminus, puis le dîner.",
+    origine: "Du latin palpitare, « s'agiter », de palpare, « tâter ». En argot, le palpitant est le cœur, et il lit aussi des romans.",
+  },
+  "Pathétique": {
+    scene: "Son imitation du phoque était pathétique. Au premier sens, dit sa mère. Au second, dit le jury.",
+    origine: "Du grec pathos, « souffrance, émotion ». Le registre pathétique fait pleurer. Le sens moqueur est venu en partie de l'anglais.",
+  },
+  "Vaciller": {
+    scene: "La flamme vacilla, sa résolution aussi. Il reprit du fromage dans la pénombre.",
+    origine: "Du latin vacillare, « chanceler ». Deux l qui se tiennent l'un à l'autre : on les prononce comme dans ville.",
+  },
+  "Paillasse": {
+    scene: "L'étudiant en chimie dormait sur sa paillasse. Le balai, le matin, trouva la chose normale.",
+    origine: "De paille. Au masculin, le Paillasse est un clown, de l'italien Pagliaccio, vêtu de toile à matelas.",
+  },
+  "Bruire": {
+    scene: "Les feuilles bruissaient, le ruisseau bruissait. Le sachet de chips aussi, et le concert se retourna.",
+    origine: "Peut-être un croisement du latin rugire, « rugir », et de braire. Le lion et l'âne ont donné un murmure.",
+  },
+  "Vétéran": {
+    scene: "Vétéran des goûters d'anniversaire, il portait un casque à vélo et parlait peu. Dix-huit enfants. Un seul trampoline.",
+    origine: "Du latin vetus, « vieux », comme vétuste. Le vétérinaire est de la famille : il soignait les vieilles bêtes de somme.",
+  },
+  "Escouade": {
+    scene: "Une escouade de cousins envahit la cuisine. Le gigot n'eut pas le temps d'appeler.",
+    origine: "De l'italien squadra, « équerre » : la troupe rangée en carré. L'escadron en sort aussi.",
+  },
+  "Fanfaronnade": {
+    scene: "« Moi, l'ours, je l'aurais regardé dans les yeux. » La fanfaronnade cessa au craquement d'une branche. C'était un écureuil, et de profil.",
+    origine: "De l'espagnol fanfarrón, un mot qui fait du bruit avec la bouche. Rodomontade et bravade sont assises à la même table.",
+  },
+  "Cachot": {
+    scene: "« Ma chambre est un cachot », dit l'adolescent. Il avait fermé les volets lui-même, en juin.",
+    origine: "De cacher : on y cachait les prisonniers. Le cachottier vient de là aussi, et garde ses clefs.",
+  },
+  "Caprice": {
+    scene: "Ce fut un caprice : un poncho. Il le porta une fois. Le poncho s'en souvient mieux que lui.",
+    origine: "De l'italien capriccio, d'abord un frisson de cheveux dressés, puis rapproché de capra, « chèvre », pour ses sauts imprévus.",
+  },
+  "La Conciergerie": {
+    scene: "Marie-Antoinette y passa ses dernières semaines. Le condamné de Hugo y passe quelques heures, avant la place de Grève. On y vend maintenant des marque-pages.",
+    origine: "Le concierge était l'officier qui gardait le palais du roi. Celui de l'immeuble a conservé les clefs, et bien plus d'informations.",
+  },
+  "Abattement": {
+    scene: "Devant sa déclaration d'impôts, il tomba dans un profond abattement. Il y avait droit : dix pour cent.",
+    origine: "D'abattre, « faire tomber ». L'arbre, le moral et l'impôt se couchent sous le même verbe.",
+  },
+  "Langoureux": {
+    scene: "Il lui lança un regard langoureux. Elle lui tendit un mouchoir et le numéro d'un allergologue.",
+    origine: "De langueur, du latin languere, « être faible ». Le slow est sa danse officielle.",
+  },
+  "Coquin": {
+    scene: "« Petit coquin », dit la marraine. Au dix-septième siècle, on l'aurait mené en prison. On lui donna une madeleine.",
+    origine: "Origine obscure ; le mot désignait un gueux. Il s'est adouci avec l'âge, comme beaucoup de coquins.",
+  },
+  "De mauvais ton": {
+    scene: "Il est de mauvais ton de compter les parts à voix haute. Il les compta donc sur ses doigts, sous la nappe.",
+    origine: "Le ton est celui de la conversation : la bonne société a son diapason. De bon ton chante juste, et s'ennuie un peu.",
+  },
+  "Conscription": {
+    scene: "Le jour du déménagement, il décréta la conscription des cousins. Trois se découvrirent un mal de dos.",
+    origine: "Du latin conscribere, « inscrire sur une liste ». En 1798, la France en fit une loi. Chez Stendhal, Julien, séminariste, en est exempté.",
+  },
+  "Exempté": {
+    scene: "Exempté de piscine, il passa l'heure à regarder l'eau. Il en est sorti mouillé, on n'a jamais su comment.",
+    origine: "Du latin eximere, « ôter de ». Le p d'exempt se tait, celui d'exemption se réveille.",
+  },
+  "À l'insu de": {
+    scene: "À l'insu de sa femme, il acheta un accordéon. Le secret tint jusqu'à la première note.",
+    origine: "De in- et su, participe de savoir. « À l'insu de mon plein gré » est né des Guignols, à propos d'un coureur cycliste.",
+  },
+  "S'enferrer": {
+    scene: "« J'étais chez Paul. — Paul est ici. — L'autre Paul. » Il s'enferra jusqu'au troisième Paul.",
+    origine: "De fer : se jeter soi-même sur l'épée de l'adversaire. Chez Stendhal, l'examinateur laisse Julien s'enferrer dans Horace, et sourit.",
+  },
+  "Stratagème": {
+    scene: "Le stratagème était parfait : pleurer avant d'avouer. Sa mère, inventrice du procédé, applaudit.",
+    origine: "Du grec stratêgêma, « ruse de guerre », de stratêgos, « général ». Un seul m au milieu, malgré les tentations.",
+  },
+  "Portemanteau": {
+    scene: "Dans le noir, il salua le portemanteau, puis lui céda le passage.",
+    origine: "Il portait le manteau du voyageur. Chez Stendhal, Julien part avec un portemanteau : c'est une valise, il ne traverse pas la France avec une patère. L'anglais a gardé ce sens.",
+  },
+  "Platement": {
+    scene: "Il s'excusa platement, au ras du paillasson. On eut du mal à lui ouvrir sans le blesser.",
+    origine: "De plat, du grec platus, « large ». L'excuse se couche ; le style plat aussi, mais il ne s'en excuse pas.",
+  },
+  "Calèche": {
+    scene: "Ils firent le tour de la ville en calèche. Le cheval s'arrêta devant sa boulangerie, et le couple a découvert les chouquettes.",
+    origine: "De l'allemand Kalesche, venu du tchèque. Chez Stendhal, une calèche emporte l'abbé Pirard, et toute la province compte les armoiries.",
+  },
+  "Ce que parler veut dire": {
+    scene: "« Fais comme tu veux », dit-elle. Il savait ce que parler veut dire. Il ne fit rien, et rangea la cuisine.",
+    origine: "Tournure ancienne, qu'on trouve chez Stendhal. Le sociologue Pierre Bourdieu en a fait le titre d'un livre, en 1982.",
+  },
+  "Urbanité": {
+    scene: "Avec une parfaite urbanité, il laissa passer onze personnes à la boulangerie. La douzième eut le dernier croissant.",
+    origine: "Du latin urbs, « ville » : les Romains croyaient la politesse citadine. Les gens de la campagne, trop polis, n'ont pas répondu.",
+  },
+  "Retrancher": {
+    scene: "« Répétez sans rien ajouter ni retrancher. » Il répéta tout, et retrancha seulement la partie qui le concernait.",
+    origine: "De trancher. Le soldat creusait une tranchée et s'y mettait ; le bavard se retranche derrière « le règlement ».",
+  },
+  "Paratonnerre": {
+    scene: "Au dîner, l'oncle servait de paratonnerre : tous les reproches tombaient sur lui. Il se resservait, bien relié à la terre.",
+    origine: "De parer, « protéger de », comme parapluie et parasol. Benjamin Franklin l'inventa au dix-huitième siècle. Il arrête la foudre, et non le tonnerre.",
+  },
+  "Jouer serré": {
+    scene: "Négocier l'heure du coucher demande de jouer serré. L'enfant ouvrit à minuit. On conclut à vingt et une heures, avec une histoire.",
+    origine: "Des jeux et de l'escrime : on garde les cartes contre soi, ou la lame près du corps. Julien se le répète chez Stendhal : « jouons serré ».",
+  },
+  "Solliciter": {
+    scene: "Il sollicita un entretien. On le reçut debout, entre deux portes, et cela compta pour un couloir.",
+    origine: "Du latin sollicitare, « remuer, inquiéter », comme sollicitude. Deux l et un seul t : le demandeur doit rester modeste.",
+  },
+  "Graisser la patte": {
+    scene: "Il graissa la patte du chat avec un peu de thon. Personne, dans la maison, ne sut à quelle heure il était rentré.",
+    origine: "Une main bien graissée laisse tout glisser. L'anglais graisse la paume, l'espagnol la main : la corruption voyage sans accent.",
+  },
+  "Viatique": {
+    scene: "Sa grand-mère lui remit le viatique : vingt euros, deux œufs durs et un avis sur les filles de la ville.",
+    origine: "Du latin viaticum, « provisions de route », de via, « chemin ». Le mot voyage en est la forme usée : il a beaucoup marché.",
+  },
+  "Verrue": {
+    scene: "« Cette tour est une verrue », dit l'architecte. Il habitait au neuvième. De là, on ne la voyait pas.",
+    origine: "Du latin verruca, « hauteur, excroissance ». Hugo voit l'argot comme une verrue sur la langue, puis lui trouve de l'énergie.",
+  },
+  "Façade": {
+    scene: "Façade ravalée, sourire neuf, volets bleus. Derrière, on cherchait toujours l'origine de l'odeur.",
+    origine: "De l'italien facciata, de faccia, « visage ». Hugo prête aux façades de Bicêtre une lèpre : un palais, vu de près, a la peau malade.",
+  },
+  "Bigorne": {
+    scene: "Le bijoutier travaillait sur sa bigorne. Son apprenti apprit le métier en un an, et les gros mots en une semaine.",
+    origine: "Du latin bicornis, « à deux cornes ». Bigorner sa voiture en vient sans doute : le pare-chocs, lui aussi, a rencontré l'enclume.",
+  },
 };
