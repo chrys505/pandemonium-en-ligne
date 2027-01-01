@@ -19430,4 +19430,221 @@ const fiches = {
     scene: "Le bijoutier travaillait sur sa bigorne. Son apprenti apprit le métier en un an, et les gros mots en une semaine.",
     origine: "Du latin bicornis, « à deux cornes ». Bigorner sa voiture en vient sans doute : le pare-chocs, lui aussi, a rencontré l'enclume.",
   },
+  // Série 60 : note du 2027-01-01 (Hugo, Stendhal ; argot)
+  "Coltiger": {
+    scene: "Chez Hugo, une jeune fille chante sous la fenêtre de la prison l'histoire d'un homme « coltigé ». La voix est si fraîche qu'il faut un moment pour entendre les paroles.",
+    origine: "Mot de la langue des voleurs, sans doute parent de colleter, « prendre au collet ». Le col est ce que la police attrape en premier.",
+  },
+  "Railles": {
+    scene: "« V'là les railles ! » Dans la rue, trois joueurs de cartes devinrent soudain trois amis de la nature.",
+    origine: "Mot d'argot d'origine obscure, sans lien sûr avec la raillerie. Les mots pour dire « police » s'usent vite : il faut en changer dès qu'elle les comprend.",
+  },
+  "Lirlonfa malurette": {
+    scene: "Un homme est pris, sa femme supplie, le roi refuse, et entre chaque malheur revient « lirlonfa malurette ». Le refrain n'a rien compris, il danse.",
+    origine: "Dans Le Dernier Jour d'un condamné. Comme tralala ou lonlaire, ces syllabes ne veulent rien dire. C'est ce qui les rend terribles.",
+  },
+  "Abouler": {
+    scene: "« Aboule les frites ! » Le petit frère négocia : deux contre une heure de console.",
+    origine: "De boule : faire rouler vers soi. Chez Hugo, « grand Meudon est aboulé » annonce que la police arrive.",
+  },
+  "Pègre": {
+    scene: "Il portait un imperméable et parlait bas. Le quartier le croyait de la pègre ; il vendait des aspirateurs.",
+    origine: "D'abord peigre ou pègre, « voleur », peut-être d'un mot marseillais. Hugo écrit « un peigre du quartier » : un seul, et déjà tout un milieu.",
+  },
+  "Largue": {
+    scene: "« Va dire à ma largue… » Dans la chanson de Hugo, l'homme arrêté envoie un message à sa femme. Elle ira jusqu'à Versailles, aux pieds du roi.",
+    origine: "Mot de la langue des voleurs, d'origine discutée. Il n'a rien à voir, hélas pour les jeux de mots, avec larguer quelqu'un.",
+  },
+  "Enfourailler": {
+    scene: "En 1829, l'homme enfouraillé était sous les verrous. Dans les films noirs, il a un pistolet sous la veste. Il finit souvent dans l'autre sens du mot.",
+    origine: "De fourrer, « mettre dedans » : on fourre l'homme au cachot, ou l'arme dans l'étui. Défourailler, c'est en sortir.",
+  },
+  "Toquante": {
+    scene: "La toquante du grand-père avançait de dix minutes. Il est arrivé en avance toute sa vie, et s'en est plaint partout.",
+    origine: "De toc, le bruit qu'elle fait. On écrit aussi tocante. Chez Hugo, le voleur la prend avec la bourse.",
+  },
+  "Dabe": {
+    scene: "« Le dabe rentre à six heures. » On cacha le ballon, la vitre et le petit dernier.",
+    origine: "Peut-être du latin dabo, « je donnerai ». Le « grand dabe » de la chanson est le roi, et ce jour-là, il ne donne rien.",
+  },
+  "Faire suer un chêne": {
+    scene: "« J'ai fait suer un chêne », avoue l'homme à sa femme, dans la chanson de Hugo. On a beau déguiser la chose en forêt, elle saigne.",
+    origine: "Le chêne, c'est la victime, grande et solide, et la sueur est son sang. L'argot cache ses crimes dans la nature.",
+  },
+  "Complainte": {
+    scene: "Il chantait sous la douche la complainte du célibataire. Le voisin faisait les chœurs, contre le mur, avec un balai.",
+    origine: "De l'ancien complaindre, « plaindre ensemble ». On en vendait aux carrefours, avec le portrait de l'assassin.",
+  },
+  "Fontange": {
+    scene: "La fontange montait si haut que les dames se baissaient pour passer les portes. Le chapeau de mariage en garde un souvenir.",
+    origine: "D'après la duchesse de Fontanges : décoiffée à la chasse, elle aurait noué ses cheveux d'une jarretière. Le roi applaudit, la cour copia.",
+  },
+  "Caloquet": {
+    scene: "« Par mon caloquet ! » jure le roi dans la chanson des voleurs. Une couronne, vue de Bicêtre, n'est qu'un couvre-chef mal acquis.",
+    origine: "De la famille de calot et de calotte. L'argot décoiffe les rois avec un simple suffixe.",
+  },
+  "Sarrau": {
+    scene: "Le peintre enfila son sarrau, prit la pose et un café. La toile attend encore.",
+    origine: "D'un mot allemand du Moyen Âge désignant un vêtement militaire. Paysans et écoliers l'ont porté après les soldats. Pluriel : des sarraus.",
+  },
+  "Placet": {
+    scene: "Elle glissa un placet sous la porte du bureau : « Plus de feutres. » Il fut examiné en conseil, et refusé en rouge, avec le dernier.",
+    origine: "Mot latin : « il plaît ». C'était la réponse espérée, devenue le nom de la demande. L'optimisme administratif a commencé ainsi.",
+  },
+  "Mitoyen": {
+    scene: "Le mur mitoyen leur appartenait à tous deux. Chacun tenait donc l'autre pour responsable de sa moitié du lierre.",
+    origine: "De l'ancien moiteen, « qui est au milieu », refait d'après mi. Limitrophe se dit des pays, mitoyen des murs, et la dispute est commune.",
+  },
+  "Subordonné": {
+    scene: "Il n'avait qu'un subordonné : la photocopieuse. Elle ne lui obéissait pas non plus.",
+    origine: "Du latin sub, « sous », et ordinare, « ranger ». En grammaire, la subordonnée dépend de la principale, et se plaint avec « parce que ».",
+  },
+  "Bénin": {
+    scene: "« C'est bénin », dit le médecin. Il en fut presque vexé, après trois jours de testament.",
+    origine: "Du latin benignus, « bon de naissance ». Au féminin, on dit bénigne. Chez Hugo, le directeur de la prison a un « sourire bénin », et c'est bien le pire.",
+  },
+  "Stupeur": {
+    scene: "À la stupeur générale, le distributeur rendit la monnaie, puis le café, puis un deuxième café. Personne n'osa bouger.",
+    origine: "Du latin stupere, « rester immobile », comme stupide et stupéfait. Le stupide est donc, d'abord, quelqu'un qui n'en revient pas.",
+  },
+  "Cabriolet": {
+    scene: "Il acheta un cabriolet au premier soleil. Il pleut depuis, et ses voisins lui en veulent un peu.",
+    origine: "De cabriole, « saut de chèvre », car la voiture sautait sur les pavés.",
+  },
+  "Carrosse": {
+    scene: "À minuit, le carrosse redevint citrouille. Le lendemain, la citrouille devint soupe : rien ne se perd dans cette maison.",
+    origine: "De l'italien carrozza, de carro, « char ». Deux r et deux s : il faut bien quatre roues.",
+  },
+  "Carriole": {
+    scene: "Sa carriole toussait à chaque feu rouge. Au vert aussi, mais avec plus de conviction.",
+    origine: "De l'italien carriola ou du provençal, de la famille de char. Le condamné de Hugo y monte au matin, entre un prêtre et un huissier.",
+  },
+  "Tortu": {
+    scene: "Un arbre tortu donnait la meilleure ombre du village. Les droits avaient été coupés depuis longtemps, pour faire des planches.",
+    origine: "Ancien participe de tordre, comme tors. Hugo voit défiler, de la voiture, des ormeaux tortus.",
+  },
+  "Garde nationale": {
+    scene: "Chez Hugo, en route vers l'échafaud, l'huissier demande au condamné son avis sur la garde nationale. Il faut bien meubler.",
+    origine: "Née en juillet 1789, avec La Fayette à sa tête. Le bourgeois y venait avec son uniforme, payé de sa poche, et son parapluie, dit la légende.",
+  },
+  "Milice": {
+    scene: "Une milice de grands-mères surveillait le square. Aucun ballon ne fut perdu en onze ans.",
+    origine: "Du latin militia, « service militaire », comme militaire. En France, le mot reste sombre : la Milice servit l'occupant, de 1943 à 1944.",
+  },
+  "Mettre au fait": {
+    scene: "« Mettez-moi au fait », dit le nouveau. On lui expliqua le café, le badge, et pourquoi il ne fallait jamais dire « Michel » à Michèle.",
+    origine: "Le fait est ici le point précis de l'affaire. Être au fait, c'est y avoir déjà ses habitudes.",
+  },
+  "Garder rancune": {
+    scene: "Il ne lui gardait pas rancune. Il avait seulement noté la date, l'heure, et la couleur de la cravate.",
+    origine: "Du latin rancor, parent de rance : une colère restée trop longtemps au placard. On l'ouvre, et la pièce entière le sait.",
+  },
+  "Tortueux": {
+    scene: "Pour lui emprunter vingt euros, il prit un chemin tortueux : il commença par la météo et passa par l'enfance.",
+    origine: "Du latin tortus, « tordu ». Ne le confondez pas avec la torture, même si la parenté est réelle et le vendeur de cuisines persuasif.",
+  },
+  "Serpenter": {
+    scene: "La file serpentait jusqu'au rayon fromage. On y naquit, on s'y aima, on y perdit un jeton de chariot.",
+    origine: "De serpent, du latin serpere, « ramper ». La route serpente, la rivière aussi. Le serpent, lui, avance.",
+  },
+  "Fourmilière": {
+    scene: "Vue du balcon, la gare était une fourmilière. Une fourmi courait derrière un train avec une valise à roulettes, et l'insultait.",
+    origine: "De fourmi. Hugo compare les rues tortueuses de Paris aux mille chemins d'une fourmilière. Donner un coup de pied dedans, c'est semer l'agitation.",
+  },
+  "Focalisation": {
+    scene: "« Il ne vit pas le râteau. » Focalisation interne jusqu'au choc : ni lui ni nous ne savions. Focalisation externe ensuite : un homme est couché dans l'herbe.",
+    origine: "Du latin focus, « foyer ». Gérard Genette l'a classée en trois : interne, dans une tête ; externe, caméra ; zéro, un narrateur qui sait tout.",
+  },
+  "Procès-verbal": {
+    scene: "Sur son pare-brise, un procès-verbal. Il le lut en entier, et trouva le style un peu sec.",
+    origine: "Verbal, parce que le sergent, souvent illettré, rapportait d'abord de vive voix. On abrège en P.-V., et l'on paie en entier. Pluriel : procès-verbaux.",
+  },
+  "Théologie": {
+    scene: "Trois ans de théologie, et l'abbé butait encore sur une question d'enfant : « Et Dieu, le dimanche, il fait quoi ? »",
+    origine: "Du grec theos, « dieu », et logos, « discours ». Chez Stendhal, Julien en sait bien plus qu'il n'y croit.",
+  },
+  "Latinité": {
+    scene: "Julien, chez Stendhal, passe la soirée à parler de belle latinité avec un évêque. Il pense à une échelle.",
+    origine: "Du latin latinitas. La basse latinité désigne le latin tardif : basse par la date, et un peu par la grammaire.",
+  },
+  "Conscrit": {
+    scene: "Dans certains villages, les conscrits de la même année font la fête tous les dix ans. À quatre-vingts ans, ils sont trois, et le gâteau n'a pas rétréci.",
+    origine: "Du latin conscriptus, « inscrit sur la liste », comme conscription. Un « conscrit réfractaire » a lu la liste, et préféré la forêt.",
+  },
+  "Contrebandier": {
+    scene: "La tante, contrebandière des fromages, franchit la frontière avec un reblochon. Le douanier l'a su avant le train.",
+    origine: "De l'italien contrabbando, « contre le ban », c'est-à-dire contre le décret. Le ban est aussi celui du mariage et de la banlieue.",
+  },
+  "Espagnolette": {
+    scene: "Chez Stendhal, Julien, sur son échelle, voit enfin tourner l'espagnolette. Tout le roman tient dans une poignée.",
+    origine: "Diminutif d'espagnol : elle serait venue d'Espagne. Fenêtre à l'espagnolette : entrouverte, tenue par la poignée, ce qui suffit aux chats.",
+  },
+  "Entrecoupé": {
+    scene: "D'une voix entrecoupée de sanglots, elle raconta la fin du film. Il ne l'avait pas vu. Ce n'est plus la peine.",
+    origine: "D'entre et couper. Les larmes servent de virgules, et le hoquet de point.",
+  },
+  "Avoir de l'empire sur": {
+    scene: "Le chat avait sur lui un grand empire. Il ouvrait la porte, il fermait la porte, il rouvrait la porte.",
+    origine: "Du latin imperium, « commandement ». Un empire sans armée ni frontières : le regard suffit, et la gamelle vide.",
+  },
+  "Délire": {
+    scene: "Au but, la foule fut en délire. Un homme embrassa son patron. Le lundi fut long.",
+    origine: "Du latin delirare, « sortir du sillon », de lira, le sillon du laboureur. Celui qui délire a d'abord raté son champ.",
+  },
+  "Égarement": {
+    scene: "Dans un moment d'égarement, il s'inscrivit à un marathon. L'égarement dura quarante-deux kilomètres.",
+    origine: "D'égarer, « perdre de vue ». Crébillon fils a écrit Les Égarements du cœur et de l'esprit : deux voyageurs, et pas une carte.",
+  },
+  "Liaison": {
+    scene: "Leur liaison était secrète. Celle de « les-z-amis », non : il la faisait si fort que tout le restaurant se retourna.",
+    origine: "Du latin ligare, « lier ». Laclos en a fait des Liaisons dangereuses. En cuisine, la liaison épaissit la sauce : c'est la même chose.",
+  },
+  "Déjouer": {
+    scene: "Pour déjouer les soupçons, il laissa une seule part de gâteau. Elle savait compter depuis le CP.",
+    origine: "De jouer, avec dé- qui défait : on démonte le jeu de l'autre. Le stratège joue, sa mère déjoue.",
+  },
+  "Rechute": {
+    scene: "Douze jours sans sucre. La rechute eut lieu un mardi, debout, devant le placard, avec une cuillère.",
+    origine: "De chute, de choir, « tomber ». Retomber amoureux de la même personne se soigne mal, et Stendhal en fait tout un chapitre.",
+  },
+  "Piqué": {
+    scene: "Piqué, il répondit qu'il n'était pas piqué. La voix monta d'une octave sur le deuxième.",
+    origine: "De piquer. Le vin piqué tourne au vinaigre, l'homme piqué aussi. Le piqué des vers, quand on le nie, est excellent.",
+  },
+  "Enjouement": {
+    scene: "Avec enjouement, la dentiste annonça que ce serait long. Il admira l'enjouement, et pas le reste.",
+    origine: "D'enjoué, de jeu. L'enjeu est tout près : l'un s'amuse de la partie, l'autre a peur de la perdre.",
+  },
+  "Conjugal": {
+    scene: "Le devoir conjugal, ce soir-là, consistait à descendre les poubelles. Il invoqua une migraine.",
+    origine: "Du latin conjux, « époux », de jugum, « joug » : deux bœufs attelés côte à côte. Conjuguer a la même racine, et plus d'irrégularités.",
+  },
+  "Champêtre": {
+    scene: "Un mariage champêtre : des bottes de foin, des guirlandes, une vache. La vache n'était pas prévue, elle est sur toutes les photos.",
+    origine: "Du latin campester, de campus, « champ », comme campagne et camper. Le garde champêtre, tambour au côté, annonçait les nouvelles du village.",
+  },
+  "Horace": {
+    scene: "« Carpe diem », disait Horace. On l'a tatoué sur des millions de bras qui avaient, ce jour-là, pris un jour de congé.",
+    origine: "Né en 65 avant notre ère, fils d'un esclave affranchi. Il rêvait de campagne : « Ô campagne, quand te reverrai-je ? », que Stendhal place en tête d'un chapitre.",
+  },
+  "Virgile": {
+    scene: "Il mit onze ans à écrire L'Énéide, puis demanda qu'on la brûle : il y manquait quelques vers finis. L'empereur refusa. Tous les perfectionnistes ont besoin d'un empereur.",
+    origine: "Né près de Mantoue en 70 avant notre ère. Dante le choisit comme guide aux enfers : on n'y descend pas avec n'importe qui.",
+  },
+  "Satyre": {
+    scene: "Dans la dissertation, le « satyre de Voltaire » avait des sabots. Le professeur dessina dans la marge une paire de cornes, et mit onze.",
+    origine: "Du grec saturos, compagnon de Dionysos. Avec un i, la satire se moque ; avec un y, le satyre poursuit les nymphes. Le y a deux cornes, c'est un bon repère.",
+  },
+  "Astuce": {
+    scene: "L'astuce : mettre l'oignon au congélateur avant de le couper. Il pleura quand même, en cherchant où il l'avait mis.",
+    origine: "Du latin astutia, peut-être de astu, « la ville » en grec : les citadins se croyaient plus malins. Les paysans leur vendaient les oignons.",
+  },
+  "Flairer": {
+    scene: "Elle flaira le mensonge. Il sentait la vanille, et il avait dit « salle de sport ».",
+    origine: "Du latin fragrare, « exhaler une odeur ». L'odeur a changé de camp : elle sortait de la chose, le nez est allé la chercher.",
+  },
+  "Embrasser du regard": {
+    scene: "Du sommet, il embrassa la vallée du regard. Elle attendait qu'il commence par elle.",
+    origine: "D'embrasser, « prendre dans ses bras ». Le regard a les bras plus longs, et l'étreinte ne décoiffe personne.",
+  },
 };
