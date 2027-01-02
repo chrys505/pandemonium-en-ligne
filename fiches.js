@@ -19647,4 +19647,201 @@ const fiches = {
     scene: "Du sommet, il embrassa la vallée du regard. Elle attendait qu'il commence par elle.",
     origine: "D'embrasser, « prendre dans ses bras ». Le regard a les bras plus longs, et l'étreinte ne décoiffe personne.",
   },
+  // Série 61 : note du 2027-01-02 (Stendhal ; expressions)
+  "Ainsi soit-il": {
+    scene: "« Que ce régime commence lundi. — Ainsi soit-il », répondit la famille en se resservant. Lundi n'a jamais été prévenu.",
+    origine: "Traduction française de l'hébreu amen. Le subjonctif soit porte le souhait ; le reste est dans les mains du ciel, ou du lundi.",
+  },
+  "Présentement": {
+    scene: "« Il est présentement en réunion. » On l'entendait ronfler à travers la cloison.",
+    origine: "De présent. Jugé vieilli en France, le mot se porte très bien au Québec et en Afrique. On lisait jadis sur les immeubles : « à louer présentement ».",
+  },
+  "Se décharger sur": {
+    scene: "Il se déchargea du repas sur sa sœur, des courses sur son frère, et garda pour lui les remerciements.",
+    origine: "De charge, du latin carrus, « char ». La colère aussi se décharge, souvent sur une imprimante.",
+  },
+  "Bonhomie": {
+    scene: "Avec bonhomie, l'huissier accepta un café, parla de ses tomates, puis emporta le buffet.",
+    origine: "De bonhomme, mais avec un seul m. Bonhommie, avec deux, est admis depuis 1990 : la famille s'est réconciliée.",
+  },
+  "Galoper": {
+    scene: "Chez Stendhal, l'envie d'être député « galope » les gens de province. Elle court derrière eux, et ils croient mener.",
+    origine: "Du francique, peut-être « bien sauter ». L'idée au galop ne laisse pas dormir : on entend les sabots.",
+  },
+  "Être las de": {
+    scene: "Las de la ville, il partit à la campagne chercher le silence. Le coq avait un autre programme.",
+    origine: "Du latin lassus, « fatigué ». Hélas en vient : c'est ah ! et las. Le féminin est lasse, et la patience aussi.",
+  },
+  "Aristocrate": {
+    scene: "Le chat du concierge, aristocrate ruiné, acceptait les croquettes, mais détournait la tête.",
+    origine: "Du grec aristos, « le meilleur », et kratos, « pouvoir ». Les meilleurs ont été désignés par eux-mêmes, ce qui a fait gagner du temps.",
+  },
+  "Tiers état": {
+    scene: "Trois ordres à table : celui qui découpe, celui qui bénit, et les quatorze autres à la vaisselle. Le tiers état demanda à voir le gigot.",
+    origine: "Tiers veut dire « troisième », et non « un tiers » : il formait presque toute la population. En 1789, Sieyès demande ce qu'il est : « Tout. »",
+  },
+  "Orateur": {
+    scene: "L'orateur promit d'être bref. Dans la salle, les anciens retirèrent leur manteau.",
+    origine: "Du latin orare, « parler, prier », comme oraison. Démosthène s'entraînait, dit-on, avec des cailloux dans la bouche ; d'autres gardent les cailloux.",
+  },
+  "Faire la cour à": {
+    scene: "Il fit la cour à la boulangère pendant un an. Il y a gagné six kilos, et une nièce par alliance.",
+    origine: "La cour est celle du roi, où l'on flattait à plein temps. L'amour a repris la méthode, et un peu le décor.",
+  },
+  "Indiscret": {
+    scene: "« Sans être indiscret… », commença-t-il. Toutes les portes de l'étage s'entrouvrirent.",
+    origine: "Du latin indiscretus, « incapable de discerner ». Celui qui s'excuse d'avance a déjà choisi la question.",
+  },
+  "Rogations": {
+    scene: "Aux Rogations, tout le village marchait dans les champs pour demander la pluie. On prenait tout de même un parapluie : c'est cela, la foi.",
+    origine: "Du latin rogare, « demander », comme interroger et prérogative. Trois jours de demandes : le ciel a le temps d'étudier le dossier.",
+  },
+  "Charrue": {
+    scene: "Il avait acheté la poussette avant le premier rendez-vous. C'est ce qu'on appelle mettre la charrue avant les bœufs.",
+    origine: "D'un mot gaulois latinisé, de la famille de char. Deux r : la réforme de 1990 en a donné deux aussi à charriot, par équité.",
+  },
+  "À bon compte": {
+    scene: "Il s'en tira à bon compte : un pantalon déchiré, et le chien gardait le morceau.",
+    origine: "Le compte est celui du marchand. Chez Stendhal, certains se font adjuger à bon compte les maisons des communes : le compte est bon, l'affaire moins.",
+  },
+  "Un de ces quatre matins": {
+    scene: "« On se fait un dîner un de ces quatre matins. » Ils se le promettent depuis onze ans, avec beaucoup d'affection.",
+    origine: "Quatre est ici un petit nombre vague, comme dans « à quatre pas d'ici ». On abrège : « un de ces quatre ».",
+  },
+  "Plaider": {
+    scene: "Il plaida la cause du hamster pendant une heure. Ses parents se retirèrent pour délibérer. Le hamster s'appelle Maître.",
+    origine: "De plaid, l'assemblée de justice au Moyen Âge. Le plaidoyer défend, le réquisitoire accuse, et le plaid à carreaux réchauffe : lui est écossais.",
+  },
+  "Ironie": {
+    scene: "« Bravo, quelle adresse », dit-elle devant le vase en morceaux. Il remercia. L'ironie demande deux personnes.",
+    origine: "Du grec eirôneia, « fausse ignorance » : Socrate posait des questions naïves, et l'autre finissait par ne plus savoir son nom.",
+  },
+  "Ingrat": {
+    scene: "Il nourrit la plante, la baigna, lui parla. L'ingrate fleurit le jour de son départ, pour le voisin.",
+    origine: "Du latin gratus, « reconnaissant », comme gratitude. L'âge ingrat, c'est l'adolescence : il l'est surtout pour les portes, qu'on claque.",
+  },
+  "En abrégé": {
+    scene: "Il raconta son voyage en abrégé : trois heures. La version complète a des diapositives.",
+    origine: "Du latin brevis, « court ». Chez Stendhal, une grande dame est l'abrégé de toute sa classe : on connaît l'espèce en saluant l'individu.",
+  },
+  "Haut-relief": {
+    scene: "Sur l'église, un saint en haut-relief tendait la main. Un pigeon avait accepté l'invitation.",
+    origine: "De relever. Le bas-relief dépasse à peine, le haut-relief a presque quitté le mur. Chez Stendhal, un caractère aussi peut s'y montrer.",
+  },
+  "Imprescriptible": {
+    scene: "« Tu as cassé ma poupée en 1974. » Entre sœurs, l'affaire était imprescriptible. Les débats reprirent à la bûche.",
+    origine: "De prescrire, au sens d'éteindre par le temps. Les droits de l'homme sont dits « naturels et imprescriptibles » en 1789. Les crimes contre l'humanité le sont aussi.",
+  },
+  "Irascible": {
+    scene: "Irascible, il se disputait avec le GPS. Un jour, elle se tut. Il roula jusqu'au soir, et s'excusa.",
+    origine: "Du latin ira, « colère ». Un seul r, malgré l'envie d'en rouler plusieurs. Irriter en a deux, et il n'est pas de la famille.",
+  },
+  "Affecter de": {
+    scene: "Il affecta de lire le journal. Elle le lui remit à l'endroit, sans un mot.",
+    origine: "Du latin affectare, « chercher à atteindre ». Le même verbe veut aussi dire « toucher, peiner » : on peut affecter de ne pas être affecté.",
+  },
+  "Affectation": {
+    scene: "Il prononçait « croissant » avec affectation, le petit doigt levé. Il fut puni par les miettes.",
+    origine: "D'affecter. La première affectation est un air qu'on se donne, la seconde une école où l'on vous envoie, à deux cents kilomètres.",
+  },
+  "Perruque": {
+    scene: "Le vent emporta sa perruque. Il la regarda partir, et salua, comme s'il l'avait congédiée.",
+    origine: "De l'italien perrucca, « chevelure ». Louis XIV en portait, donc tout le monde. « Une vieille perruque » désignait ensuite un homme aux idées du siècle d'avant.",
+  },
+  "Indécent": {
+    scene: "Il gagnait au Monopoly d'une manière indécente : trois hôtels, et il chantonnait.",
+    origine: "Du latin decere, « convenir », précédé de in-, « non ». Chez Stendhal, l'abbé reproche à Julien un regard trop hardi : même l'œil a sa tenue.",
+  },
+  "Impératif": {
+    scene: "« Viens », dit-elle à l'impératif. Il vint, au présent, et un peu en retard.",
+    origine: "Du latin imperare, « commander », comme empereur. À l'impératif, « mange » n'a pas de s, sauf dans « manges-en » : même l'ordre fait des exceptions.",
+  },
+  "Attendrir": {
+    scene: "Le boucher, qui attendrissait la viande à grands coups, s'attendrit devant un chaton. Le chaton regardait la viande.",
+    origine: "De tendre, du latin tener. Le marteau et les larmes obtiennent, par des voies différentes, le même résultat.",
+  },
+  "Dorure": {
+    scene: "Chez Stendhal, Julien entre dans un salon resplendissant de dorures et se sent mal peigné. Chez le boulanger, la dorure coûte un œuf, et nul ne se sent jugé.",
+    origine: "De dorer, du latin aurum, « or ». L'or adhère au bois grâce à une colle, souvent de peau de lapin. Le luxe a des dessous.",
+  },
+  "Au premier abord": {
+    scene: "Au premier abord, il paraissait froid. Au deuxième aussi. Au troisième, on vit que c'était le chauffage.",
+    origine: "De border, aborder : le bateau touche l'autre par le bord. De prime abord dit la même chose, avec une perruque.",
+  },
+  "Offensant": {
+    scene: "« Tu as bonne mine, pour ton âge. » Il chercha longtemps quelle moitié était offensante.",
+    origine: "Du latin offendere, « heurter ». L'offense blesse, l'offensive attaque : elles ont la même mère.",
+  },
+  "Froideur": {
+    scene: "Elle lui répondit avec une telle froideur qu'il remit son écharpe. C'était au téléphone.",
+    origine: "De froid, du latin frigidus. La froidure, elle, est pour l'hiver et les poètes ; la froideur habite toute l'année, souvent derrière un guichet.",
+  },
+  "Avoir de l'usage": {
+    scene: "Julien, chez Stendhal, « n'avait pas assez d'usage » : il parle trop bien latin et salue trop bas. Plus tard, il tombe de cheval, le raconte en riant, et l'on commence à l'aimer.",
+    origine: "L'usage est ce que tout le monde fait sans l'avoir appris, paraît-il. On s'en aperçoit quand on est le seul à ne pas le faire.",
+  },
+  "Scintiller": {
+    scene: "Une étoile scintillait au-dessus du camping. Ils firent un vœu. Elle atterrit à Orly à vingt-deux heures dix.",
+    origine: "Du latin scintilla, « étincelle » : étincelle est d'ailleurs le même mot, qui a mélangé ses consonnes en courant.",
+  },
+  "Mettre au pis": {
+    scene: "Depuis le séminaire, Julien mettait les hommes au pis. C'est une position d'où l'on n'est jamais déçu, mais où l'on ne danse pas non plus.",
+    origine: "Pis est le vieux comparatif de mal, du latin pejus. Il survit dans tant pis, de mal en pis, et sous la vache, qui a un autre ancêtre.",
+  },
+  "Intimider": {
+    scene: "Pour l'intimider, il fit craquer ses doigts. Elle était kinésithérapeute, et prit rendez-vous.",
+    origine: "Du latin timere, « craindre », comme timide. Un conseil d'orateur contre l'intimidation : imaginer la salle en pyjama.",
+  },
+  "Interlocuteur": {
+    scene: "Son interlocuteur hochait la tête avec finesse. Au bout d'une heure, il apprit qu'il ne parlait que le finnois.",
+    origine: "Du latin inter, « entre », et loqui, « parler », comme éloquence et locution. L'interlocuteur idéal écoute, et paie le café.",
+  },
+  "Insouciant": {
+    scene: "Insouciant, il partit sans carte, sans clef et sans billet. Il revint enchanté. Sa femme, qui suivait avec la valise, l'était moins.",
+    origine: "De souci, du latin sollicitare, « agiter ». Horace, dit-on chez Stendhal, fut un voluptueux insouciant : cela demande tout de même un bon jardinier.",
+  },
+  "Lauréat": {
+    scene: "Lauréat du concours de la plus grosse courge, il fit un discours. La courge resta modeste.",
+    origine: "Du latin laureatus, « couronné de laurier ». Les Grecs en coiffaient les vainqueurs. Le baccalauréat en porte la feuille, et la sauce tomate aussi.",
+  },
+  "Doge": {
+    scene: "Le doge de Venise jetait chaque année un anneau dans la mer pour l'épouser. Elle n'a jamais rendu les bagues.",
+    origine: "Mot vénitien, du latin dux, « chef », comme duc. Il vivait dans un palais superbe, si surveillé qu'on le disait prisonnier de l'État.",
+  },
+  "Torpeur": {
+    scene: "La réunion de quatorze heures glissait dans la torpeur. Le mot « chouquettes » fut prononcé. Douze dos se redressèrent.",
+    origine: "Du latin torpere, « être engourdi ». La torpille, le poisson, en vient : elle engourdit d'une décharge. L'engin de guerre a copié le nom, pas la douceur.",
+  },
+  "S'exiler": {
+    scene: "Pendant la finale, elle s'exila au fond du jardin. Aux cris, elle sut tout de même le score.",
+    origine: "Du latin exsilium, « bannissement ». Ovide, envoyé par Auguste au bord de la mer Noire, écrivit des poèmes pour qu'on le rappelle. On loua les poèmes.",
+  },
+  "Pauvre diable": {
+    scene: "Un pauvre diable attendait sous la pluie avec un bouquet. Elle avait dit dix-neuf heures. Elle n'avait pas dit quel jour.",
+    origine: "Le diable fait peur ; pauvre, il fait peine. Beau diable, lui, se démène, et le diable au corps ne tient pas en place.",
+  },
+  "Séduire": {
+    scene: "Il voulut la séduire par la cuisine. Elle fut séduite par le voisin, venu éteindre le feu.",
+    origine: "Du latin seducere, « emmener à l'écart », de ducere, « conduire ». Le séducteur est un guide, mais il évite les panneaux.",
+  },
+  "Objection": {
+    scene: "« Une objection ? » demanda le maire. Le silence fut parfait. Puis l'oncle éternua, et trois personnes pâlirent.",
+    origine: "Du latin objicere, « jeter devant ». L'objection est une petite pierre sur le chemin : on trébuche, ou on la ramasse.",
+  },
+  "Une main de fer": {
+    scene: "Elle dirigeait la cantine d'une main de fer. Un enfant reprit des épinards, par prudence.",
+    origine: "On ajoute souvent « dans un gant de velours » : la force, avec les formes. Götz von Berlichingen, chevalier allemand, en portait une vraie.",
+  },
+  "Avoir soif de": {
+    scene: "Il avait soif de simplicité. Il acheta donc une cabane, un poêle, une hache, des bottes, un guide et un 4x4 pour y aller.",
+    origine: "Du latin sitis. La soif passe de l'eau à la justice, à la gloire, à la vengeance. On en connaît peu qui s'étanchent au robinet.",
+  },
+  "Ambition": {
+    scene: "Son ambition était modeste : une sieste. Il y travaillait depuis le matin, et la touchait presque.",
+    origine: "Du latin ambire, « faire le tour » : à Rome, le candidat faisait le tour des électeurs, en toge blanche. Candidat vient de cette blancheur.",
+  },
+  "Persécuter": {
+    scene: "Le moustique le persécuta jusqu'à l'aube. Ils avaient la chambre pour deux, une semaine.",
+    origine: "Du latin persequi, « poursuivre jusqu'au bout ». Le persécuté est donc quelqu'un qui n'a pas couru assez vite.",
+  },
 };
